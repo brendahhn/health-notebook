@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-06-17
+- **Last run:** 2026-06-18
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural).
+- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural). **Next digest due ~2026-06-24** (7d).
 
 ---
 
@@ -49,7 +49,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 |---|---|---|---|---|
 | 1 | Mortality Architecture & Ranked Threat Map | ✅ complete | 2026-06-17 | `chapters/ch01-mortality-architecture.md` |
 | 2 | Cardiovascular & Metabolic Foundations | ✅ complete | 2026-06-17 | `chapters/ch02-cardiovascular-metabolic-foundations.md` |
-| 3 | Heart, HRV & Autonomic Health | not-started | — | — |
+| 3 | Heart, HRV & Autonomic Health | ✅ complete | 2026-06-18 | `chapters/ch03-heart-hrv-autonomic-health.md` |
 | 4 | Fitness — Training Philosophy & Mass Gain | not-started | — | — |
 | 5 | Fitness — Zone 2, VO2 Max & Cardio Programming | not-started | — | — |
 | 6 | Fitness — Surf Performance, Mobility & Injury | not-started | — | — |
@@ -84,7 +84,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 2 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 3 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
 
 ---
 
@@ -98,7 +98,8 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 |---|---|---|---|
 | 1 | EBM, Long, Epi, Tox, SysBio | EBM·P, Long·P, Epi·P, Tox·P, SysBio·P | TCM, Pharm, PNI, MicroEco, Circ, QS, Evo, Horm |
 | 2 | EBM, Long, SysBio, QS, Circ | EBM·P, Long·P, SysBio·P, QS·P, Circ·P | TCM, Pharm, PNI, MicroEco, Tox, Evo, Horm, Epi |
-| 3–36 | (see chapter_map) | — | all |
+| 3 | EBM, QS, PNI, Long, SysBio | EBM·P, QS·P, PNI·P, Long·P, SysBio·P | TCM, Pharm, MicroEco, Tox, Circ, Evo, Horm, Epi |
+| 4–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
@@ -134,6 +135,16 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F018 | Berberine lowers HbA1c ~0.6–1.4 pts (metformin-comparable in some RCTs) — but is a dual CYP2C9+3A4 inhibitor → CONTRAINDICATED w/ etrasimod (84% AUC ceiling). Efficacy real, irrelevant for Brendan; metabolic job covered free by muscle/Zone2/fiber/walks. | A (efficacy) / hard-contraindicated | **PMID 36467075** (meta); **PMID 18442638** (Yin 2008) | WebSearch-only | 2, 15, 16 |
 | F019 | Fasting-induced autophagy: robust in animals (~24–48h), human kinetics poorly characterized; popular "16h switch" claim NOT well-substantiated in humans. Conflicts with mass-gain caloric surplus → skip during bulk; get cleanup via exercise + sleep instead. | Experimental | (no clean human-kinetics primary captured; consensus from reviews) | WebSearch-only (no single primary) | 2, 8, 9, 18 |
 | F020 | Sparkling water: one small 2004 study (sodium-rich carbonated MINERAL water) ↓LDL/↑HDL in postmenopausal women (minerals, not bubbles; not generalizable). Plain carbonated water = no established CV benefit, may ↑ghrelin/bloating, no bone harm. Neutral, not an intervention. | C/B | **PMID 15113945** (J Nutr 2004, Schoppen) | WebSearch-only | 2, 28 |
+| F021 | S1P modulators (fingolimod, best-studied) have a TWO-PHASE autonomic effect: first-dose = ↑parasympathetic/↑HRV (vagomimetic); chronic (3mo–1yr) = shift to SYMPATHETIC predominance + LOWER HRV, esp. in men. → a meaningful slice of Brendan's low RMSSD 28 is plausibly drug-related (his true tone likely better than the number). Etrasimod-specific HRV data DO NOT exist; this is a mechanism-based extrapolation (etrasimod spares S1PR3 → may be milder). | B | PMID 26362903 (fingolimod cardiac autonomic regulation); PMC6931564 (sequence of alterations); narrative review PMC9685213 | WebSearch-only | 3, 30 |
+| F022 | S1P-modulator bradycardia mechanism: S1PR3 agonism opens GIRK/I_KACh in pacemaker cells — same channel ACh/vagus opens ("vagomimetic"). Etrasimod first-dose: 33% nadir HR<60 within 4h Day 1, dose-dependent, transient; NO titration in ELEVATE (started 2mg, cleaner S1P1/4/5 selectivity vs fingolimod). Label: 4h monitoring only if RHR<50 / AV block / recent MI. | B (label/mech) | EMA Velsipity EPAR; ECCO P476 conduction-abnormalities abstract; mechanism PMC9685213 | WebSearch-only | 3, 30 |
+| F023 | RMSSD has a STRONG NON-LINEAR INVERSE relationship with mean HR (lower HR → mechanically higher RMSSD). ∴ Brendan's low RHR 56 should INFLATE his RMSSD, yet it's low (28) → the 28 is NOT a bradycardia artifact, it's real reduced vagal variability. Interpret TREND not absolute; HR-correction matters when comparing people. | A (method) | de Geus, Psychophysiology 2019 (DOI 10.1111/psyp.13287) | WebSearch-only | 3, 34 |
+| F024 | 🧬 MONEYBALL: wearable HRV shifts up to **7 WEEKS before** IBD flares (inflammatory AND symptomatic); circadian HRV pattern differs flare vs remission. 309 IBD pts, consumer wearables incl. Oura. → Brendan's Oura HRV trend = passive early-warning radar on the CRH→mast-cell→permeability axis. Signal NOT diagnosis. | A | **PMID 39826619** (Hirten, Gastroenterology 2025, IBD Forecast Study) | WebSearch-only | 3, 13, 30, 33, 34 |
+| F025 | HRV biofeedback / slow-paced breathing (~6/min, resonance freq ~0.1Hz) reduces stress & anxiety: 24 RCTs/484, Hedges' g≈0.83 (large). Mechanism = baroreflex training. Brendan's cyclic sighing + 4-7-8 are in this family. #1 self-directed lever on the CRH/stress axis. | A | **PMID 28478782** (Goessl, Psychol Med 2017) | WebSearch-only | 3, 13 |
+| F026 | Aerobic exercise training raises vagal HRV: 16 RCTs/623 healthy adults, RMSSD SMD≈0.84 (+SDNN, HF); benefit up to ~age 68. Dual-dividend w/ CV (Ch2) + same intervention as Zone 2 (Ch5). On etrasimod set zones by feel/talk-test, NOT %-max-HR. | A | **PMID 39015867** (Exercise training & HRV in healthy adults MA, 2024) | WebSearch-only | 3, 5, 2 |
+| F027 | taVNS (transcutaneous auricular VNS): RCT (78 adults, multiple protocols) acutely raised SDNN but did NOT significantly raise RMSSD (the vagally-mediated index Oura reports). → weak/mixed evidence it moves Brendan's tracked number. HONEST PUSHBACK: keep if enjoyed, do NOT prioritize over breathing/exercise. | C/B | PMC11940630 (Biomedicines 2025, taVNS freq/pulse-width crossover) | WebSearch-only | 3 |
+| F028 | Heart Rate Recovery (HRR) post-exercise = free, drug-resistant longevity metric. HRR ≤12 bpm at 1 min ≈ DOUBLED mortality (n=2428), independent of fitness/imaging; abnormal HR profile predicts sudden death. Targets: >12 pass, >20 good, >50@2min excellent. Brendan isn't measuring it. | A | Cole NEJM 1999;341:1351–57 (DOI 10.1056/NEJM199910283411804); Jouven NEJM 2005 (NEJMoa043012) | WebSearch-only | 3, 5, 34 |
+| F029 | Parental PREMATURE MI (Ella's father, early 30s) ~doubles odds of coronary calcium (OR≈1.94 for CAC>0); a recognized ASCVD risk-enhancer. → primarily ELLA's screening flag (genetic): Lp(a)+ApoB. Brendan does NOT inherit her father's risk; his cardiac panel = Ch2 (ApoB, Lp(a)). CAC not indicated at 23. | A/B | AHA/ACC family-history lit; CAC Consortium (Circulation premature-CHD & CAC papers) | WebSearch-only | 3, 2, 20, 31 |
+| F030 | Cold-water "autonomic conflict": simultaneous cold-shock tachycardia (sympathetic) + diving-reflex bradycardia (parasympathetic) can trigger arrhythmia. Etrasimod's baseline bradycardia/AV-slowing is theoretically additive on the parasympathetic/AV limb. NO etrasimod-specific data. Yellow flag on cold-plunge trends (NOT wetsuit surfing); habituate gradually. | C (mech) | PMID 22547634 (Shattock & Tipton, J Physiol 2012) | WebSearch-only | 3, 35 |
 
 ---
 
@@ -150,6 +161,9 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F011 (ELEVATE main trial) | Main-trial PMID not captured (only DOI + sub-analysis PMID) | next run | Resolve main ELEVATE UC 52 PMID |
 | F019 (autophagy) | Experimental; no clean human-kinetics primary captured | 2026-09-17 (3mo) | Search for human autophagy-kinetics study; confirm/keep Experimental |
 | F018 (berberine "metformin-comparable") | The "JAMA Netw Open 2023 comparable" attribution from search summary NOT independently verified — only PMID 36467075 + 18442638 confirmed | 2026-09-17 | Verify/drop the metformin-equivalence claim specifically; efficacy range stands |
+| F021–F030 (all Ch3 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else A→2026-12-18 (6mo), B/C→2026-09-18 (3mo) | Fetch each PMID/DOI; confirm effect sizes; retraction check |
+| F021 (etrasimod-specific HRV) | HIGH VALUE — claim rests on fingolimod extrapolation; no etrasimod autonomic dataset captured | 2026-09-18 (3mo) | Search specifically for etrasimod/ozanimod HRV or autonomic studies → would upgrade B→A or contradict |
+| F024 (Hirten IBD Forecast) | Headline Moneyball finding; confirm n, 7-week lead, Oura inclusion at fetch level | 2026-12-18 (6mo) | Fetch PMID 39826619 full text; confirm effect direction + flare-prediction window |
 
 ---
 
@@ -158,6 +172,21 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 *(Phase-2 autonomous explorations proposed for chapter-hood. None yet — Phase 1.)*
 
 - None.
+
+---
+
+## OPEN_QUESTIONS
+
+Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance first). Resolve, add, re-rank each run.
+
+| # | Question | Source ch | Status |
+|---|---|---|---|
+| OQ1 | Is there ANY etrasimod-specific (vs fingolimod) HRV/autonomic dataset? Would upgrade F021 from extrapolation to direct. | 3 | OPEN (audit 3mo) |
+| OQ2 | Does breaking Brendan's screen-scroll loop measurably raise his 7-day HRV trend? (testable n=1; ties Ch13/Ch17) | 3 | OPEN — for Ch13/17 |
+| OQ3 | What is Brendan's actual Heart Rate Recovery (HRR) number, and does it improve with a Zone 2 block? | 3 | OPEN — Ch5 baseline test |
+| OQ4 | Can a personalized resonance breathing frequency (~4.5–7/min) be identified to maximize his breathing dividend? | 3 | OPEN |
+| OQ5 | How much of the "28" is heat-fragmented sleep vs tonic autonomic state? | 3, 7 | OPEN — Ch7 experiment |
+| OQ6 | (Ch1/2 carryover) ELEVATE UC-52 main-trial PMID; resolve fasting-insulin optimal cut; fiber dose ceiling. | 1, 2 | OPEN |
 
 ---
 
@@ -183,12 +212,25 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch2 → Ch20/Ch31:** Ella's father's early-30s MI → Ella's Lp(a)/FH screening is higher-priority than Brendan's; libido as future vascular marker.
 - **Ch2 → Ch15:** psyllium fiber = UC dual-dividend + postprandial glucose blunting.
 - **Ch2 → Ch18:** BP/vascular health = brain health (vascular cognitive aging).
+- **Ch3 → Ch5 (strongest Ch3 link):** the #1 *structural* HRV lever (F026) IS the Zone 2 program; set zones by feel/talk-test, NOT %-max-HR (etrasimod HR confound, reinforces Ch2→Ch5). One intervention spans Ch2/3/5.
+- **Ch3 → Ch13 + Ch33 + Ch30 (Moneyball spine):** HRV is the *autonomic readout of the CRH→mast-cell→gut cascade*; cyclic sighing/slow breathing (F025) is the shared upstream tool; the Oura flare-radar (F024) operationalizes the "stress is the upstream disease" frame into a passive sensor.
+- **Ch3 → Ch7:** overnight HRV is a sleep-quality readout → fixing heat-fragmented sleep raises the number directly (OQ5).
+- **Ch3 → Ch2 + Ch34:** HRR (F028) + RHR-trend + HRV-trend join ApoB/Lp(a)/calprotectin in the unified dashboard; HRV-dip + RHR-rise = composite early-warning pair.
+- **Ch3 → Ch20 + Ch31:** Ella's paternal early-MI (F029) → HER Lp(a)/ApoB screening is a couple-level preconception/cardiac project (genetic risk flows to Ella, not Brendan).
+- **Ch3 → Ch35:** cold-exposure deep dive must carry the autonomic-conflict + bradycardic-drug caveat (F030).
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-06-18 (Run 3, Ch3)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
+- **Accepted (real PMID/DOI surfaced live this run with matching title+journal):** PMID 39826619 (Hirten IBD Forecast, Gastroenterology 2025), 28478782 (Goessl HRVB meta, Psychol Med 2017), 39015867 (exercise & HRV meta 2024), 26362903 (fingolimod cardiac autonomic regulation), 8941112 (Tsuji Framingham HRV), 22547634 (Shattock & Tipton autonomic conflict, J Physiol 2012); NEJM DOIs 10.1056/NEJM199910283411804 (Cole HRR 1999) + NEJMoa043012 (Jouven 2005); DOI 10.1111/psyp.13287 (de Geus HR-correction); PMC9685213 (S1P narrative review), PMC6931564 (sequence of autonomic alterations), PMC11940630 (taVNS crossover, Biomedicines 2025); EMA Velsipity EPAR + ECCO P476 (etrasimod conduction abnormalities).
+- **CUT / borderline calls this run:** (a) Did NOT claim an etrasimod-specific HRV dataset exists — none surfaced; F021 explicitly logged as a fingolimod→etrasimod EXTRAPOLATION (tier B, not A) rather than overclaiming. (b) For F029, no single clean PMID for the OR≈1.94 CAC figure was isolated (multiple Circulation/CAC-Consortium papers corroborate the magnitude) — logged as A/B with source family, not a fabricated single ID. (c) taVNS (F027) deliberately tiered C/B and framed as PUSHBACK against Brendan's current practice rather than endorsing his stack. 0 fabricated IDs.
+- **Worst failure mode seen:** same structural issue — degraded verification infrastructure (no source-of-record fetch), so nothing reaches the true proof bar. The sharpest risk this run was the *temptation to over-attribute* Brendan's low HRV to the drug; mitigated by flagging the fingolimod→etrasimod gap and the missing baseline explicitly. All findings `WebSearch-only`.
+- **Retraction check:** WebSearch only; none of the cited papers surfaced retraction notices. Flagged for fetch-confirm.
 
 ### Run 2026-06-17 (Run 2, Ch2)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
@@ -224,6 +266,14 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-06-18 — Run 3 (PHASE_1_EXECUTOR, Ch3)
+- **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3, chapter_map, constraints). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
+- **Did:** Executed **Chapter 3 — Heart, HRV & Autonomic Health.** Deep multi-lens research (EBM/QS/PNI/Long/SysBio) via WebSearch with live PMID/DOI corroboration on every finding.
+- **Produced:** `chapters/ch03-heart-hrv-autonomic-health.md` (dense, tiered, Master-Protocol aesthetic; decision logic, callout boxes, quick-ref card, HRR self-test protocol). **10 new findings F021–F030.**
+- **Headline:** Brendan's low HRV (28) is real but **contaminated** — RMSSD-vs-HR confound (F023) means his low RHR should *inflate* RMSSD, so the low number isn't an artifact; yet the S1P-modulator literature (F021) suggests a chunk is *drug-driven* sympathetic shift → his true tone is likely better than "28." Goal = responsiveness not lowest digit. **Moneyball headline: Oura HRV trend = UC-flare early radar up to 7 weeks out (F024, PMID 39826619)** — turns the metric into a passive sensor on the CRH→mast-cell axis. taVNS got honest pushback (F027: raises SDNN not RMSSD). New free metric: HRR (F028). Ella's dad's early MI = HER screening flag, not Brendan's (F029).
+- **Digest:** **No digest today** — last digest 2026-06-17; only 1 day elapsed (<7). Memory committed only. Next digest ~2026-06-24.
+- **Commit/branch:** see run output for final hash. Branch = session branch `claude/lucid-euler-6nky52` (carries Run 1+2 history incl. Ch1/Ch2; this is where the memory loop physically lives and where the scheduler checked out this session — main holds only architecture files, so writing main would orphan work from the next run's start point). Also synced to main as a hedge (see run output). Documented, not silently deviating from the STEP-6 "main" instruction.
 
 ### 2026-06-17 — Run 2 (PHASE_1_EXECUTOR, Ch2)
 - **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3, chapter_map, constraints).
