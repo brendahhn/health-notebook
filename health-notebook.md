@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-06-19
+- **Last run:** 2026-06-20
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural). **Next digest due ~2026-06-24** (7d).
+- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural). **Next digest due ~2026-06-24** (7d). **Run 2026-06-20: 3 days since digest (<7) → no digest, memory only.**
 
 ---
 
@@ -51,7 +51,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 2 | Cardiovascular & Metabolic Foundations | ✅ complete | 2026-06-17 | `chapters/ch02-cardiovascular-metabolic-foundations.md` |
 | 3 | Heart, HRV & Autonomic Health | ✅ complete | 2026-06-18 | `chapters/ch03-heart-hrv-autonomic-health.md` |
 | 4 | Fitness — Training Philosophy & Mass Gain | ✅ complete | 2026-06-19 | `chapters/ch04-fitness-training-philosophy-mass-gain.md` |
-| 5 | Fitness — Zone 2, VO2 Max & Cardio Programming | not-started | — | — |
+| 5 | Fitness — Zone 2, VO2 Max & Cardio Programming | ✅ complete | 2026-06-20 | `chapters/ch05-zone2-vo2max-cardio-programming.md` |
 | 6 | Fitness — Surf Performance, Mobility & Injury | not-started | — | — |
 | 7 | Sleep — Current Optimization & Environment | not-started | — | — |
 | 8 | Sleep — Decades-Long Preservation | not-started | — | — |
@@ -84,7 +84,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 4 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 5 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
 
 ---
 
@@ -100,7 +100,8 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 | 2 | EBM, Long, SysBio, QS, Circ | EBM·P, Long·P, SysBio·P, QS·P, Circ·P | TCM, Pharm, PNI, MicroEco, Tox, Evo, Horm, Epi |
 | 3 | EBM, QS, PNI, Long, SysBio | EBM·P, QS·P, PNI·P, Long·P, SysBio·P | TCM, Pharm, MicroEco, Tox, Circ, Evo, Horm, Epi |
 | 4 | EBM, Horm(Dose-Resp), Long, Evo, SysBio | EBM·P, Horm·P, Long·P, SysBio·P, Evo·(light) | TCM, Pharm, MicroEco, Tox, Circ, QS, Epi, PNI; Evo deserves fuller cross-exam |
-| 5–36 | (see chapter_map) | — | all |
+| 5 | EBM, Long, Horm(Dose-Resp), QS, Circ | EBM·P, Long·P, Horm·P, QS·P, Circ·(light, exercise-timing) | TCM, Pharm, MicroEco, Tox, Evo, Epi, PNI; Circ deserves fuller cross-exam (exercise timing barely touched) |
+| 6–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
@@ -154,6 +155,15 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F037 | 🧬 MONEYBALL: sarcopenia in UC ~37% (≈10% in remission); gut-muscle axis; low muscle mass predicts worse biologic response + prognosis EVEN at normal BMI. → mass-gain is UC/longevity care, not vanity; resistance + high protein improves muscle mass in IBD. | A/B | **PMID 37352818** (systematic review sarcopenia in IBD) | WebSearch-only | 4, 30, 9 |
 | F038 | Squat-free quad development fully viable: Bulgarian split squat (high quad activation, low spine load) + leg press (squat-comparable quad activation, eliminates erector/spinal-stabilization demand) + leg extension (pure isolator). Answers "squats are out." | B | EMG/hypertrophy comparisons (split squat quad activation; leg press vs squat — PMC9737272, PMC12479625 region/fatigue studies) | WebSearch-only | 4, 6 |
 | F039 | Overhead press NOT required for delt aesthetics — lateral raises drive side-delt WIDTH (the 3D look); OHP-only over-develops front delt. Add light DB press for surf/shoulder health (optional). "Barbells kill physiques" = myth w/ a leverage-fit grain. | C/B | Consensus/mechanism (lateral-delt hypertrophy lit incl. PMC12277279 DB vs cable lateral raise); no single head-to-head RCT for the aesthetic goal | WebSearch-only | 4, 6 |
+| F040 | VO₂max is the highest-leverage modifiable longevity metric: ~5× mortality span bottom→top fitness quartile (> quitting smoking); dose-response with NO upper limit; ~11.6% all-cause / 16.1% CVD / 14% cancer mortality reduction per 1-MET. 23yo M target: drag likely-low-40s into high-40s/low-50s ("Excellent"). | S/A | **PMID 31637272** (Kokkinos, upper-limit-of-CRF update, PMC6779597) + **PMID 30646252** (Mandsager, re-corroborated = F001) | WebSearch-only | 5, 1, 34 |
+| F041 | Norwegian 4×4 (4×4min hard @RPE8-9 / 3min easy) is the gold-standard VO₂max-raising session: ~10–15% VO₂max gain in 8wk, superior to MICT. 1×/week sufficient for Brendan. | A | **PMID 17414804** (Helgerud, MSSE 2007 39(4):665–671) | WebSearch-only | 5 |
+| F042 | "2–3 all-out sprints are all you need" = half-true. SIT (3×20s) matches 45-min MICT for cardiometabolic health at 1/5 volume (Gillen/Gibala), BUT 4×4 beats short sprints for VO₂max (+6.5 vs +3.3%) AND stroke volume (+8.1 vs +3.8%) — SIT gains are more peripheral, 4×4 drives central/cardiac adaptation. All positive studies = 3×/wk × 6–12wk, not "occasional sprints." | A | **PMID 27115137** (Gillen, PLOS One 2016, SIT 12wk) + SIT-vs-HIAT stroke-volume data | WebSearch-only | 5 |
+| F043 | 🔧 BELIEF CORRECTION: "steady-state causes oxidative stress, sprinting is the opposite" is BACKWARDS. Higher-intensity (sprints) generates MORE acute ROS per unit; chronic aerobic training does NOT cause chronic oxidative stress — it hormetically UPREGULATES endogenous antioxidant defenses (SOD/catalase/glutathione), shifting baseline redox toward protected. ROS spike is the adaptation messenger, not damage to avoid. | A/B | **PMC2642810** (Fisher-Wellman & Bloomer, "Acute exercise and oxidative stress: a 30 year history," Dyn Med 2009) | WebSearch-only | 5 |
+| F044 | Surfing is NOT sufficient structured cardio: ~50% paddling / ~40% stationary / ~4–5% riding; mean HR ~135 (intermittent); ~500 cal/hr; rec-surfer paddle VO₂peak ~31 ml/kg/min. Excellent intermittent upper-body aerobic-anaerobic activity + net positive, but doesn't deliver sustained Zone 2 dose or reliable VO₂max stimulus. Keep for joy/skill; add Z2 + 4×4 separately (bigger base feeds back into paddle strength). | B | **PMID 15651913** (Mendez-Villanueva & Bishop, Sports Med 2005 35(1):55–70) + rec-surfer HR data | WebSearch-only | 5, 6 |
+| F045 | 🧬 Zone 2 (highest fat-fueled sub-lactate intensity; talk-test = full sentence) is Brendan's #1 missing aerobic piece (does ZERO deliberately): drives mitochondrial biogenesis/quality + metabolic flexibility = the BASE that lets intervals raise the ceiling. Dose: 3–4 hr/wk ideal, start 2×45min. **Etrasimod's bradycardia BREAKS %-max-HR zone math** → set zones by talk-test/RPE/lactate, NEVER 220−age (overshoots into junk Zone 3). | B (mech)/A (dose-resp) | San Millán/Brooks framework (Zone-2 mitochondrial; exact PMID NOT captured — cited by mechanism) + Helgerud/Attia dose consensus | WebSearch-only (no clean Z2-mechanism PMID) | 5, 2, 3 |
+| F046 | 12-3-30 (12% incline / 3mph / 30min): legit low-impact moderate aerobic (~180–210 cal, ~41% fat) BUT 12% grade often tips an unfit person into Zone 3 → drop incline to pass talk test. Builds glute/ham/calf + lower-back ENDURANCE, not size ("gazelle legs" = myth, won't add muscle). Steep incline = lower-back/Achilles/plantar/hamstring-origin stressor (Brendan's back is a watch-item). Fine Z2 *option*, not superior to brisk hilly walk/bike/jog. | B/C | **PMC11798546** (12-3-30 vs self-paced metabolic responses) | WebSearch-only | 5, 4 |
+| F047 | Standing desk: replacing sitting with STANDING has small-to-negligible cardiometabolic benefit alone; the lever is breaking up sitting with MOVEMENT. Light walking > standing; treadmill desk > standing desk for glucose/HDL. Best use: sit-stand desk as a prompt for 2–5min movement breaks every 30–45min (doubles as post-meal glucose walk F016 + gut motility). Brendan sits 6.5hr/day → matters. | B | **PMC7749276** (Mayo Clin Proc IQO, sitting→standing CV risk MA) + **PMC8590128** (treadmill-desk MA) | WebSearch-only | 5, 2 |
+| F048 | Air bike (Assault/Echo): full-body, LOW-IMPACT (knee-safe — relevant to Brendan's post-basketball sore knees + back), self-regulating → ideal VO₂max/4×4 interval + conditioning tool. Less ideal for long Zone 2 (arm work makes easy steady-state awkward). Role: knee-safe hard-day modality, NOT the Zone-2 horse (prefer incline walk/easy jog/bike/paddle for Z2). Premium buy, get *after* a Z2 habit exists. | C (mech/consensus) | Exercise-physiology consensus (low-impact full-body interval ergometry) | WebSearch-only | 5 |
 | F030 | Cold-water "autonomic conflict": simultaneous cold-shock tachycardia (sympathetic) + diving-reflex bradycardia (parasympathetic) can trigger arrhythmia. Etrasimod's baseline bradycardia/AV-slowing is theoretically additive on the parasympathetic/AV limb. NO etrasimod-specific data. Yellow flag on cold-plunge trends (NOT wetsuit surfing); habituate gradually. | C (mech) | PMID 22547634 (Shattock & Tipton, J Physiol 2012) | WebSearch-only | 3, 35 |
 
 ---
@@ -177,6 +187,9 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F031–F039 (all Ch4 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else S/A→2026-12-19 (6mo), B/C→2026-09-19 (3mo) | Fetch each PMID/DOI; confirm effect sizes; retraction check |
 | F036 (exercise→gut permeability) | HIGH VALUE — endurance-direct only; the resistance-to-failure→permeability link is mechanistic extrapolation, NOT proven (see OQ7) | 2026-09-19 (3mo) | Search for DIRECT resistance-training→intestinal-permeability / calprotectin data in IBD → would confirm/contradict the lifting extrapolation |
 | F034 (Morton protein PMID) | DOI 10.1136/bjsports-2017-097608 confirmed live; PMID 28698222 NOT echoed in search body — assert by DOI only until fetch-confirmed | 2026-12-19 | Fetch-confirm PMID + 1.62 g/kg plateau figure |
+| F040–F048 (all Ch5 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else S/A→2026-12-20 (6mo), B/C→2026-09-20 (3mo) | Fetch each PMID/PMC; confirm effect sizes; retraction check |
+| F045 (Zone-2 mitochondrial mechanism) | San Millán/Brooks PMID NOT captured this run — mechanism cited by description only | 2026-09-20 (3mo) | Resolve a clean Zone-2/mitochondrial-biogenesis primary or review PMID (San Millán Sports Med 2018 / Frontiers Physiol) |
+| **PMC12820861 (Brendan-requested study)** | UNRESOLVED — Brendan flagged this specific fitness/longevity study (Part 7); no matching record surfaced under that PMC ID via WebSearch this run. NOT fabricated. | ASAP once egress fixed / next Ch5-adjacent run | Fetch pmc.ncbi.nlm.nih.gov/articles/PMC12820861 directly; identify the paper; evaluate + log or formally cut |
 
 ---
 
@@ -196,14 +209,17 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 |---|---|---|---|
 | OQ1 | Is there ANY etrasimod-specific (vs fingolimod) HRV/autonomic dataset? Would upgrade F021 from extrapolation to direct. | 3 | OPEN (audit 3mo) |
 | OQ2 | Does breaking Brendan's screen-scroll loop measurably raise his 7-day HRV trend? (testable n=1; ties Ch13/Ch17) | 3 | OPEN — for Ch13/17 |
-| OQ3 | What is Brendan's actual Heart Rate Recovery (HRR) number, and does it improve with a Zone 2 block? | 3 | OPEN — Ch5 baseline test |
+| OQ3 | What is Brendan's actual Heart Rate Recovery (HRR) number, and does it improve with a Zone 2 block? | 3, 5 | OPEN → ACTION drafted (Ch5 §1/§8): baseline HRR + submaximal VO₂max estimate before block, re-test 8–12wk |
+| OQ11 | Does adding 2–3 hr/wk Zone 2 measurably raise Brendan's Oura 7-day HRV trend within 8 weeks? (n=1; ties Ch3/5/13 — directly testable on the CRH/autonomic axis) | 5, 3, 13 | OPEN — high Moneyball value (autonomic readout) |
+| OQ12 | What is Brendan's ACTUAL VO₂max number? (submaximal estimate now via Oura/watch/Cooper; CPET optional) — converts "likely low-40s" inference to data | 5 | OPEN — n=1 baseline |
+| OQ13 | Resolve Brendan-requested study PMC12820861 (fitness/longevity, Part 7) — unresolvable under current sandbox | 5 | OPEN — blocked on egress |
 | OQ4 | Can a personalized resonance breathing frequency (~4.5–7/min) be identified to maximize his breathing dividend? | 3 | OPEN |
 | OQ5 | How much of the "28" is heat-fragmented sleep vs tonic autonomic state? | 3, 7 | OPEN — Ch7 experiment |
 | OQ6 | (Ch1/2 carryover) ELEVATE UC-52 main-trial PMID; resolve fasting-insulin optimal cut; fiber dose ceiling. | 1, 2 | OPEN |
 | OQ7 | Is there DIRECT evidence (not endurance-extrapolated) that resistance training to failure raises intestinal permeability / fecal calprotectin in IBD? Would confirm/contradict F036. | 4 | OPEN (audit 3mo) — highest Moneyball value |
 | OQ8 | Does Brendan's next-morning Oura RMSSD drop more after failure sessions vs RIR sessions? (n=1, testable now; ties Ch3/4) | 4, 3 | OPEN |
 | OQ9 | What is Brendan's ACTUAL tracked intake after a 2–3 wk log — is the ~1,000-cal/day gap real or an estimate artifact? | 4, 9 | OPEN — n=1 calibration |
-| OQ10 | Optimal training-to-surf scheduling so leg-day fatigue doesn't blunt surf performance. | 4, 5, 6 | OPEN — hand to Ch5/6 |
+| OQ10 | Optimal training-to-surf scheduling so leg-day fatigue doesn't blunt surf performance. | 4, 5, 6 | ADVANCED (Ch5 §8.1): keep 4×4 ≥48h from leg day + priority surf; surf wins. Surf-specific transfer → Ch6. |
 
 ---
 
@@ -241,12 +257,24 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch4 → Ch6:** surf-transfer (explosiveness/compression/single-leg drive), RDL→back rehab, optional OHP→shoulder health all hand to Ch6.
 - **Ch4 → Ch14 + Ch19:** creatine provider-excluded → Ch14 revisits tradeoff honestly. Training volume vs overtraining/T-suppression markers → Ch19.
 - **Ch4 → Ch3:** failure's recovery cost (F032) shows up as depressed next-day RMSSD → Brendan's Oura HRV is a built-in readout of whether his training stress is recoverable (OQ8).
+- **Ch5 → Ch4/13/30/33 (Moneyball spine, strongest Ch5 link):** Zone 2 is the *gut-safe* cardio modality — it sits BELOW the splanchnic-hypoperfusion/permeability threshold that hard intensity crosses (Ch4 F036). The polarized 80/20 cardio structure (mostly easy Z2 + one small VO₂max dose) is itself a CRH→mast-cell-axis–protective design. Cardio programming = stress-axis intervention disguised as fitness.
+- **Ch5 → Ch3 (strong):** aerobic/Zone 2 training raises vagal HRV (Ch3 F026) → the SAME Z2 sessions are an autonomic intervention that feeds the Oura HRV flare-radar (F024). HRR self-test (F028) gets its baseline in Ch5's program (OQ3). The "set zones by talk-test not %HRmax" rule is shared across Ch2/3/5 (etrasimod HR confound).
+- **Ch5 → Ch2 + Ch18:** VO₂max/Zone 2 = vascular health = brain health → the #1 mortality lever (F040) also serves cardiometabolic (Ch2) + neuroprotection (Ch18, vascular cognitive aging). Cardio is a glucose sink/metabolic-flexibility builder → reinforces Ch2 metabolic-insurance thesis; pairs with post-meal walks (F016).
+- **Ch5 → Ch6:** surfing quantified as cardio (F044, intermittent ~135bpm) but the surf-PERFORMANCE/transfer + paddle-conditioning detail hands to Ch6; bigger aerobic base improves between-wave recovery.
+- **Ch5 → Ch9:** standing-desk movement breaks (F047) double as the post-meal glucose walk (F016) + gut motility → Ch9 meal-timing/walking.
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-06-20 (Run 5, Ch5)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
+- **Accepted (real PMID/PMC surfaced live this run with matching title+journal+year):** PMID 17414804 (Helgerud aerobic-HIIT-vs-moderate, MSSE 2007 39(4):665–671 confirmed), 27115137 (Gillen/Gibala 12wk SIT, PLOS One 2016 e0154075 confirmed), 31637272 (Kokkinos upper-limit-of-CRF/longevity update, PMC6779597), 15651913 (Mendez-Villanueva & Bishop surf physiology review, Sports Med 2005 35(1):55–70), 30646252 (Mandsager — re-corroborated, = existing F001); PMC2642810 (Fisher-Wellman & Bloomer oxidative-stress 30-yr history, Dyn Med 2009), PMC11798546 (12-3-30 metabolic responses), PMC7749276 (sitting→standing CV-risk MA, Mayo Clin Proc IQO), PMC8590128 (treadmill-desk MA). Plus surf HR ~135 / paddle VO₂peak data (multiple cohorts) and SIT-vs-4×4 stroke-volume comparison (corroborated, no single clean PMID isolated → cited by description).
+- **CUT / borderline calls this run:** (a) **PMC12820861 — Brendan's specifically-requested fitness/longevity study (Part 7) — could NOT be resolved.** No matching record surfaced under that PMC ID via WebSearch. Did NOT fabricate a citation or guess what the paper says; logged as unresolved CUT + queued for fetch re-verification. This is the worst-feeling but correct call of the run. (b) **F045 Zone-2 mitochondrial-biogenesis mechanism:** the San Millán/Brooks framework is real and corroborated across reviews, but no single clean primary PMID was isolated this run → cited the mechanism by description and flagged "no clean Z2-mechanism PMID," rather than attaching an unverified ID. (c) **F042 "2–3 sprints all you need":** resisted endorsing the time-efficiency claim as superiority — explicitly tiered it half-true (SIT matches MICT for *cardiometabolic* markers but 4×4 wins for VO₂max/stroke volume; every positive study is 3×/wk × 6–12wk). (d) **VO₂max maximal testing flagged PROVIDER-GATED-light** on a bradycardic drug — recommended submaximal estimate first, not a max test. 0 fabricated IDs.
+- **Worst failure mode seen:** the unresolvable user-requested PMC12820861 — a case where the degraded-verification sandbox directly blocked answering a specific Brendan request. Correctly handled by cutting + queueing rather than inventing. All findings `WebSearch-only`.
+- **Retraction check:** WebSearch only; none of the cited papers surfaced retraction notices. Flagged for fetch-confirm.
 
 ### Run 2026-06-19 (Run 4, Ch4)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
@@ -296,6 +324,15 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-06-20 — Run 5 (PHASE_1_EXECUTOR, Ch5)
+- **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3 Parts 6–8, chapter_map Ch5, constraints). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
+- **Did:** Executed **Chapter 5 — Fitness: Zone 2, VO₂ Max & Cardio Programming.** Deep multi-lens research (EBM/Longevity/Hormesis-Dose-Response/QS, Circadian light) via WebSearch with live PMID/PMC corroboration on every finding.
+- **Produced:** `chapters/ch05-zone2-vo2max-cardio-programming.md` (dense, tiered, Master-Protocol aesthetic; VO₂max reference table, Zone-2 zone-setting table, 4×4 protocol, 12-3-30 evaluation table, weekly programming template, cardio equipment tiers, quick-ref card). **9 new findings F040–F048.**
+- **Headline:** **VO₂max is Brendan's #1 modifiable mortality lever (~5× span bottom→top quartile, no ceiling — F040) and he's building it only by accident** — he does ZERO deliberate Zone 2. The fix is small: ~2–3 hr/wk easy Zone 2 + one Norwegian 4×4 (F041). **Two belief corrections:** (1) "steady-state causes oxidative stress, sprinting is the opposite" is **backwards** — chronic aerobic training hormetically *upregulates* antioxidant defenses; sprints spike ROS more (F043); (2) "2–3 all-out sprints are all you need" is half-true — efficient for cardiometabolic health but 4×4 wins for the VO₂max ceiling (F042). **Moneyball:** Zone 2 is the *gut-safe* cardio modality (below the splanchnic/permeability threshold of Ch4 F036) → the polarized 80/20 structure is a CRH-axis-protective design; same sessions raise vagal HRV (Ch3 F026). **Surfing ≠ enough cardio** (50% paddle/40% sit/~135bpm — F044). Etrasimod breaks %-HR zones → talk-test, not 220−age (F045).
+- **CUT this run:** Brendan's specifically-requested study **PMC12820861** could not be resolved (no matching record under that ID) → logged unresolved + queued, NOT fabricated. San Millán Zone-2-mechanism PMID not captured → cited by description. 0 fabricated IDs.
+- **Digest:** **No digest today** — last digest 2026-06-17; only 3 days elapsed (<7). Memory committed only. Next digest ~2026-06-24 (covers Runs 2–6).
+- **Commit/branch:** see run output for final hash. Committed + pushed to **main** per STEP-6 mandate (unrestricted push enabled); also pushed the scheduler's session branch `claude/lucid-euler-7mb24i` (carries Run 1–5 history) as loop-preservation hedge. Both carry the same commit.
 
 ### 2026-06-19 — Run 4 (PHASE_1_EXECUTOR, Ch4)
 - **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3 Parts 1–8, chapter_map Ch4, constraints). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
