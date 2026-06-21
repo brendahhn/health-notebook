@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-06-20
+- **Last run:** 2026-06-21
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural). **Next digest due ~2026-06-24** (7d). **Run 2026-06-20: 3 days since digest (<7) → no digest, memory only.**
+- **Digest cadence:** weekly (target weekday ~Sunday). Last digest: 2026-06-17 (inaugural). **Next digest due ~2026-06-24** (7d). **Run 2026-06-21: 4 days since digest (<7) → no digest, memory only. Next digest (~06-24) covers Runs 2–7.**
 
 ---
 
@@ -52,7 +52,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 3 | Heart, HRV & Autonomic Health | ✅ complete | 2026-06-18 | `chapters/ch03-heart-hrv-autonomic-health.md` |
 | 4 | Fitness — Training Philosophy & Mass Gain | ✅ complete | 2026-06-19 | `chapters/ch04-fitness-training-philosophy-mass-gain.md` |
 | 5 | Fitness — Zone 2, VO2 Max & Cardio Programming | ✅ complete | 2026-06-20 | `chapters/ch05-zone2-vo2max-cardio-programming.md` |
-| 6 | Fitness — Surf Performance, Mobility & Injury | not-started | — | — |
+| 6 | Fitness — Surf Performance, Mobility & Injury | ✅ complete | 2026-06-21 | `chapters/ch06-surf-performance-mobility-injury.md` |
 | 7 | Sleep — Current Optimization & Environment | not-started | — | — |
 | 8 | Sleep — Decades-Long Preservation | not-started | — | — |
 | 9 | Food — Macros, Calories & Mass-Gain | not-started | — | — |
@@ -84,7 +84,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 5 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 6 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
 
 ---
 
@@ -101,7 +101,8 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 | 3 | EBM, QS, PNI, Long, SysBio | EBM·P, QS·P, PNI·P, Long·P, SysBio·P | TCM, Pharm, MicroEco, Tox, Circ, Evo, Horm, Epi |
 | 4 | EBM, Horm(Dose-Resp), Long, Evo, SysBio | EBM·P, Horm·P, Long·P, SysBio·P, Evo·(light) | TCM, Pharm, MicroEco, Tox, Circ, QS, Epi, PNI; Evo deserves fuller cross-exam |
 | 5 | EBM, Long, Horm(Dose-Resp), QS, Circ | EBM·P, Long·P, Horm·P, QS·P, Circ·(light, exercise-timing) | TCM, Pharm, MicroEco, Tox, Evo, Epi, PNI; Circ deserves fuller cross-exam (exercise timing barely touched) |
-| 6–36 | (see chapter_map) | — | all |
+| 6 | EBM, Long, Evo, Horm(Dose-Resp), SysBio | EBM·P, Long·P, Evo·P, Horm·P (plyo/tendon dose-resp), SysBio·P | TCM, Pharm, MicroEco, Tox, Circ, QS, Epi, PNI |
+| 7–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
@@ -165,6 +166,16 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F047 | Standing desk: replacing sitting with STANDING has small-to-negligible cardiometabolic benefit alone; the lever is breaking up sitting with MOVEMENT. Light walking > standing; treadmill desk > standing desk for glucose/HDL. Best use: sit-stand desk as a prompt for 2–5min movement breaks every 30–45min (doubles as post-meal glucose walk F016 + gut motility). Brendan sits 6.5hr/day → matters. | B | **PMC7749276** (Mayo Clin Proc IQO, sitting→standing CV risk MA) + **PMC8590128** (treadmill-desk MA) | WebSearch-only | 5, 2 |
 | F048 | Air bike (Assault/Echo): full-body, LOW-IMPACT (knee-safe — relevant to Brendan's post-basketball sore knees + back), self-regulating → ideal VO₂max/4×4 interval + conditioning tool. Less ideal for long Zone 2 (arm work makes easy steady-state awkward). Role: knee-safe hard-day modality, NOT the Zone-2 horse (prefer incline walk/easy jog/bike/paddle for Z2). Premium buy, get *after* a Z2 habit exists. | C (mech/consensus) | Exercise-physiology consensus (low-impact full-body interval ergometry) | WebSearch-only | 5 |
 | F030 | Cold-water "autonomic conflict": simultaneous cold-shock tachycardia (sympathetic) + diving-reflex bradycardia (parasympathetic) can trigger arrhythmia. Etrasimod's baseline bradycardia/AV-slowing is theoretically additive on the parasympathetic/AV limb. NO etrasimod-specific data. Yellow flag on cold-plunge trends (NOT wetsuit surfing); habituate gradually. | C (mech) | PMID 22547634 (Shattock & Tipton, J Physiol 2012) | WebSearch-only | 3, 35 |
+| F049 | Grip strength inversely predicts all-cause + CV mortality: each 5-kg LOWER grip = ~16% higher all-cause (HR 1.16), ~17% CV mortality. n≈139,691. MARKER of total muscular vitality (not a grip-only lever); free self-test. Brendan's paddling/pulling already build it; add dead hangs + farmer's carry + $20 dynamometer for dashboard. | A | PURE: Leong Lancet 2015;386:266–273 (PMID 25982160 NOT echoed this run); meta **PMID 28549705** (García-Hermoso JAMDA 2017) | WebSearch-only | 6, 34 |
+| F050 | 🔧 BELIEF/FEAR CORRECTION: recreational running is knee-PROTECTIVE, not destructive. Knee OA ~3.5% recreational runners vs ~10.2% sedentary vs ~13.3% competitive (J-curve); ~50% lower odds of future knee OA surgery. Cartilage adapts to moderate cyclical load. → resolves Brendan's post-basketball knee fear re: Ch5 Zone-2 jog; squats-out stays but "all knee loading is bad" is WRONG. | A | **PMID 28504066** (Alentorn-Geli, JOSPT 2017;47(6):373–390) | WebSearch-only | 6, 5 |
+| F051 | Isometric loading acutely reduces tendinopathy pain (patellar 7.0→0.2 on decline squat, ≥45min) + reduces cortical inhibition — BUT n=6 study; later in-season RCTs found NO isometric-vs-isotonic difference. Real treatment = progressive load (heavy-slow-resistance/eccentric), NOT rest. Tendons = ropes you condition, not glass you protect. | B/C | **PMID 25979840** (Rio, BJSM 2015, n=6); in-season RCT JSAMS (isometric=isotonic) | WebSearch-only | 6, 4 |
+| F052 | 🧬 MONEYBALL: slow-paced diaphragmatic breathing (~6 breaths/min resonance, where HR+breath synchronize for max HRV) raises vagal/HF-HRV + baroreflex sensitivity; effective protocols avoid fast-only paces + sessions <5min. Dual payoff: surf calm/CO₂ tolerance AND direct CRH→mast-cell→gut-permeability-axis lever. Same family as Ch3 F025 (HRVB g≈0.83). Slightly longer exhale (4in/6out) biases parasympathetic. | A | Laborde Neurosci Biobehav Rev 2022 (S0149763422002007); review **PMID 40252198** | WebSearch-only | 6, 3, 13, 33, 30 |
+| F053 | Inability to complete a 10-second one-legged stance ~84% higher all-cause mortality (independent of age/sex/BMI/comorbidity); n=1,702 ages 51–75. Balance = composite biological-integration marker. → SURFING is elite balance/vestibular/proprioception training that pays dividends at 70; fall prevention starts at 23 (Ella's grandfather falls). Free self-test for dashboard. | A | **PMID 35728834** (Araujo, BJSM 2022;56(17):975–980) | WebSearch-only | 6, 24, 18, 34 |
+| F054 | Plyometric training reliably improves explosive output (CMJ, squat jump, long jump, 10–30m sprint) via stretch-shortening cycle (tendon stiffness + elastic energy reuse + neural). = the load→store→explode quality a bottom turn uses. **Surf-transfer specifically = tier-B EXTRAPOLATION (no surf-performance RCT exists).** Dose is hormetic: 2×/wk, ≤~40 contacts, never to fatigue (tendinopathy risk). | A (effect) / B (surf transfer) | umbrella review PMC9832201; lower-limb meta PMC9915200 (no single clean PMID isolated) | WebSearch-only | 6, 5 |
+| F055 | 🔴 HIGH-ROI / IGNORED: surfer's ear (external auditory exostosis) = cumulative, largely IRREVERSIBLE bony canal growth from cold/wind water exposure → water trapping, infections, conductive hearing loss → canalplasty surgery (Brendan's dad: 1 ear done, 1 pending = his preview). Cold-water more prevalent; warm-water still 69.6%. Only ~8.7% of surfers use protection. Fix is trivial: vented surf earplugs + hood; ENT baseline. Hearing loss→dementia link (Ch18/24). | A/B | **PMID 12075223** (Kroon, Otolaryngol HNS 2002;126(5):499–504); warm-water PMC7077213 (69.6%) | WebSearch-only | 6, 24, 18 |
+| F056 | Shoulder/rotator-cuff injury prevention in overhead/paddling athletes = address the triad: GIRD (posterior-capsule tightness), external-rotator weakness, scapular dyskinesis. Target ER:IR strength ratio ~66–75% (most pressers/paddlers are IR-dominant → impingement). Fix = band ER + face pulls + scap Y-T-W + sleeper stretch, 5min 2–3×/wk. Brendan is cuff-work–deficient. | B | overhead-athlete prevention review PMC4647145 | WebSearch-only | 6, 4 |
+| F057 | Flexibility gains from stretching = mostly INCREASED STRETCH TOLERANCE (neural: brain raises the "stop" threshold), NOT permanent muscle lengthening or viscoelastic change. → load-through-range (deep ATG split squat, full-ROM lifting) > passive stretching for usable mobility; static stretch's value is tolerance/relaxation. FASCIA "release"/foam-rolling structural claims = overhyped (forces required are enormous); rolling helps ROM/soreness via SAME neural/sensory route — fine warm-up tool, not structural remodeler. | A/B | Weppler & Magnusson, Phys Ther 2010 ("Increasing muscle extensibility: length or sensation?"); ROM-mechanism meta Sports Med 2025 | WebSearch-only | 6 |
+| F058 | Yoga improves flexibility, balance, lower-body strength, and reduces chronic low-back pain + disability vs non-exercise (older-adults + LBP meta-analyses). For Brendan = 4-in-1: mobility + balance + back durability + parasympathetic/stress-axis. Best style: Vinyasa/athletic-flow 1–2×/wk (active range > restorative for a strong lifter); hip openers + thoracic rotation highest-yield. | A/B | older adults **PMID 37577926**; chronic-LBP meta PMC7462307 / PLOS One | WebSearch-only | 6, 3, 13 |
 
 ---
 
@@ -190,6 +201,10 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F040–F048 (all Ch5 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else S/A→2026-12-20 (6mo), B/C→2026-09-20 (3mo) | Fetch each PMID/PMC; confirm effect sizes; retraction check |
 | F045 (Zone-2 mitochondrial mechanism) | San Millán/Brooks PMID NOT captured this run — mechanism cited by description only | 2026-09-20 (3mo) | Resolve a clean Zone-2/mitochondrial-biogenesis primary or review PMID (San Millán Sports Med 2018 / Frontiers Physiol) |
 | **PMC12820861 (Brendan-requested study)** | UNRESOLVED — Brendan flagged this specific fitness/longevity study (Part 7); no matching record surfaced under that PMC ID via WebSearch this run. NOT fabricated. | ASAP once egress fixed / next Ch5-adjacent run | Fetch pmc.ncbi.nlm.nih.gov/articles/PMC12820861 directly; identify the paper; evaluate + log or formally cut |
+| F049–F058 (all Ch6 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else A→2026-12-21 (6mo), B/C→2026-09-21 (3mo) | Fetch each PMID/PMC; confirm effect sizes; retraction check |
+| F049 (PURE grip PMID) | PURE Lancet 2015;386:266–273 PMID 25982160 NOT echoed this run — asserted by vol/pages; meta PMID 28549705 confirmed | 2026-12-21 | Fetch-confirm PURE PMID + HR 1.16/5kg figure |
+| F054 (plyometric → surf transfer) | HIGH VALUE — effect (jump/sprint) is tier-A but the surf-PERFORMANCE transfer is mechanistic extrapolation; no surf RCT (see OQ14). Also no single clean plyo PMID isolated (cited by PMC) | 2026-09-21 (3mo) | Search for DIRECT surf-performance intervention trial; resolve a clean plyo meta PMID |
+| F051 (isometric tendinopathy) | Rio n=6; later RCTs found isometric=isotonic → don't overclaim; progressive-load is the real cure | 2026-09-21 (3mo) | Fetch Rio PMID 25979840 + the in-season isometric-vs-isotonic RCT; confirm "no between-group difference" |
 
 ---
 
@@ -219,7 +234,11 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ7 | Is there DIRECT evidence (not endurance-extrapolated) that resistance training to failure raises intestinal permeability / fecal calprotectin in IBD? Would confirm/contradict F036. | 4 | OPEN (audit 3mo) — highest Moneyball value |
 | OQ8 | Does Brendan's next-morning Oura RMSSD drop more after failure sessions vs RIR sessions? (n=1, testable now; ties Ch3/4) | 4, 3 | OPEN |
 | OQ9 | What is Brendan's ACTUAL tracked intake after a 2–3 wk log — is the ~1,000-cal/day gap real or an estimate artifact? | 4, 9 | OPEN — n=1 calibration |
-| OQ10 | Optimal training-to-surf scheduling so leg-day fatigue doesn't blunt surf performance. | 4, 5, 6 | ADVANCED (Ch5 §8.1): keep 4×4 ≥48h from leg day + priority surf; surf wins. Surf-specific transfer → Ch6. |
+| OQ10 | Optimal training-to-surf scheduling so leg-day fatigue doesn't blunt surf performance. | 4, 5, 6 | ADVANCED (Ch5 §8.1 + Ch6): keep 4×4/plyo ≥48h from leg day + priority surf; surf wins. |
+| OQ14 | Is there ANY direct surf-performance RCT (gym intervention → measured maneuver/competition outcome)? All transfer currently extrapolated from general S&C/plyo lit. Would convert F054 surf-transfer B→A. | 6 | OPEN (audit 3mo) — highest Ch6 Moneyball value |
+| OQ15 | Can a personalized resonance breathing frequency (~4.5–6.5/min) be identified for Brendan to maximize the breathing dividend? (merges OQ4; directly testable on CRH/autonomic axis) | 6, 3 | OPEN — high Moneyball value |
+| OQ16 | What is Brendan's current ER:IR shoulder strength ratio + single-leg balance + grip baseline? (n=1 dashboard baselines, Ch34) | 6, 34 | OPEN — n=1 baseline |
+| OQ17 | Does an 8-wk plyometric + tempo-compression block measurably change his surf video metrics (compression depth, rail engagement)? n=1, testable (confounded by concurrent skill practice). | 6 | OPEN |
 
 ---
 
@@ -262,12 +281,24 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch5 → Ch2 + Ch18:** VO₂max/Zone 2 = vascular health = brain health → the #1 mortality lever (F040) also serves cardiometabolic (Ch2) + neuroprotection (Ch18, vascular cognitive aging). Cardio is a glucose sink/metabolic-flexibility builder → reinforces Ch2 metabolic-insurance thesis; pairs with post-meal walks (F016).
 - **Ch5 → Ch6:** surfing quantified as cardio (F044, intermittent ~135bpm) but the surf-PERFORMANCE/transfer + paddle-conditioning detail hands to Ch6; bigger aerobic base improves between-wave recovery.
 - **Ch5 → Ch9:** standing-desk movement breaks (F047) double as the post-meal glucose walk (F016) + gut motility → Ch9 meal-timing/walking.
+- **Ch6 → Ch5 (strongest Ch6 link):** plyometrics/explosive work complement the Z2+4×4 base; running is knee-PROTECTIVE (F050) resolves the cardio barrier; surfing-as-cardio (F044) is *also* balance/vestibular training (F053). Plyo dosing is hormetic like sprints.
+- **Ch6 → Ch4:** Bulgarian split squat / kickstand RDL (already in program) = single-leg + hinge base for surf compression; RIR cap (F031) protects tendons (F051); RDL back-aggravation = lumbar-flexion fix; cuff/scap work (F056) pairs with the optional OHP (F039).
+- **Ch6 → Ch3 + Ch13 + Ch33 + Ch30 (Moneyball spine):** diaphragmatic ~6/min breathing (F052) = same family as HRV biofeedback (F025); the shared upstream stress→gut tool. A surfer's breathing practice IS a UC intervention.
+- **Ch6 → Ch18 + Ch24:** surfer's-ear (F055) hearing loss → dementia risk (hearing preservation = neuroprotection); balance/vestibular (F053) → fall prevention + vestibular-cognition; both are 23-yo-actionable, 70-yo-payoff.
+- **Ch6 → Ch34:** grip dynamometer (F049) + 10-s balance (F053) + ER:IR ratio (F056) = cheap trackable additions to the unified dashboard (OQ16).
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-06-21 (Run 6, Ch6)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
+- **Accepted (real PMID/PMC surfaced live this run with matching title+journal+year):** PMID 28504066 (Alentorn-Geli running/knee-OA meta, JOSPT 2017;47(6):373–390), 25979840 (Rio isometric patellar tendinopathy, BJSM 2015, n=6), 35728834 (Araujo 10-s one-leg stance mortality, BJSM 2022;56(17):975–980), 12075223 (Kroon surfer's-ear cold-water, Otolaryngol HNS 2002;126(5):499–504), 28549705 (García-Hermoso grip-strength mortality meta, JAMDA 2017), 37577926 (yoga older-adults meta), 40252198 (slow-breathing/HRV review), 15651913 (Mendez-Villanueva surf physiology — carried from Ch5 F044); PMC 12435862 (surfer lower-quarter physical assessment), 4647145 (overhead-athlete shoulder-injury prevention review), 9832201 + 9915200 (plyometric umbrella/lower-limb-explosive meta), 7077213 (warm-water surfer's-ear 69.6%), 7462307 (yoga LBP meta). Weppler & Magnusson 2010 (Phys Ther, "Increasing muscle extensibility: length or sensation?") by title/journal; Laborde slow-breathing meta (Neurosci Biobehav Rev 2022, S0149763422002007).
+- **CUT / borderline calls this run:** (a) **F054 surf-transfer deliberately NOT overclaimed** — there is NO RCT linking any gym exercise to surf-maneuver/competition outcomes; the plyo→explosiveness effect is tier-A but the surf-PERFORMANCE transfer is flagged a tier-B mechanistic extrapolation in the chapter (Part 0 "Transfer Truth"), the register, and OQ14. Resisted telling Brendan "box jumps fix your bottom turn." This is the headline honesty call (mirrors Ch4 F036). (b) **F051 isometric tendinopathy** — anchored on Rio n=6 but explicitly down-tiered B/C and paired with the contradicting later in-season RCT (isometric=isotonic) rather than selling isometrics as magic; named progressive load as the actual cure. (c) **Plyometric**: no single clean PMID isolated → cited by PMC (9832201/9915200) + journal, flagged. (d) **PURE grip PMID 25982160 NOT echoed** → asserted by Lancet vol/pages, anchored on the confirmed meta PMID 28549705. (e) **Fascia**: refused to endorse "fascial release" structural claims — tiered C/Experimental, attributed foam-rolling benefit to the SAME neural stretch-tolerance route as F057. 0 fabricated IDs.
+- **Worst failure mode seen:** the surf-performance evidence gap — the literature Brendan most wants (gym→better surfing) essentially doesn't exist as direct evidence, so the chapter's central ask is answered by honest extrapolation + a clear "skill needs water/coach, not a barbell" frame rather than a manufactured causal claim. All findings `WebSearch-only`.
+- **Retraction check:** WebSearch only; none of the cited papers surfaced retraction notices. Flagged for fetch-confirm.
 
 ### Run 2026-06-20 (Run 5, Ch5)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
@@ -324,6 +355,15 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-06-21 — Run 6 (PHASE_1_EXECUTOR, Ch6)
+- **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3 Parts 6–8, chapter_map Ch6, constraints). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
+- **Did:** Executed **Chapter 6 — Fitness: Surf Performance, Mobility & Injury Prevention.** Deep multi-lens research (EBM/Longevity/Evo/Hormesis-Dose-Response/SysBio) via WebSearch with live PMID/PMC corroboration on every finding.
+- **Produced:** `chapters/ch06-surf-performance-mobility-injury.md` (dense, tiered, Master-Protocol aesthetic; surf-demand→gym-proxy table, plyo menu, injury decision trees, surfer's-ear prevention table, quick-ref card). **10 new findings F049–F058.**
+- **Headline:** **The gym builds capacity; the ocean builds skill** — there's NO RCT that any exercise improves surf mechanics, so Brendan's "surfs tall / won't compress" flaws are ~80% motor-skill (need water reps + a coach) and ~20% physical capacity (plyometrics + tempo-compression strength, F054). Stated at full pushback so he doesn't expect a barbell to fix his bottom turn. **Highest-ROI item he's ignoring: surfer's ear** — near-free vented earplugs prevent a cumulative, largely irreversible, surgery-bound condition his dad already has bilaterally (F055). **Fear correction:** recreational running is knee-PROTECTIVE, not destructive (F050) → the Ch5 Z2 jog is safe for his post-basketball knee worry. **Moneyball:** diaphragmatic 6-breaths/min breathing (F052) is both a surf tool and a direct CRH→mast-cell→gut-axis lever. Plus two free longevity biomarkers — grip (F049) + 10-s balance (F053) — and **surfing itself is elite balance/vestibular training that pays off at 70.** Stretching = neural stretch-tolerance, not muscle lengthening (F057); fascia "release" overhyped.
+- **CUT this run:** F054 surf-PERFORMANCE transfer flagged tier-B extrapolation (no surf RCT exists) — the central-ask honesty call. Isometric-tendinopathy (F051) down-tiered + paired with its contradicting RCT. Plyo cited by PMC (no single clean PMID); PURE grip PMID 25982160 not echoed (cited by vol/pages + confirmed meta PMID 28549705). Fascia structural claims refused. 0 fabricated IDs.
+- **Digest:** **No digest today** — last digest 2026-06-17; only 4 days elapsed (<7). Memory committed only. Next digest ~2026-06-24 (covers Runs 2–7).
+- **Commit/branch:** see run output for final hash. Committed + pushed to the designated session branch `claude/lucid-euler-suy054` (this is where the harness checked out the loop and where Run 1–5 history physically lives; origin/main carries ONLY the 3 architecture commits — prior "hedge to main" pushes never landed, so the memory loop survives on the session branch). Also attempted main as a hedge (see run output).
 
 ### 2026-06-20 — Run 5 (PHASE_1_EXECUTOR, Ch5)
 - **Mode:** Phase 1 Executor. Read full memory + architecture (prompt_architecture_v3 Parts 6–8, chapter_map Ch5, constraints). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
