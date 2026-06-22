@@ -1,0 +1,93 @@
+# IDEA QUEUE — Brendan's Running Backlog for the Health Robot
+
+> Brendan dumps ideas here whenever inspiration strikes. The robot does NOT touch this during
+> Phase 1 (it finishes the 36 chapters first — no rush on anything below). Once Phase 2 begins,
+> the robot checks this file FIRST each run and pulls the highest-value unstarted item that
+> matches the current run's available time.
+>
+> HOW BRENDAN ADDS IDEAS: just paste a block at the bottom under "INBOX (unsorted)". Don't worry
+> about tagging — the robot sorts new inbox items into the right TYPE on its next Phase 2 run and
+> reports what it filed in the weekly digest. A raw dump like "hey I like all these, hit them
+> whenever" is exactly the right way to add work.
+>
+> HOW THE ROBOT USES THIS:
+> - Never delete an item. Change its STATUS only: queued → exploring → done (with date + repo link).
+> - Respect TYPE (set the depth of the work):
+>     [CHAPTER]  = full chapter-depth research, dense Master-Protocol artifact in /chapters/.
+>                  Propose it as a new chapter in NEW_THREADS; once Brendan approves, it becomes
+>                  a real chapter in CHAPTER_STATUS.
+>     [QUICK]    = a focused answer, not a whole chapter. Write it to /chapters/quick/ as a short
+>                  dense note, log key findings, surface in the digest. Same verification bar.
+>     [BEHAVIOR] = NOT research. This is a note about how the robot itself should operate. The
+>                  robot does NOT act on these silently and does NOT edit its own prompt. It
+>                  surfaces the item in the digest under "DECISIONS NEEDED FROM YOU" with a
+>                  recommendation, so Brendan can fold it into the prompt via a reviewed Claude
+>                  Code session. Behavior notes are for humans to action, not the robot.
+> - All normal rules still apply: verification discipline (real PMID/DOI or cut), provider-gating
+>   on anything touching dose/supplement/med changes, Moneyball ranking, honest pushback.
+
+---
+
+## ACTIVE QUEUE
+
+### [CHAPTER] candidates (full-depth, propose as new chapters)
+- **Sleep deep-dive + surrounding concepts** — "I want to learn a LOT about sleep and any
+  surrounding concepts." Status: queued. Note: Ch 7-8 exist; this is an expansion/Phase-2
+  cross-examination, likely best as lens cross-examination on the existing sleep chapters PLUS
+  new-literature scout, rather than a brand-new chapter. Robot to decide and propose.
+- **Cost-per-day clean eating system** — 5-10 unique breakfasts / lunches / dinners + snacks,
+  real prices from Trader Joe's / Costco / Ralphs / Vons-Pavilions in North County San Diego
+  (NO made-up prices — verify current prices or label them estimates). Each day must hit macro,
+  micro, calorie, and protein goals. Feasible sit-down meals. Sauces/Indian/Asian/Mexican, all
+  clean ingredients. Include the "how to make Asian food without soy — is soy worth it?" question.
+  Status: queued. Strong [CHAPTER] candidate.
+- **Walking biomechanics & posture** — full landscape. Status: queued.
+
+### [QUICK] hits (focused answers, not chapters)
+- **10 simplest things to add to the day for easy clean calories** (oats, etc.). Status: queued.
+- **Eat with the seasons** — seasonal eating framework for his area. Status: queued.
+- **Mass-gain granola recipe + ingredients** (clean, hits his constraints). Status: queued.
+- **Secret superfoods** — chia, broccoli sprouts, and the wider "underrated density" set.
+  Status: queued. (Note: broccoli sprouts already touched in Master v2 — extend, don't repeat.)
+- **Summarize all testing Brendan should get done** — consolidate across chapters. Status: queued.
+  (Note: overlaps heavily with Ch 34 Biomarkers — robot should fold this into / cross-reference
+  that chapter rather than duplicate.)
+- **Best morning hot tea for Brendan** — given histamine, CYP, UC, OAS constraints. Status: queued.
+- **Aftershave + deodorant + chapstick recommendations** — clean ingredients, no fragrance/
+  endocrine disruptors, membrane-route carrageenan check on the chapstick. Status: queued.
+- **Is antiperspirant bad for me?** — "I use Dr. Squatch and smell like shit by noon." Evaluate
+  antiperspirant vs deodorant honestly (aluminum question, the actual evidence), and solve the
+  practical problem. Status: queued. (Pairs with the deodorant item above.)
+- **How to properly cyclic sigh** — exact protocol, common mistakes. Status: queued.
+  (Note: Master v2 already prescribes it — this is the how-to detail layer.)
+
+### [BEHAVIOR] notes (for Brendan to fold into the prompt via Claude Code — robot surfaces, doesn't act)
+- "If I toss you questions/ideas, research them over the course of the week and have a solid
+  answer by Monday; keep exploring other rabbit holes in the meantime." → This is a cadence
+  preference. Recommendation: already mostly satisfied by the weekly-digest + idea-queue design;
+  confirm the Monday digest day in STEP 7.
+- "Refer back to old notes — reflect on concepts that got swept under the rug and may be
+  applicable now that we're running in exploratory mode." → Maps to Phase 2 (B3) literature
+  scout + a new 'revisit old open questions' behavior. Recommendation: add a line to STEP 3B.
+- "Dive into more topics and apply every lens everywhere when running low on topics." → This is
+  literally the Phase 2 (B2) lens cross-examination engine. Already covered; no change needed.
+- "When low on content I'll send my X (Twitter) likes so you can see how I think." → Future
+  input channel. Recommendation: when it happens, paste them into INBOX below as a [CHAPTER] or
+  [QUICK] dump; no prompt change needed.
+- "Didn't go down enough rabbit holes — only hit specifics. Stress-test the work with another
+  AI." → This is FEEDBACK ON RESEARCH DEPTH, not a topic. Recommendation: if chapters are coming
+  back too narrow, strengthen the "search broadly, follow rabbit holes, do NOT surface-skim"
+  language in STEP 3A, and consider a Phase 2 "adversarial self-review" pass. Action via Claude
+  Code, reviewed.
+
+---
+
+## INBOX (unsorted — Brendan dumps here, robot files on next Phase 2 run)
+
+_(empty — paste new idea blocks here anytime)_
+
+---
+
+## DONE (archive — never deleted)
+
+_(none yet)_
