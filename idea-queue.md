@@ -84,7 +84,49 @@
 
 ## INBOX (unsorted — Brendan dumps here, robot files on next Phase 2 run)
 
-_(empty — paste new idea blocks here anytime)_
+## DUMP 2026-06-23
+
+Weekly-cadence preference: if I toss questions/ideas, research them over the week, solid answer by Monday; keep exploring other rabbit holes meanwhile.
+
+Want to send it down rabbit holes / explore like an agent.
+
+Build a calendar/schedule: not just daily — bulk cycles, when to test VO2, loading phases, when to get bloodwork. “If today is X, what dates/frequency should these be on my calendar.”
+
+Tier list of most important things to implement, a priority list, ranked WITHIN tiers too.
+
+Feedback: didn’t go down enough rabbit holes, only hit specifics — go deeper, stress-test the work with another AI.
+
+Eat with the seasons.
+
+“Cost per day eating”: 5–10 days, 5–10 unique breakfasts/lunches/dinners + snacks, real Trader Joe’s / Costco / Ralphs / Vons-Pavilions North County SD prices (NO made-up prices), each day hitting macro/micro/calorie/protein goals, clean ingredients, sit-down-feasible meals, sauces/Indian/Asian/Mexican. Include “how to make Asian without soy — is soy worth it?”
+
+10 simplest things to add to my day for easy clean calories (oats, etc.).
+
+Walking biomechanics and posture.
+
+Mass-gain granola recipe + ingredients.
+
+Secret superfoods (chia, broccoli sprouts, etc.).
+
+Summarize all the testing I should get done.
+
+Best morning hot tea for me.
+
+Refer back to old notes — reflect on concepts swept under the rug that may apply now in exploratory mode.
+
+When low on topics, apply every lens everywhere; dive into more topics.
+
+When low on content I’ll send my X (Twitter) likes to review and grasp how I think.
+
+Good aftershave, deodorant, and chapstick recommendations.
+
+How to properly cyclic sigh.
+
+Is antiperspirant bad for me? I use Dr. Squatch and smell bad by noon.
+
+What rec-league sport should I play — tennis, men’s pickup basketball, or BJJ?
+
+OUTPUT-STYLE REQUEST (route to [BEHAVIOR], not research): I want deliverables in the “Brendan Protocol Master v2” style — sectioned (§0, §1…), callout boxes, category-specific ranked tables, tier lists, decision trees, quick-reference cards, bang-for-buck alternatives with efficacy estimates. Treat that document’s format as the gold standard for synthesis outputs.
 
 ---
 
