@@ -57,7 +57,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 8 | Sleep — Decades-Long Preservation | ✅ complete | 2026-06-23 | `chapters/ch08-sleep-decades-long-preservation.md` |
 | 9 | Food — Macros, Calories & Mass-Gain | ✅ complete | 2026-06-24 | `chapters/ch09-food-macros-calories-mass-gain.md` |
 | 10 | Food — Micronutrients, Vitamins & Minerals | ✅ complete | 2026-06-25 | `chapters/ch10-food-micronutrients-vitamins-minerals.md` |
-| 11 | Food — Pesticides, Additives & Label Reading | not-started | — | — |
+| 11 | Food — Pesticides, Additives & Label Reading | 🔄 executing | 2026-06-26 | — |
 | 12 | Food — OAS, Specific Foods & Curious Items | not-started | — | — |
 | 13 | Stress & Emotional Resilience | not-started | — | — |
 | 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
