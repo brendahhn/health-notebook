@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-06-30
+- **Last run:** 2026-07-01
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-06-30 (Run 11) = Tuesday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
+- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-01 (Run 12) = Wednesday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
 
 ---
 
@@ -58,7 +58,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 9 | Food — Macros, Calories & Mass-Gain | ✅ complete | 2026-06-24 | `chapters/ch09-food-macros-calories-mass-gain.md` |
 | 10 | Food — Micronutrients, Vitamins & Minerals | ✅ complete | 2026-06-25 | `chapters/ch10-food-micronutrients-vitamins-minerals.md` |
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
-| 12 | Food — OAS, Specific Foods & Curious Items | executing | 2026-07-01 | — |
+| 12 | Food — OAS, Specific Foods & Curious Items | ✅ complete | 2026-07-01 | `chapters/ch12-oas-specific-foods-curious-items.md` |
 | 13 | Stress & Emotional Resilience | not-started | — | — |
 | 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
@@ -84,7 +84,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 11 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 12 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
 
 ---
 
@@ -107,11 +107,13 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 | 9 | EBM, MicroEco, SysBio, Circ, Evo | EBM·P, MicroEco·P (fiber-fermentation/butyrate/psyllium), SysBio·P (UC-energy/protein-distribution), Circ·P (meal-timing/late-eating), Evo·(light, hardgainer energy) | TCM, Pharm, Tox, QS, Horm, Long, Epi, PNI; Evo deserves fuller cross-exam |
 | 10 | EBM, SysBio, MicroEco, Evo, Long | EBM·P (RDA-vs-optimal, dose-response), SysBio·P (CYP-free micronutrient layer, absorption/interaction rules), MicroEco·P (oral-iron→dysbiosis, zinc-carnosine→barrier), Long·P (vit D/K2/longevity ceilings), Evo·(light, food-first/fat-matrix prior) | TCM, Pharm, Tox, Circ, QS, Horm, Epi, PNI; Evo deserves fuller cross-exam |
 | 11 | Tox/Exposure, EBM, MicroEco, Evo, SysBio | Tox·P (pesticides/glyphosate/additive exposure), EBM·P (emulsifier RCTs, sugar/LA evidence), MicroEco·P (butyrate/SCFA, maltodextrin-AIEC, xanthan degradation), SysBio·P (mucus-barrier/UPF axis), Evo·(light, ancestral whole-food prior) | TCM, Pharm, Circ, QS, Horm, Long, Epi, PNI; Evo deserves fuller cross-exam |
-| 12–36 | (see chapter_map) | — | all |
+| 12 | EBM, MicroEco, Pharm, Evo, SysBio | EBM·P (component-resolved allergy diagnostics, COSMOS/Cochrane cocoa, cooking-method GI/carotenoid data), MicroEco·P (30-plants/week diversity, sulforaphane/myrosinase), Pharm·P (dandelion, castor oil, gelatin/collagen — Pharmacognosy lens applied for the first time), Evo·(light, ancestral-mismatch framing on seasonal eating), SysBio·P (OAS immunology, latex-fruit vs pollen-food mechanism split) | TCM, PNI, Tox, Circ, QS, Horm, Long, Epi; Evo deserves fuller cross-exam |
+| 13–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
-curiosity + Moneyball.)*
+curiosity + Moneyball. Ch12 is the first chapter to apply Lens 12 (Pharmacognosy) as a priority
+lens — dandelion root, castor oil, and gelatin/collagen all evaluated through it.)*
 
 ---
 
@@ -251,6 +253,32 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F124 | Carrageenan → earlier UC relapse: double-blind RCT, UC patients in remission on a no-carrageenan diet randomized to carrageenan vs placebo capsules → carrageenan group relapsed earlier. ⚠️ **WEAK: small (~12 completers), and a published (industry-affiliated) critical review disputes the methodology**; lead author has a long carrageenan-critic track record. Supports the *existing* Big-Four carrageenan avoidance but is not strong stand-alone proof. | B/C | Bhattacharyya/Tobacman, *Nutr Healthy Aging* 2017;4(2):181–192, **PMID 28447072**; rebuttal McKim *Nutr Healthy Aging* 2019 | WebSearch-only | 11, 30 |
 | F125 | 🟢 REASSURANCE — xanthan gum is degraded by a **dedicated human gut-bacterial enzyme system** (a *Ruminococcaceae* sp. + *Bacteroides intestinalis*), acquired with industrialized diets. → xanthan is NOT in the same risk class as the Big Four/maltodextrin; fine in moderation (high doses loosen stool). Don't recoil at xanthan/guar/soy-lecithin/pectin on labels. | B/C (benign) | Ostrowski et al., *Nat Microbiol* 2022;7:556, **PMID 35365790** | WebSearch-only | 11, 33 |
 | F126 | Glyphosate IARC **Group 2A ("probably carcinogenic," 2015)**: *limited* human evidence (non-Hodgkin-lymphoma signal in **occupational sprayers**, NOT eaters), *sufficient* animal, *strong* genotoxicity. ⚠️ CONTESTED — **EPA/EFSA judged dietary-level non-carcinogenic**; general-population dietary exposure low. Biggest dietary route = **pre-harvest desiccation of oats/wheat/legumes** → organic oats > fearing fruit. Don't fearmonger. | B | IARC Monographs Vol 112 (2015); EPA/EFSA dissent | WebSearch-only | 11, 32, 1 |
+| F127 | OAS mechanism: IgE against birch/grass pollen (Bet v 1 PR-10 protein; Bet v 2 profilin) cross-reacts with structurally homologous heat/digestion-labile food proteins → reactions stay oropharyngeal because the protein denatures before systemic absorption. Contrast with heat-STABLE LTPs/storage proteins → systemic risk. | A | PMID 17689599 (Radauer/Breiteneder review); PMID 39278756 (Kato 2024/25 review); PMID 26140270/PMC4482820 (Popescu review); PMID 16815162 (Bohle cooked-birch-food mechanism) | WebSearch-only | 12 |
+| F128 | Cucumber is a real, NAMED cross-reactive OAS food — Cuc s 2 (profilin), part of the melon/cucumber (Cucurbitaceae) profilin cluster. Not just coincidence; fits the same mechanism family as the rest of Brendan's list. Ragweed-cluster link is review-cited only (weaker). | B (Cuc s2 as profilin food); C (ragweed-specific link) | Melon Cuc m 2 characterization PMID 12642849, 26989709, 16120089, 26989703; Popescu review PMID 26140270 | WebSearch-only | 12 |
+| F129 | 🔧 BELIEF CORRECTION: Banana + avocado reactions are most likely **latex-fruit syndrome** (chitinase Pers a 1/Mus a 2, hevein-domain homolog of latex Hev b 6) — NOT classic pollen-food/PR-10 syndrome. No Bet v 1 homolog found for avocado (checked directly — real absence). Latex-fruit syndrome carries higher systemic-reaction risk (~73% systemic vs ~27% oral-only per review synthesis, approximate). → worth latex-sensitization testing; these two foods don't belong on the "may improve with birch immunotherapy" side. | B/A | PMID 10069887 (Díaz-Perales chitinase/latex-fruit); PMID 7943998 (Blanco 1994); PMID 12218365 (Yagami 2002); DOI 10.3390/jcm13144222/PMC11278189 (Gromek 2024 review) | WebSearch-only | 12, 1 |
+| F130 | Peanut component-resolved diagnosis: Ara h 8 (PR-10) = mild oropharyngeal pattern (89.5% of Ara-h-8-mono-sensitized tolerated peanut/no reaction, n=144); Ara h 1/2/3 (storage proteins) + Ara h 9 (LTP) = classic systemic/anaphylactic allergy; Ara h 2 = best severity predictor. Brendan's own component pattern is untested. | A | PMID 15577846 (Mittag 2004); PMID 22738678 (Ara h 8 tolerance outcome study); PMID 26095653 (Ara h 2 severity) | WebSearch-only | 12 |
+| F131 | Tree nuts are NOT a monolith: hazelnut (Cor a 1 PR-10=mild; Cor a 9/14 storage=systemic marker), walnut (Jug r 5 PR-10=mild but only 94% vs whole-extract 44% positivity; Jug r 1/3 storage/LTP=systemic-leaning), almond (Pru du 1 PR-10=mild; Pru du 6 storage=systemic marker). Component testing would clarify which pattern is Brendan's. | A/B | DOI 10.1111/all.14430 (hazelnut); PMID 28070926 (walnut Jug r 5); DOI 10.1111/all.14613/PMC8247360 (almond Pru du 6) | WebSearch-only | 12 |
+| F132 | Stone fruit: Pru p 1 (PR-10) = mild oral-only, more common in Northern/Central-Europe birch-endemic pattern; Pru p 3 (LTP) = heat/digestion-stable, systemic-risk, Mediterranean-dominant but present in Central Europe too. This split determines whether cooked stone fruit could ever be viable for Brendan — untestable from literature alone. | A (the split); B (which pattern is his) | PMID 28252802 (Mothes-Luksch, Pru p 3 Central Europe) | WebSearch-only | 12 |
+| F133 | Cooked-vs-raw is food/mechanism-specific, not a blanket rule: peanut roasting does NOT reduce allergenicity — Maillard reaction INCREASES IgE binding ~90-fold vs raw (boiling helps modestly via leaching, not reliable). PR-10 foods (apple confirmed via recent trial) generally DO improve cooked. Profilin foods (cucumber) thermally labile (<55-65°C) → cooking MIGHT help but zero direct cucumber-cooking clinical data exists. | A (peanut roasting, best-verified claim in report); B (PR-10/apple pattern); C (cucumber extrapolation, untested) | PMID 11031348 (Maleki); PMID 11398088 (boiling); PMID 15769170 (Maillard/IgE binding); PMID 40633686 (apple trial); PMID 16815162 (Bohle); PMC6774812 (profilin thermal stability) | WebSearch-only | 12 |
+| F134 | Birch/grass pollen immunotherapy (SLIT/SCIT) has NOT been reliably shown to resolve cross-reactive food reactions — two systematic reviews conclude efficacy for food outcomes is unestablished; cleanest RCT (Hansen, n=19, birch SCIT vs hazelnut) improved skin-test/IgG4 markers but did NOT improve double-blind placebo-controlled food-challenge outcomes. ⚠️ PROVIDER-GATED — don't expect a "cure"; food challenges still needed regardless. | C | PMID 20933256 (Hansen SCIT/hazelnut RCT); DOI 10.3389/falgy.2024.1360073/PMC11187334 (2024 systematic review); PMC4406457 (earlier 11-trial systematic review) | WebSearch-only | 12 |
+| F135 | OAS food-list can EXPAND over time as new pollen sensitizations accrue (different pollens map to different food clusters: birch→apple/hazelnut/stone-fruit/soy; mugwort→celery/spice/mustard; ragweed→melon/banana/cucumber). Whether EXISTING reactions intensify with age is explicitly NOT established in the literature ("natural progression not elucidated") — deliberately not registering the "70% react to >2 foods" stat (unverified). | B (list-expansion); unresolved (intensification) | PMID 26140270 (Popescu review); PMC9820039 (mugwort co-sensitization review) | WebSearch-only | 12 |
+| F136 | Liver is the highest-density fix for IBD-documented deficiencies (B12/folate/iron/zinc/vit A) but beef liver runs ~5,000-9,000 mcg RAE preformed vitamin A per 100g vs the adult 3,000 mcg RAE/day UL — a single serving can approach/exceed it. Chicken liver runs meaningfully lower. Desiccated capsules = silent overdose risk (dosing by capsule count, retinol content often undisclosed). | A | NIH ODS Vitamin A DRI fact sheet; USDA FoodData Central beef-liver retinol values; PMID 22488830 (Hwang/Ross/Mahadevan IBD micronutrients) | WebSearch-only | 12, 10 |
+| F137 | 🔧 NUANCE: 2025 meta-analysis (18 studies, ~1.38M people) found red/organ meat associated with 65%-higher UC-DEVELOPMENT risk per +100g/day in the GENERAL POPULATION, but NOT significantly associated with RELAPSE in already-diagnosed patients (Brendan's situation). → moderate liver frequency, don't eliminate; population-mismatch caveat limits direct applicability. | B | DOI 10.3390/fnut.2025.1668302 | WebSearch-only | 12, 30 |
+| F138 | Dandelion root: NIH NCCIH states "no compelling scientific evidence" for any traditional indication in humans (the one human diuretic study used the LEAF, n=17, unblinded, not the root). Real in-vitro CYP3A4 inhibition (IC50 140.6 μg/mL) — one of etrasimod's 3 enzymes; CYP2C8/2C9 data doesn't exist. Asteraceae/ragweed family → plausible (untested) added cross-reactivity risk given banana+cucumber already on Brendan's held list. | C/Experimental (efficacy); real CYP3A4 flag | NCCIH dandelion fact sheet; PMID 19678785 (Clare 2009 leaf diuretic); PMID 24824478 (Dufay CYP3A4) | WebSearch-only | 12, 16 |
+| F139 | Sweet potato: cooking method drives glycemic response far more than blending — boiled GI 41-50 (low) vs baked GI 82-94 (high), a large human-verified spread. IOIBD consensus: fiber should generally NOT be restricted in UC remission. No direct data on Ninja-Creami/blended prep specifically (real gap). | A | PMC3205609 (Bahado-Singh GI-testing study); PMID 32068150 (IOIBD dietary guidance) | WebSearch-only | 12, 9 |
+| F140 | Cocoa: COSMOS trial primary CVD-event endpoint NOT significant; secondary endpoint (CVD death) showed real 27% reduction. Cognitive benefit belonged to the MULTIVITAMIN arm, not cocoa. Cadmium/lead contamination real but JECFA estimates cocoa contributes only 0.1-9.4% of tolerable cadmium intake (Prop 65 alarm thresholds are ~1000x more conservative than FDA/WHO). Dutch/alkalized processing destroys up to ~98% of epicatechin — non-alkalized cocoa is the flavanol-relevant choice. | S/A (COSMOS+Cochrane); A (heavy-metal context, alkalization chemistry) | COSMOS DOI (Sesso, AJCN 2022); PMID 28439881 (Cochrane BP meta); JECFA 91st meeting cadmium assessment; DOI 10.1021/jf801670p (alkalization/flavanol loss) | WebSearch-only | 12 |
+| F141 | Gelatin/collagen: joint-pain benefit real (human RCT). Skin-benefit evidence DISAPPEARS in non-industry-funded, high-quality trials per a 2025 funding-stratified meta-analysis. UC/gut-healing framing has NO human IBD data and CONTRADICTORY animal data (one mouse study worsened DSS colitis, another helped) — killed as a UC-specific recommendation. Gelatin ~26-34% glycine by mass; 10g serving roughly doubles Brendan's existing 3g/day glycine supplement. | A (joint pain); C (skin, downgraded); killed (UC-specific claim) | DOI 10.1186/s13018-023-04182-w (joint MA); PMID 18416885 (Clark 2008); PMID 36313077 (collagen worsens colitis, mouse); PMID 27185300 (collagen helps colitis, mouse) | WebSearch-only | 12, 7, 15 |
+| F142 | Coconut oil: only ~12-15% true MCT (C8/C10) — dominant lauric acid (~45-52%) transported via lymphatic chylomicrons like long-chain fat, NOT the portal-vein MCT route → "MCT oil" framing is metabolically imprecise. Best meta-analysis (16 RCTs) + 2017 AHA advisory confirm it raises LDL similarly to other saturated fats vs unsaturated oils (favorable vs butter specifically; raises HDL too). Antimicrobial/monolaurin claims almost entirely in-vitro; only 3 human studies found, all TOPICAL not oral. No CYP/etrasimod interaction signal found. | S (LDL data); A/B (butter comparison); C/Experimental (antimicrobial-in-humans) | DOI 10.1161/CIRCULATIONAHA.119.043052 (Neelakantan 2020 MA); PMID 29511019 (Khaw butter-comparison RCT) | WebSearch-only | 12, 2 |
+| F143 | Broccoli sprouts concentrate glucoraphanin far above mature broccoli (10-100x across crucifers generally per foundational 1997 paper; broccoli-specific multiplier less precisely pinned, ~15x commonly cited). Nrf2/anti-inflammatory colitis mechanism is ANIMAL/IN-VITRO ONLY; the one human UC trial (n=23 completers) showed reduced fecal calprotectin but NO significant clinical disease-activity change. The viral "helps pediatric Crohn's" claim is a MOUSE study, not human. Cooking destroys myrosinase, but raw mustard-seed powder added to cooked broccoli is human-RCT-CONFIRMED to restore sulforaphane bioavailability ~4x. Real in-vitro CYP2C9+3A4 inhibition flag for concentrated supplements (2 of etrasimod's 3 enzymes). | A (mustard-seed-rescue RCT); C (human UC pilot, thin); Experimental (Nrf2/colitis mechanism, animal) | DOI 10.1073/pnas.94.19.10367 (Fahey/Talalay 1997); PMID 29806738 (Okunade mustard-seed human RCT) | WebSearch-only | 12, 10, 30, 33 |
+| F144 | Castor oil (oral): ricinoleic acid activates EP3/EP4 prostaglandin receptors → genuine stimulant-laxative mechanism, NOT a "detox." Clinical drug-interaction sources state stimulant laxatives (incl. castor oil) carry a real colonic-perforation caution in IBD, use with caution/avoid especially in active disease. Topical abdominal packs have no credible systemic mechanism; the one relevant trial (small, elderly, unblinded) improved subjective straining scores but NOT bowel-movement frequency. 🔴 Skip oral castor oil regardless of social-media hype. | A (oral mechanism); B (IBD caution, drug-database-level); C/Experimental (topical packs) | PMC3384204 (Tunaru, PNAS 2012); PMID 21168117 (Arslan & Eşer topical-pack trial) | WebSearch-only | 12, 30, 16 |
+| F145 | SoCal's supply chain undercuts the usual "eat seasonal" framing for Brendan specifically: California runs a regional relay (Salinas Valley leafy-greens/broccoli Apr-Oct → Imperial Valley/Yuma AZ for winter, ~60-90% of national winter leafy greens; Oxnard/Ventura near-year-round strawberries via fog-cooled microclimate). Imperial Valley ~113mi from San Diego = same-day haul, unlike cross-country/Southern-Hemisphere hauls to a Midwest/Northeast winter table. → seasonal-calendar-following has lower practical marginal value for his specific supply chain than the framing usually implies. | B | USDA NASS vegetable statistics; CDFA Ag Statistics; UC Davis/UC ANR extension sources (structural/geographic, not a controlled nutrition study) | WebSearch-only | 12 |
+| F146 | Real, controlled nutrient decay during storage: refrigerated spinach lost ~29% vitamin C at 1 day, ~74% by 7 days; salad leaves lost 35-86% ascorbate over 10 days at 4°C; retail-shelf lettuce lost 48-69% ascorbic acid by day 3-4. Argues for FRESH/short-supply-chain, not strictly "in season" (seasonal produce that sits in a warehouse decays the same way). | A | USDA ARS vitamin C stability data; PMC5441274 (salad-leaf ascorbate storage); PMC6145246 (Managa 2018, lettuce supply-chain) | WebSearch-only | 12 |
+| F147 | 🔧 COUNTERINTUITIVE: flash-frozen produce near peak often matches/beats "fresh" that traveled — a well-controlled comparison found NO significant fresh-vs-frozen difference for most commodities, vitamin C/E sometimes HIGHER in frozen; frozen broccoli at -20°C for 165 days lost <12% vitamin C. "Fresh always beats frozen" is not well-supported once supply-chain time is accounted for. | A | DOI 10.1021/jf5058793 + PMID 25525668 (Bouzari 2015); PMC6769634 (frozen broccoli long-term storage) | WebSearch-only | 12, 9 |
+| F148 | Dietary PLANT DIVERSITY (not "seasonal rotation" per se) is the stronger, actionable microbiome claim: American Gut Project found >30 unique plant types/week → higher gut diversity + fewer antibiotic-resistance genes vs ≤10 types/week (observational, self-reported, confounded). NO direct human evidence found for "seasonal rotation" as its own mechanism — closest analog (Hadza microbiome cycling) reflects scarcity-driven shifts in foragers, not a designed strategy. Caveat: high plant-diversity patterns associated with INCREASED disease activity in ACTIVE Crohn's (likely FODMAP/fiber-intolerance-during-inflammation, not diversity itself) — remission-specific recommendation. | B (diversity claim); Experimental/unresolved (seasonal-rotation mechanism) | PMID 30003142 (McDonald, American Gut, mSystems 2018); PMID 28839072 (Smits, Hadza, Science 2017); DOI 10.3390/nu16244349 (Australian IBD diversity/activity) | WebSearch-only | 12, 9, 11, 33 |
+| F149 | 🔧 BELIEF CORRECTION: "microwaving destroys nutrients" is largely a myth from a misreported 2003 study that used excessive added water (water-leaching, not radiation, was the actual cause). Microwaving retains MORE vitamin C than boiling (28.1% vs 54.6% loss in broccoli); Harvard Health confirms microwaving is "one of the least likely forms of cooking to damage nutrients." Sulforaphane can INCREASE with short high-power microwave cooking vs conventional heating. Boiling is the real nutrient thief via water-soluble-vitamin leaching. | A (comparative data); S (Harvard Health institutional consensus) | PMC6049644 (broccoli/spinach comparative retention); PMID 32328271/PMC7174218 (sulforaphane increase via microwave) | WebSearch-only | 12 |
+| F150 | Microwaving in PLASTIC containers is a real, SEPARATE concern from the nutrient-destruction myth: measured phthalate migration (up to 7.5 µg/L DBP) into food during microwave heating; BPA migration from polycarbonate real but mixed/dose-dependent. Migration worse into fatty/oily foods (lipophilic plasticizers). FDA has no microwave-specific regulation — "microwave-safe" means tested under FDA's general migration threshold, not zero migration. Fix: glass/ceramic, especially for fatty leftovers. | A (migration measurements); S (FDA regulatory framing) | PMID 24380980/PMC3924457 (phthalate migration study); PMID 35853480 (Alpert & Chen, Am J Med 2023 commentary) | WebSearch-only | 12, 25 |
+| F151 | Cooking INCREASES bioavailability for specific carotenoids — cuts against "raw is always more nutritious": cooked/processed tomato delivers more bioavailable lycopene than raw (heat isomerizes to better-absorbed cis-forms; serum lycopene rose substantially in a 4-week human trial); cooked-pureed carrots delivered ~65% beta-carotene absorption vs ~41% from raw chopped carrots in human ileostomy volunteers, independently corroborated (~2x) in a second study. Extends Ch10 F110 (fat-soluble nutrients need fat) with a cooking-method layer. | A | PMID 17391568, 15596034, 10801917 (lycopene isomerization/bioavailability); PMID 14673607, 11823572 (carrot beta-carotene cooked vs raw) | WebSearch-only | 12, 10 |
+| F152 | Sulforaphane-yield-by-cooking-method is nuanced, not a strict raw>steamed>boiled>microwaved hierarchy: myrosinase thermally inactivates across ~30-60°C; brief steaming (~1min) best preserves glucosinolates+enzyme activity; boiling worst; microwave results inconsistent (protocol-dependent). Raw/briefly-steamed broccoli produced highest sulforaphane formation in one in-vitro digestion model, declining with more steaming time. | B | PMID 24912716 (myrosinase thermal kinetics); PMID 19650196/PMC2722699 (cooking-method comparison); PMID 27507513 (steaming time-course) | WebSearch-only | 12 |
 
 ---
 
@@ -305,6 +333,14 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F122 (UPF→IBD risk) | Narula BMJ 2021 PMID NOT echoed this run — cited by journal/cohort (PURE); the higher-order "UPF load" claim | 2026-12-30 (6mo) | Resolve Narula BMJ 2021;374:n1554 PMID + the IBD hazard ratio |
 | F124 (carrageenan→UC relapse) | WEAK + DISPUTED — small n (~12), industry-affiliated critical review (McKim 2019) contests it; load-bearing for a constraint | 2026-09-30 (3mo) | Fetch Bhattacharyya PMID 28447072 + McKim rebuttal; weigh both; confirm relapse-timing figure; keep tier B/C unless stronger data |
 | OQ36 / Stanford fermented-food RCT | CUT from register this run — no clean PMID surfaced (cited by description: Wastyk 2021 *Cell*) | 2026-09-30 (3mo) | Resolve Wastyk/Sonnenburg *Cell* 2021 PMID + the ↑diversity/↓inflammation result; register if confirmed |
+| F127–F152 (all Ch12 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else A/S→2027-01-01 (6mo), B/C/Exp→2026-10-01 (3mo) | Fetch each PMID/DOI; confirm effect sizes; retraction check |
+| F129 (banana/avocado = latex-fruit, not PR-10) | HEADLINE belief correction — the "no avocado Bet v1 homolog" claim rests on an ADVERSARIAL NEGATIVE SEARCH (absence-of-evidence), not a single confirmatory study; re-verify the absence holds under fetch | 2026-10-01 (3mo) | Fetch review articles listing all confirmed Bet v 1 homologs; confirm avocado is genuinely absent, not a search-gap |
+| F134 (SLIT/SCIT for OAS — weak/negative) | Load-bearing pushback against a hopeful framing; Hansen PMID 20933256 is the cleanest RCT found but n=19 (small) | 2026-10-01 (3mo) | Fetch-confirm Hansen 2010 + the two systematic reviews (PMC11187334, PMC4406457); confirm "efficacy not established" conclusion holds |
+| F136 (beef liver vitamin A ceiling) | Safety-relevant hard number (5,000–9,000 mcg RAE/100g) sourced from USDA FoodData Central via WebSearch summary, not fetched directly | 2026-10-01 (3mo) | Fetch USDA FoodData Central beef-liver entry directly; confirm exact retinol value + cooked-vs-raw concentration factor |
+| F140 (COSMOS cocoa PMID) | PMID not independently pinned this run (DOI-only for Sesso/COSMOS) | 2027-01-01 (6mo) | Fetch-confirm COSMOS primary-outcome PMID + the 27% CVD-death secondary-endpoint figure |
+| F143 (broccoli sprouts UC pilot + mustard-seed rescue) | Human UC pilot's PMID not confirmed this run (cited as "UMIN000041972" registry ID only); mustard-seed RCT (PMID 29806738) is the strongest single finding in the cluster — re-verify magnitude | 2026-10-01 (3mo) | Fetch-confirm the Japanese UC pilot's PMID; fetch-confirm Okunade 2018 ~4x sulforaphane-bioavailability figure |
+| F145 (SoCal seasonal-supply-chain argument) | Structural/geographic argument sourced from USDA NASS/CDFA/extension web pages, not peer-reviewed nutrition literature — explicitly a different evidence class than the register's usual PMID/DOI bar | 2026-10-01 (3mo) | Confirm current USDA NASS/CDFA vegetable-production-share figures haven't materially changed; this is a re-check of ag-statistics currency, not a scientific re-verify |
+| F148 (30-plants/week vs seasonal rotation) | American Gut Project (PMID 30003142) is cross-sectional/self-reported — real but weak-design; the "no human evidence for seasonal rotation as distinct mechanism" is a negative finding worth re-checking as literature grows | 2026-10-01 (3mo) | Fetch-confirm McDonald 2018 methodology + effect size; re-search for any newer RCT directly testing plant-diversity as an isolated variable |
 
 ## NEW_THREADS
 
@@ -356,6 +392,10 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ34 | Are Brendan's daily/regular packaged items (specific chicken-sausage SKU, whey, flavored yogurt, bars) **carrageenan / maltodextrin / mono-diglyceride-free**? (n=1 pantry audit — high actionability; F115/F123/F124) | 11, 15 | OPEN — **highest Ch11 actionability**; pure label-reading, do-today |
 | OQ35 | Does a deliberate **fermented-food + psyllium** push measurably move Brendan's stool stability / calprotectin? (the butyrate-restoration hypothesis — feed what the emulsifiers starve; ties F092/F115/OQ27) | 11, 33, 30 | OPEN — high Moneyball value; n=1, PROVIDER-gated framing |
 | OQ36 | Resolve a **clean PMID for the Stanford fermented-food → ↑diversity/↓inflammation RCT** (Wastyk 2021, *Cell*) — cited by description only this run, CUT from register pending verification | 11, 33 | OPEN — blocked partly on egress; register if confirmed |
+| OQ37 | Would **component-resolved IgE testing** (Ara h 8 vs Ara h 2, Pru p 1 vs Pru p 3, PR-10 vs storage-protein tree-nut markers, plus latex-sensitization) reclassify Brendan's specific OAS triggers from "mechanism space" to "his actual pattern"? Directly determines whether any cooked-version reintroduction is ever worth a supervised food challenge. | 12 | OPEN — **highest Ch12 Moneyball value**; concrete, allergist-answerable, cheap-ish next step |
+| OQ38 | Does blending sweet potato (Ninja Creami-style) change its glycemic response vs the confirmed boiled-low/baked-high spread? No direct study found. | 12, 9 | OPEN — untested; low priority, easy n=1 to self-test with a glucometer if ever curious |
+| OQ39 | Do Brendan's existing 6 OAS triggers intensify in severity with age, independent of any new pollen sensitization? Literature itself states this "has not been elucidated." | 12 | OPEN (audit 3mo) — genuine literature gap, not just a search gap |
+| OQ40 | Is there a newer RCT that directly isolates plant-TYPE diversity (not just fiber quantity or a fixed diet pattern) as its own variable on human gut-microbiome diversity? Would upgrade F148 from observational to experimental. | 12, 9, 11 | OPEN (audit 3mo) — no such RCT found this run |
 
 ---
 
@@ -440,12 +480,70 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch11 → Ch20/32 (preconception/causation):** UPF/additive load (F121/F122) + the pesticide-proximity myth (F010) + glyphosate calibration (F126) feed the "what caused my UC" and preconception chapters; wild-fish/low-mercury sourcing is Ella-side too.
 - **Ch11 → Ch2/9 (sugar):** added-sugar CVD-mortality dose-response (F120) joins the cardiometabolic panel and the mass-gain "surplus from fat/starch, not liquid sugar" rule.
 - **Ch11 BELIEF CORRECTION (seed oils, F119):** removes a wrong avoidance — linoleic acid doesn't raise inflammation; the lever is UPF context, not the oil. Frees attention for the additives that *do* matter.
+- **Ch12 → Ch1 (strongest new connection):** the banana/avocado latex-fruit-syndrome correction (F129) is a genuine allergy-management update to the Ch1 threat map, not just a food-chapter footnote — it changes what's worth asking the allergist (latex-sensitization testing) and rules out immunotherapy as a path for those two specific foods.
+- **Ch12 → Ch10:** liver's vitamin-A ceiling (F136) and the UC-red-meat-development-vs-relapse nuance (F137) extend Ch10's micronutrient-deficiency map with a "don't over-correct" ceiling; the cooking-increases-carotenoid-bioavailability finding (F151) extends Ch10's fat-soluble-vitamins-need-fat rule (F110) with a cooking-method layer.
+- **Ch12 → Ch9/Ch11/Ch33 (Moneyball spine):** the "30+ plant types/week" microbiome-diversity finding (F148) is a sharper, more actionable restatement of "eat with the seasons" and directly extends the fiber/butyrate thread running through Ch9 (psyllium/fiber) and Ch11 (emulsifier/maltodextrin butyrate-protection) — one continuous gut-barrier intervention across three chapters.
+- **Ch12 → Ch15/Ch16 (supplements, not yet run):** dandelion root, castor oil, and gelatin/collagen (F138, F141, F144) are pre-emptive audits of items on Brendan's curiosity/closet list — Ch15/16 should cross-reference rather than re-litigate these verdicts when they formally run. Dandelion's CYP3A4 flag and sulforaphane's CYP2C9+3A4 flag (F138, F143) both belong in the Ch15 CYP-interaction map alongside curcumin/quercetin.
+- **Ch12 → Ch25 (environmental health):** the microwave-plastic phthalate/BPA-migration finding (F150) is a genuine, separate exposure-science item that belongs in Ch25's cookware/plastics audit, distinct from the (debunked) microwave-nutrient-destruction myth (F149).
+- **Ch12 BELIEF CORRECTIONS (two, both against the convenient/trendy story):** microwaving does not destroy nutrients — boiling does (F149); banana/avocado are a different, more systemic-risk syndrome than Brendan's other OAS triggers, not a milder version of the same thing (F129).
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-07-01 (Run 12, Ch12)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research was
+  fanned out across parallel sub-agents (OAS immunology; curious-foods cluster; seasonal-eating/cooking-methods, which
+  itself recursively spawned sub-agents for SoCal seasonality, nutrient decay, microbiome diversity, microwave safety,
+  and sulforaphane/myrosinase) — every sub-agent was instructed to use live WebSearch only, never memory, and to flag
+  (not fabricate) any unconfirmed ID. The main run then performed the CRITIC PASS (Step 3C) over all sub-agent output
+  before anything was written to the register, plus 3 additional direct WebSearches to close specific gaps (cooked-tomato
+  lycopene, cooked-carrot beta-carotene, castor-oil/IBD contraindication).
+- **Accepted (real PMID/DOI/PMC surfaced live this run with matching title+journal+year):** F127–F135 (OAS section):
+  PMID 17689599, 39278756, 26140270/PMC4482820, 16815162, 12642849, 26989709, 16120089, 26989703, 10069887, 7943998,
+  12218365, DOI 10.3390/jcm13144222/PMC11278189, 15577846, 22738678, 26095653, DOI 10.1111/all.14430, 28070926, DOI
+  10.1111/all.14613/PMC8247360, 28252802, 11031348, 11398088, 15769170, 40633686, PMC6774812, 20933256, DOI
+  10.3389/falgy.2024.1360073/PMC11187334, PMC4406457, PMC9820039. F136–F144 (curious foods): NIH ODS DRI fact sheets,
+  USDA FoodData Central, 22488830, DOI 10.3390/fnut.2025.1668302, NCCIH dandelion fact sheet, 19678785, 24824478,
+  PMC3205609, 32068150, COSMOS DOI, 28439881, JECFA 91st meeting, DOI 10.1021/jf801670p, DOI 10.1186/s13018-023-04182-w,
+  18416885, 36313077, 27185300, DOI 10.1161/CIRCULATIONAHA.119.043052, 29511019, DOI 10.1073/pnas.94.19.10367,
+  29806738, PMC3384204, 21168117. F145–F152 (seasonal/cooking): USDA NASS, CDFA, UC Davis/ANR extension sources,
+  USDA ARS vitamin C data, PMC5441274, PMC6145246, DOI 10.1021/jf5058793 + 25525668, PMC6769634, 30003142, 28839072,
+  DOI 10.3390/nu16244349, PMC6049644, 32328271/PMC7174218, 24380980/PMC3924457, 35853480, 17391568, 15596034, 10801917,
+  14673607, 11823572, 24912716, 19650196/PMC2722699, 27507513.
+- **CUT / borderline calls this run (critic pass, Step 3C):** (a) **Killed as a UC-specific recommendation**: gelatin/
+  collagen "heals the gut" framing — animal data is directly CONTRADICTORY (one mouse study worsened DSS colitis,
+  another helped) and zero human IBD data exists; kept the joint-pain benefit (real human RCT support) but refused to
+  extend it to a UC claim. (b) **Dropped, not registered**: the "OAS can progress to anaphylaxis over time" claim and
+  the "~70% react to >2 foods" statistic — both traced only to secondary/aggregator sources, not a primary study; the
+  literature's own honest admission ("natural progression not elucidated") was kept instead of the more dramatic
+  unverified claim. (c) **Ragweed-profilin-food cross-reactivity mouse model (PMID 35958602)** — real citation, but
+  ANIMAL-ONLY; explicitly capped at Experimental/C and NOT used to support any human cross-reactivity claim in the
+  chapter. (d) **A hallucinated author name ("Priya Bowry") surfaced by one sub-agent for PMC4406457** — flagged
+  internally and NOT cited anywhere in the chapter; the review is cited by PMCID/title only. (e) **F129 (banana/avocado
+  = latex-fruit, not PR-10)** — the "no avocado Bet v1 homolog" claim rests on an ADVERSARIAL NEGATIVE SEARCH (checked
+  specifically and found absent across every PR-10-homolog review that lists other foods); flagged in AUDIT_QUEUE as
+  needing a fetch-level re-check since absence-of-evidence claims are the easiest failure mode to get wrong. (f) **Several
+  older JACI-era SLIT trials (Kinaciyan; a 2006 apple-SLIT paper) verified only by article-ID/elocator, not PMID/DOI**
+  — mentioned narratively in the chapter text without a standalone register entry rather than inventing an ID. (g)
+  **F145 (SoCal seasonal supply-chain argument) is sourced from USDA/CDFA/extension web pages, not peer-reviewed
+  nutrition literature** — flagged explicitly in the finding and in AUDIT_QUEUE as a different evidence class than the
+  register's usual bar; kept at Tier B, not inflated. (h) **F148 explicitly refused to credit "seasonal rotation" as
+  its own mechanism** — the Hadza/Smits data reflects forager scarcity-cycling, not a designed rotation strategy, and
+  no RCT isolates plant-diversity from other variables; rewrote the actionable takeaway as "30+ plants/week," not
+  "follow a seasonal calendar." (i) **F149/F150 explicitly separated the debunked myth (microwave nutrient destruction)
+  from the real concern (microwave plastic leaching)** rather than letting one contaminate the other. 0 fabricated IDs.
+- **Worst failure mode seen:** the closest call to a fabrication risk this run was the temptation to treat the
+  "no avocado Bet v1 homolog" finding as definitive from a negative search alone — negative findings (absence of
+  evidence) are structurally the easiest kind of claim to get wrong under a WebSearch-only regime, since a real paper
+  could simply not have surfaced. Mitigated by running the check adversarially (specifically searching FOR an avocado
+  Bet v1 homolog, not just failing to notice one), cross-checking against multiple review articles that consistently
+  list other Bet v1-homolog foods but never avocado, and flagging it in AUDIT_QUEUE for fetch-level re-confirmation
+  rather than presenting it as fully settled. Secondary risk: one sub-agent surfaced a likely-hallucinated author name
+  for a real article (PMCID confirmed, author not) — caught and excluded before it reached the chapter or register.
+- **Retraction check:** WebSearch only; none of the cited papers surfaced retraction notices. Flagged for fetch-confirm.
 
 ### Run 2026-06-30 (Run 11, Ch11)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note).
@@ -544,6 +642,59 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-07-01 — Run 12 (PHASE_1_EXECUTOR, Ch12)
+- **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it end
+  to end. Read full memory + architecture (chapter_map Ch12, constraints, prompt_architecture_v3 all parts). Sandbox NOT
+  re-probed (standing note: all egress blocked, WebSearch-only). Confirmed today's real weekday via `date` (Wednesday) —
+  no digest fires this run.
+- **Did:** Executed **Chapter 12 — Food: OAS Deep Dive, Specific Foods & Curious Items.** Deep multi-lens research
+  (EBM/MicroEco/Pharmacognosy/Evo/SysBio — first chapter to run Pharmacognosy as a priority lens) via three parallel
+  research agents (OAS immunology; 8-item curious-foods cluster; seasonal-eating + cooking-methods, which itself
+  recursively fanned out into 5 further sub-agents) using live WebSearch, plus 3 direct follow-up WebSearches this run to
+  close specific gaps. Full CRITIC PASS (Step 3C) run before any register write or commit.
+- **Produced:** `chapters/ch12-oas-specific-foods-curious-items.md` (dense, tiered, Master-Protocol aesthetic;
+  cross-reactivity map table, cooked-vs-raw-by-food table, immunotherapy honest-read section, 8-item curious-foods
+  audit, seasonal-eating structural analysis, cooking-methods quick-reference card, decision tree + CYP-flag table, Key
+  Findings Summary). **26 new findings F127–F152.**
+  - Note: no consolidated Master-style synthesis compiled this run — only ~5 chapters have accumulated since the last
+    one (none yet exists; first is due around Ch13-15 per the "every 5+ chapters" cadence).
+- **Headline:** 🔴 **Banana and avocado are probably a different, more systemic-risk syndrome than the rest of Brendan's
+  OAS list.** Their documented allergen is a chitinase homologous to a *latex* protein, not the birch/grass-pollen PR-10
+  proteins behind cucumber, stone fruit, peanut, and tree nuts — this is **latex-fruit syndrome**, not classic
+  pollen-food syndrome, and it carries a materially higher systemic-reaction rate [F129]. Worth raising latex-sensitization
+  testing with the allergist; these two foods aren't candidates for "maybe immunotherapy fixes it" the way the others
+  theoretically are. **On immunotherapy itself: the honest read is discouraging** — two systematic reviews + the
+  cleanest RCT found show pollen immunotherapy improves allergy blood markers without reliably making the cross-reactive
+  foods safe to eat [F134]. **Component-resolved IgE testing** (Ara h 8 vs Ara h 2, Pru p 1 vs Pru p 3, etc.) is flagged
+  as the single highest-value concrete next step — it would convert "mechanism space" into "Brendan's actual pattern"
+  [OQ37]. On the curiosity list: **liver is the best deficiency-fix but has a real vitamin-A ceiling** (beef liver can
+  approach the daily UL in one serving; chicken liver is safer; capsules are the riskiest format) [F136]; **castor oil
+  is a genuine stimulant laxative with a real IBD-perforation caution, not a "detox"** — skip it outright [F144];
+  **broccoli sprouts' viral "helps pediatric Crohn's" claim is a mouse study, not human** [F143]. On the two open-ended
+  topics: **seasonal eating matters less for Brendan's specific SoCal supply chain than the framing usually implies**
+  (California's own Salinas→Imperial Valley→Oxnard growing relay means he's already close to his produce source
+  year-round) — the sharper, more actionable microbiome lever is **"eat 30+ plant types/week,"** not a seasonal calendar
+  [F145, F148]. **The "microwave destroys nutrients" fear is a myth from a misreported 2003 study** — boiling is the
+  real nutrient thief; the real, separate microwave concern is **plastic-container leaching into fatty foods** [F149,
+  F150]. Cooking *increases* bioavailability for tomato lycopene and carrot beta-carotene specifically [F151].
+- **CUT this run:** **Killed as a UC-specific recommendation**: gelatin/collagen "heals the gut" framing (contradictory
+  animal-only data, zero human IBD trials) — kept the real joint-pain benefit, refused the gut claim. **Dropped
+  unverified stats**: "OAS progresses to anaphylaxis over time" and "~70% react to >2 foods" — both untraceable to a
+  primary study, replaced with the literature's own honest "not elucidated" admission. **Ragweed-profilin mouse model**
+  capped at Experimental, not used for human claims. **A hallucinated author name surfaced by a sub-agent** was caught
+  and excluded before reaching the chapter. **F129's "no avocado Bet v1 homolog" finding** — the run's sharpest
+  content risk (a negative-search claim) — was checked adversarially (searched specifically FOR the homolog, cross-
+  checked against multiple reviews) rather than accepted from a single failed search, and flagged in AUDIT_QUEUE for
+  fetch-level re-confirmation. F145 (SoCal supply-chain argument) explicitly flagged as ag-statistics/extension-sourced,
+  not peer-reviewed nutrition literature — a different evidence class, kept at Tier B. 0 fabricated IDs.
+- **Digest:** **No digest today** — 2026-07-01 is a **Wednesday**; the digest fires IFF the real date is Sunday (Step
+  7). By design, not a miss. Memory committed only. Next digest fires **Sunday 2026-07-05** (all-time brief —
+  self-healing, no catch-up owed).
+- **Commit/branch:** see run output for final hash. Committed + pushed to **main** per STEP-6 mandate (unrestricted push
+  enabled). An intermediate checkpoint commit (marking Ch12 `executing`) was pushed to main mid-run while background
+  research agents ran, per the "commit progress, leave it visible" guidance for long-running chapters — this final
+  commit supersedes it with the completed chapter + full memory update.
 
 ### 2026-06-30 — Run 11 (PHASE_1_EXECUTOR, Ch11)
 - **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it end to end. Read full memory + architecture (chapter_map Ch11, constraints, prompt_architecture_v3 Part-6 aesthetic + lenses; mirrored Ch10 house style). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
