@@ -58,7 +58,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 9 | Food — Macros, Calories & Mass-Gain | ✅ complete | 2026-06-24 | `chapters/ch09-food-macros-calories-mass-gain.md` |
 | 10 | Food — Micronutrients, Vitamins & Minerals | ✅ complete | 2026-06-25 | `chapters/ch10-food-micronutrients-vitamins-minerals.md` |
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
-| 12 | Food — OAS, Specific Foods & Curious Items | not-started | — | — |
+| 12 | Food — OAS, Specific Foods & Curious Items | executing | 2026-07-01 | — |
 | 13 | Stress & Emotional Resilience | not-started | — | — |
 | 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
