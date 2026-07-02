@@ -3,8 +3,8 @@ name: safe-bot-edits
 description: >
   Use this skill whenever Brendan wants to change, extend, tune, or add to one of his
   autonomous "robots" — the Jobs Robot (repo: brendahhn/operator-notebook), the Health
-  Research Robot (repo: brendahhn/health-notebook), or the Trading Robot (same repo, under
-  trading/). Triggers on any request like "add more
+  Research Robot (repo: brendahhn/health-notebook), or the Trading Robot (repo:
+  brendahhn/trading-notebook). Triggers on any request like "add more
   X to the bot", "broaden the search", "I want it to also do Y", "throw these topics in",
   "change how it Z", "tune the prompt", "stop showing me W", or any edit to a bot's operating
   prompt, notebook, or idea queue. These bots run unattended on a schedule with no human
@@ -29,7 +29,7 @@ what you're doing in plain English, and never make him answer a git question he 
 |-----|------|------------------------|----------------|------------------|
 | Jobs Robot | `brendahhn/operator-notebook` | `jobs-operating-prompt.md` | `jobs-notebook.md` | _(jobs queue if present)_ |
 | Health Robot | `brendahhn/health-notebook` | `health-robot-prompt.md` | `health-notebook.md` | `idea-queue.md` |
-| Trading Robot | `brendahhn/health-notebook` | `trading/trading-robot-prompt.md` | `trading/trading-notebook.md` | `trading/idea-queue.md` |
+| Trading Robot | `brendahhn/trading-notebook` | `trading-robot-prompt.md` | `trading-notebook.md` | `idea-queue.md` |
 
 Trading Robot extra rails (PATH B, on top of the shared ones): never weaken the
 verified-facts-only rule (every claim behind a trade re-found by live search that run), the
