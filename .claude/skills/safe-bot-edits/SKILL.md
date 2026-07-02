@@ -1,9 +1,10 @@
 ---
 name: safe-bot-edits
 description: >
-  Use this skill whenever Brendan wants to change, extend, tune, or add to one of his two
-  autonomous "robots" — the Jobs Robot (repo: brendahhn/operator-notebook) or the Health
-  Research Robot (repo: brendahhn/health-notebook). Triggers on any request like "add more
+  Use this skill whenever Brendan wants to change, extend, tune, or add to one of his
+  autonomous "robots" — the Jobs Robot (repo: brendahhn/operator-notebook), the Health
+  Research Robot (repo: brendahhn/health-notebook), or the Trading Robot (same repo, under
+  trading/). Triggers on any request like "add more
   X to the bot", "broaden the search", "I want it to also do Y", "throw these topics in",
   "change how it Z", "tune the prompt", "stop showing me W", or any edit to a bot's operating
   prompt, notebook, or idea queue. These bots run unattended on a schedule with no human
@@ -13,7 +14,7 @@ description: >
 
 # Safe Bot Edits
 
-Brendan has two scheduled, unattended AI "robots." Each one's behavior is driven by a prompt
+Brendan has three scheduled, unattended AI "robots." Each one's behavior is driven by a prompt
 file in its repo, its memory is a notebook file, and topics it should work on later live in an
 idea-queue file. Brendan edits these by describing what he wants in plain English in a Claude
 Code session. Your job is to make that change **safely**, because a careless edit silently
@@ -22,12 +23,19 @@ changes what an unattended bot does at its next scheduled run, with no human wat
 This skill is the procedure. Follow it exactly. Brendan is non-technical about git — explain
 what you're doing in plain English, and never make him answer a git question he can't answer.
 
-## The two bots and their files
+## The bots and their files
 
 | Bot | Repo | Prompt file (behavior) | Memory (brain) | Backlog (topics) |
 |-----|------|------------------------|----------------|------------------|
 | Jobs Robot | `brendahhn/operator-notebook` | `jobs-operating-prompt.md` | `jobs-notebook.md` | _(jobs queue if present)_ |
 | Health Robot | `brendahhn/health-notebook` | `health-robot-prompt.md` | `health-notebook.md` | `idea-queue.md` |
+| Trading Robot | `brendahhn/health-notebook` | `trading/trading-robot-prompt.md` | `trading/trading-notebook.md` | `trading/idea-queue.md` |
+
+Trading Robot extra rails (PATH B, on top of the shared ones): never weaken the
+verified-facts-only rule (every claim behind a trade re-found by live search that run), the
+risk rails (position/theme/short/crypto caps + mandatory exit conditions), the SPY benchmark,
+or the fictitious-forever rule (no real brokerage, no real money, never framed as financial
+advice). "Make it bolder / trade more" is almost never a reason to touch any of those.
 
 If you're unsure which repo you're in, run `git remote -v` and match it. Never edit the wrong bot.
 
