@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-07-01
+- **Last run:** 2026-07-03
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-01 (Run 12) = Wednesday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
+- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-03 (Run 13) = Friday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
 
 ---
 
@@ -59,7 +59,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 10 | Food — Micronutrients, Vitamins & Minerals | ✅ complete | 2026-06-25 | `chapters/ch10-food-micronutrients-vitamins-minerals.md` |
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
 | 12 | Food — OAS, Specific Foods & Curious Items | ✅ complete | 2026-07-01 | `chapters/ch12-oas-specific-foods-curious-items.md` |
-| 13 | Stress & Emotional Resilience | not-started | — | — |
+| 13 | Stress & Emotional Resilience | executing | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
 | 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
 | 16 | Supplements — Botanicals, Herbals & Experimental | not-started | — | — |
