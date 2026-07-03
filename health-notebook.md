@@ -59,7 +59,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 10 | Food — Micronutrients, Vitamins & Minerals | ✅ complete | 2026-06-25 | `chapters/ch10-food-micronutrients-vitamins-minerals.md` |
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
 | 12 | Food — OAS, Specific Foods & Curious Items | ✅ complete | 2026-07-01 | `chapters/ch12-oas-specific-foods-curious-items.md` |
-| 13 | Stress & Emotional Resilience | executing | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
+| 13 | Stress & Emotional Resilience | ✅ complete | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
 | 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
 | 16 | Supplements — Botanicals, Herbals & Experimental | not-started | — | — |
@@ -84,7 +84,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 12 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 13 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
 
 ---
 
@@ -108,7 +108,8 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 | 10 | EBM, SysBio, MicroEco, Evo, Long | EBM·P (RDA-vs-optimal, dose-response), SysBio·P (CYP-free micronutrient layer, absorption/interaction rules), MicroEco·P (oral-iron→dysbiosis, zinc-carnosine→barrier), Long·P (vit D/K2/longevity ceilings), Evo·(light, food-first/fat-matrix prior) | TCM, Pharm, Tox, Circ, QS, Horm, Epi, PNI; Evo deserves fuller cross-exam |
 | 11 | Tox/Exposure, EBM, MicroEco, Evo, SysBio | Tox·P (pesticides/glyphosate/additive exposure), EBM·P (emulsifier RCTs, sugar/LA evidence), MicroEco·P (butyrate/SCFA, maltodextrin-AIEC, xanthan degradation), SysBio·P (mucus-barrier/UPF axis), Evo·(light, ancestral whole-food prior) | TCM, Pharm, Circ, QS, Horm, Long, Epi, PNI; Evo deserves fuller cross-exam |
 | 12 | EBM, MicroEco, Pharm, Evo, SysBio | EBM·P (component-resolved allergy diagnostics, COSMOS/Cochrane cocoa, cooking-method GI/carotenoid data), MicroEco·P (30-plants/week diversity, sulforaphane/myrosinase), Pharm·P (dandelion, castor oil, gelatin/collagen — Pharmacognosy lens applied for the first time), Evo·(light, ancestral-mismatch framing on seasonal eating), SysBio·P (OAS immunology, latex-fruit vs pollen-food mechanism split) | TCM, PNI, Tox, Circ, QS, Horm, Long, Epi; Evo deserves fuller cross-exam |
-| 13–36 | (see chapter_map) | — | all |
+| 13 | PNI, EBM, Evo, SysBio, Long | PNI·P (CRH→mast-cell→permeability human proof, oxytocin/attachment co-regulation, sympathetic-vs-cortisol reframe), EBM·P (reappraisal RCTs, journaling/scroll meta-analyses, framework evidence-grading), SysBio·P (gut-brain axis, cross-chapter stress spine), Long·P (allostatic load, purpose→mortality, 20-yr conflict→CV), Evo·(light, evolved attachment co-regulation + passionate-love decay curve) | TCM, Pharm, MicroEco, Tox, Circ, QS, Horm, Epi; Evo deserves fuller cross-exam; **ACT/psychological-flexibility RCT sub-topic NOT fully covered (agent hit session limit) → owed** |
+| 14–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
@@ -279,6 +280,41 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F150 | Microwaving in PLASTIC containers is a real, SEPARATE concern from the nutrient-destruction myth: measured phthalate migration (up to 7.5 µg/L DBP) into food during microwave heating; BPA migration from polycarbonate real but mixed/dose-dependent. Migration worse into fatty/oily foods (lipophilic plasticizers). FDA has no microwave-specific regulation — "microwave-safe" means tested under FDA's general migration threshold, not zero migration. Fix: glass/ceramic, especially for fatty leftovers. | A (migration measurements); S (FDA regulatory framing) | PMID 24380980/PMC3924457 (phthalate migration study); PMID 35853480 (Alpert & Chen, Am J Med 2023 commentary) | WebSearch-only | 12, 25 |
 | F151 | Cooking INCREASES bioavailability for specific carotenoids — cuts against "raw is always more nutritious": cooked/processed tomato delivers more bioavailable lycopene than raw (heat isomerizes to better-absorbed cis-forms; serum lycopene rose substantially in a 4-week human trial); cooked-pureed carrots delivered ~65% beta-carotene absorption vs ~41% from raw chopped carrots in human ileostomy volunteers, independently corroborated (~2x) in a second study. Extends Ch10 F110 (fat-soluble nutrients need fat) with a cooking-method layer. | A | PMID 17391568, 15596034, 10801917 (lycopene isomerization/bioavailability); PMID 14673607, 11823572 (carrot beta-carotene cooked vs raw) | WebSearch-only | 12, 10 |
 | F152 | Sulforaphane-yield-by-cooking-method is nuanced, not a strict raw>steamed>boiled>microwaved hierarchy: myrosinase thermally inactivates across ~30-60°C; brief steaming (~1min) best preserves glucosinolates+enzyme activity; boiling worst; microwave results inconsistent (protocol-dependent). Raw/briefly-steamed broccoli produced highest sulforaphane formation in one in-vitro digestion model, declining with more steaming time. | B | PMID 24912716 (myrosinase thermal kinetics); PMID 19650196/PMC2722699 (cooking-method comparison); PMID 27507513 (steaming time-course) | WebSearch-only | 12 |
+| F153 | 🧬 MONEYBALL — THE CASCADE, HUMAN-PROVEN & CORTISOL-INDEPENDENT: acute psychological stress raises small-intestinal permeability in humans; IV **CRH reproduces** it; the mast-cell stabilizer **cromolyn blocks BOTH** the stress- and CRH-induced leak. Cromolyn doesn't touch the HPA axis → proves the pathway runs stress→CRH→mast-cell→barrier INDEPENDENT of cortisol. This is *the* mechanism etrasimod+mesalamine leave uncovered; cleanest citation in the whole project. n=23 healthy (not UC). | S | **PMID 24153250** (Vanuytsel, Gut 2014) | WebSearch-only | 13, 33, 30, 3, 4 |
+| F154 | CRH acts DIRECTLY on mast cells in **human colonic** tissue (the pancolitis segment, not just small bowel) via CRH-R1/R2 → increased macromolecular permeability. Ex-vivo biopsy confirmation of the receptor-level mechanism. | A | PMID 17525093 (Wallon, colonic biopsies in vitro) | WebSearch-only | 13, 33 |
+| F155 | Acute stress opens the **paracellular (tight-junction) route specifically** — not transcellular — in human rectal mucosa, and shifted immune-cell-homing gene expression (CCL21, CXCL13, CCR7) = a plausible stress→flare-priming bridge in the exact segment pancolitis hits. Refines F153 to the tight-junction "grout." | A | DOI 10.1002/ueg2.12329 (Gerdin, UEG Journal 2023; PMC9892435 — PMID not surfaced) | WebSearch-only | 13, 33, 30 |
+| F156 | ⚖️ HONEST NUANCE (the cascade is NOT "leaky gut everywhere"): a 2025 double-blind RCT from the SAME lab found IV CRH did **NOT** raise duodenal permeability (only ↓mast-cell tryptase there), despite clear jejunal/rectal effects. Mechanism is segment- and dose/route-specific → operationally GOOD (colonic target is addressable, not diffuse inevitability). | A | **PMID 40167262** (Schol, AJP-GI 2025) | WebSearch-only | 13, 33 |
+| F157 | CRH + neurotensin **mutually up-regulate each other's receptors** on human mast cells → repeated stress can SENSITIZE (not desensitize) the local mast-cell system over time. Candidate cellular reason chronic>acute stress (F158) flares: HPA axis habituates while tissue quietly sensitizes. | B/C (human mast-cell line, in vitro) | PMID 23155429 (Alysandratos, PLOS One 2012) | WebSearch-only | 13, 33 |
+| F158 | 🧬 MONEYBALL HEADLINE — **CHRONIC, not acute, stress predicts YOUR flares**: prospective UC-remission cohort (n=110), high *long-term* perceived stress ≈ **3.6× odds of clinical flare** (calprotectin-confirmed), predicting relapse within ~8mo — but **brief stress + discrete life events did NOT predict relapse.** Reframes the whole chapter: goal = stop acute stress becoming chronic, not eliminate acute stress. | B | **PMID 35952942** (Sauk, Clin Gastroenterol Hepatol 2023) | WebSearch-only | 13, 30, 33 |
+| F159 | ⚠️ FRAME-SHIFT (animal): in a mouse social-disruption colitis model, blocking the **cortisol/HPA** pathway (glucocorticoid-R OR CRHR1) did NOT prevent stress-worsened colitis — **only blocking β-adrenergic (sympathetic/adrenaline) signaling did.** Suggests SNS, not cortisol, may be the real stress→gut driver → elevates slow-breathing/vagal tools over "lower cortisol" framing. Animal-only; do not over-read. | Experimental | bioRxiv 2025.07.15.664961 (Illinois; no PMID — preprint) | WebSearch-only | 13, 3, 33 |
+| F160 | Allostatic load: the cost of stress is cumulative "wear and tear" from repeated activation WITHOUT recovery — the unit of harm is *un-recovered* activation, not any single hit. Foundational framework. | A | PMID 8379800 (McEwen & Stellar, Arch Intern Med 1993) | WebSearch-only | 13, 1 |
+| F161 | "Stressor pile-up" is a named, real phenomenon: 30-day diary (n=289) — ≥1 stressor on ~40% of days, MULTIPLE on ~10%; pile-up days have a distinct affective signature vs single-stressor days. Validates Brendan's exact acute-stacking pattern as literature-recognized, not a quirk. | B | PMID 24660797 (Mroczek, reactivity to stressor pile-up) | WebSearch-only | 13 |
+| F162 | 🔧 AGE CALIBRATION: daily-stress *reactivity* predicted allostatic load 9 yrs later — **only in OLDER adults, not younger ones** (MIDUS, n=317). → the "stacked stress → lasting physiological damage" evidence is for age brackets Brendan isn't in yet; motivate him from THIS-QUARTER gut effects (F158/F153), not a longevity scare at 23. | B | PMID 30019595 (Piazza, J Aging Health 2019) | WebSearch-only | 13, 1 |
+| F163 | Task-switching between unrelated demands carries a real, measured time-and-error cost vs single-tasking → the mechanistic basis for the "spiral": holding 4 open stressors in working memory IS expensive. Supports the triage heuristic (resolve/park ONE, then switch). No validated stressor-sequencing protocol exists in the literature (honest gap). | A | PMID 11518143 (Rubinstein/Meyer/Evans, JEP:HPP 2001) | WebSearch-only | 13 |
+| F164 | Oxytocin's stress-buffering is REAL but MODEST and needs the relationship present: oxytocin **+ social support** gave the largest cortisol/anxiety suppression under the Trier stress test; oxytocin ALONE did much less. Not a standalone "chill pill." (Broader intranasal-oxytocin lit has replication inconsistency — trust direction, not magnitude.) | A | PMID 14675803 (Heinrichs, Biol Psychiatry 2003) | WebSearch-only | 13 |
+| F165 | Oxytocin given BEFORE a couple-conflict discussion ↑positive communication + ↓post-conflict cortisol (n=47 couples) — the single most on-point study to "Ella is both stressor and buffer." | A/B | PMID 19027101 (Ditzen, Biol Psychiatry 2009) | WebSearch-only | 13 |
+| F166 | Partner hand-holding under threat attenuates the brain's threat response — **but the effect SCALED with relationship quality.** High-intensity + high-conflict predicts a WEAKER buffer than high-intensity + high-security. Intensity alone doesn't buy co-regulation; security does. | B (fMRI, n=16) | DOI 10.1111/j.1467-9280.2006.01832.x (Coan, Psych Science 2006; no PMID surfaced) | WebSearch-only | 13 |
+| F167 | 🔧 CORRECTIVE: physiological "linkage" between partners during conflict is **GREATER in distressed couples, not less** — shared physiology is NOT automatically healthy; valence decides whether entanglement buffers (warm) or amplifies (hot). | B | DOI 10.1037/0022-3514.45.3.587 (Levenson & Gottman, JPSP 1983; foundational, no PMID surfaced) | WebSearch-only | 13 |
+| F168 | 📉 Anger behavior during marital conflict predicted ↑cardiovascular symptoms over **20 years — stronger in HUSBANDS than wives** (objectively coded, prospective). Not "don't fight" — *how* conflict is expressed (anger/stonewalling) carries a real long-run cost, and Brendan is in the higher-cost demographic. | A | PMID 27213730 (Haase, Emotion 2016) | WebSearch-only | 13, 2 |
+| F169 | Couple-therapy framework evidence: **EFT (Emotionally Focused Therapy) has the stronger INDEPENDENT meta-analytic base** (medium-large effects, ~70% symptom-free, sustained 2yr) vs **Gottman Method**, whose "empirical basis" leans heavily on Gottman-Institute-published documentation. If structured work is ever wanted, EFT is the better-verified track record. | A/B (EFT); B/C (Gottman) | DOI 10.1037/cfp0000233 (Spengler, EFT meta 2022; no PMID surfaced) | WebSearch-only | 13 |
+| F170 | 🔴 BELIEF CONTEXT — **polyvagal theory is scientifically contested at consensus level**: a 2026 paper co-signed by 38/39 invited experts argues its core tenets are untenable (RSA isn't a clean vagal-tone proxy; dorsal-vagal "shutdown" unsupported; ventral-vagal-uniquely-mammalian contradicted by anatomy). → KEEP the breathing tools (validated via HRV-biofeedback, Ch3 F025), DROP the polyvagal anatomical story. | A (as consensus evidence) | **PMID 41768017** (Grossman et al., Clin Neuropsychiatry 2026) | WebSearch-only | 13, 3 |
+| F171 | Early passionate love has a biological signature statistically **indistinguishable from OCD** (platelet serotonin-transporter density) that typically resolves within ~18mo–3yr as passion→companionate love. → Intensity early is NORMAL biology, not pathology; the literature would only flag PERSISTENCE far past the decay window, not the intensity itself. | B | Marazziti, Psychol Med 1999;29(3):741–745 (no clean PMID digit surfaced; DOI/journal/title confirmed) | WebSearch-only | 13 |
+| F172 | Attachment STYLE (not relationship intensity) predicts amplified stress physiology: anxious/hyperactivating attachment → *enhanced* cortisol response to psychosocial stress; avoidant did not. → the self-check is "does either of us run anxious?", not "is it too intense." (n=78 women — generalize cautiously.) | B | PMID 25758939 (anxious attachment & cortisol reactivity 2015) | WebSearch-only | 13 |
+| F173 | Sleep loss is a direct cortisol/stress lever: one night partial OR total sleep deprivation raised **next-EVENING cortisol 37–45%** and delayed the nightly low ≥1hr — a bidirectional vicious cycle with stress. Ties Ch7/8. | A | PMID 9415946 (Leproult, Sleep 1997) | WebSearch-only | 13, 7, 8 |
+| F174 | Chronic stress → **flatter diurnal cortisol slope** (meta-analysis ~80 studies), which tracks worse health outcomes (strongest for inflammation/immune). Correlational + self-report-biased but large. Actionable core = protect sleep + prevent chronic stress; rhythm follows. | A (association) | PMID 28578301 (Adam, Psychoneuroendocrinology 2017) | WebSearch-only | 13, 34 |
+| F175 | 🔧 The cortisol awakening response (CAR) is REAL-but-CONTESTED: 2016 expert consensus (Stalder) standardized it *because* prior data was noisy; a 2025 "fact or fiction?" review argues the post-waking spike may be partly a sparse-sampling artifact. → Brendan's self-reported "good curve" is plausible but UNVERIFIED; don't spend chasing a "perfect CAR." (Also: don't over-read cortisol-mortality studies — flat-slope→mortality was in metastatic-cancer patients, reverse causation, NOT a healthy 23yo.) | A (method) / C (construct) | PMID 26563991 (Stalder consensus 2016); DOI 10.1177/23982128251327712 ("fact or fiction" 2025); Sephton PMID 10861311 (cancer-cohort caveat) | WebSearch-only | 13, 34 |
+| F176 | 🥇 PERFORMANCE: **"I am excited" beats "calm down"** before a stressor (karaoke/public-speaking/math — objective + judged gains). Anxiety & excitement share one arousal signature; RELABELING arousal (up-regulation-compatible) is mechanically easier than SUPPRESSING it (down-regulation) — confirmed physiologically (HR/pupil rise on command more easily than they fall). | B | DOI 10.1037/a0035325 (Brooks, JEP:General 2014); up/down-regulation: Motiv Emot 2021 | WebSearch-only | 13 |
+| F177 | Field-tested version: "my pounding heart is HELPING me" (stress-arousal reappraisal) ↓threat appraisal + ↑real academic performance + better neuroendocrine profile across independent RCTs + a 2024 meta-analysis. Functionally replicates F176 in the wild. | A/B | PMID 34292050 (Jamieson 2021); meta DOI 10.1038/s41598-024-58408-w (Sci Rep 2024) | WebSearch-only | 13 |
+| F178 | Mechanism under F176/F177: same sympathetic activation splits into a **"challenge"** cardiovascular profile (↑cardiac output, vasodilation → better performance) vs a **"threat"** profile (vasoconstriction → worse), depending on appraised resources-vs-demands. Reframing "I have what this needs" biases toward challenge (small effect, low bias risk, meta-analyzed). | A/B | Blascovich BPS model; meta PMC11869992 (challenge/threat & performance, 62 studies) | WebSearch-only | 13 |
+| F179 | 🔧 BELIEF CORRECTIONS: (a) **Yerkes-Dodson inverted-U = "lore not law"** for complex human performance — 1908 original was mice + electric shock; modern human data usually show stress *monotonically degrades* performance. Don't tell yourself you "need" anxiety to perform. (b) **Power posing is DEBUNKED** (replication-crisis poster child, disavowed by its own co-author) — skip it. | A (as corrections) | Yerkes & Dodson 1908 (original); Teigen 1994 / Diamond 2007 (critiques); Carney 2016 power-pose disavowal | WebSearch-only | 13 |
+| F180 | Phone-reduction RCTs improve mood/stress/sleep over 2–3wk (Pieh; Castelo mobile-internet block) BUT effects **wash out** within ~6wk as screen time rebounds, and the mechanism is **DISPLACEMENT** (freed time → sleep/exercise/in-person contact), not scrolling flipping a stress switch. (Viral "better than antidepressants / reverses 10yr brain aging" framing on Castelo = HYPE, discounted.) | A | PMID 39985031 (Pieh, BMC Med 2025); DOI 10.1093/pnasnexus/pgaf017 (Castelo, PNAS Nexus 2025) | WebSearch-only | 13, 17, 7 |
+| F181 | 🔧 ADVANCES OQ2 — "does less scrolling raise HRV?": **probably not a fast/clean win.** The one RCT that measured HRV DURING phone-reduction found HRV *declined* (craving/withdrawal-like); a lab study found NO acute cortisol/HR spike from 20min phone use. → don't expect Oura HRV to jump from scrolling less; any signal is downstream (sleep/movement), not a direct autonomic lever. | B | PMC12360053 (Dale 2025, HRV secondary analysis); PMID 38568926 (Oppenheimer 2024, no acute cortisol) | WebSearch-only | 13, 3, 17 |
+| F182 | The clean scrolling hit: using social media **in the ~20min AFTER a stressor impairs cortisol RECOVERY** (slows return to baseline). → the actionable rule isn't "don't scroll" generally, it's "don't reach for the phone in the post-stress recovery window" — exactly Brendan's reflex. | B | PMID 28974938 (Rus & Tiemensma, Front Psychol 2017) | WebSearch-only | 13, 17 |
+| F183 | Journaling/expressive writing = **small, real, easy to overstate**: older syntheses positive (Smyth d≈0.47; Frattaroli r≈0.075) but best modern RCT-only meta found NO long-term depression effect (Reinhold 2018); gratitude-journaling barely beats active controls. Gut-specific: IBS RCT (n=189) ↓healthcare use + ↑pain self-efficacy (writing about the illness > generic stressor); only IBD trial is n=19 feasibility. **No direct evidence it changes cortisol/calprotectin/flare in UC.** → cheap zero-downside adjunct (structured, about the specific stressor, ~4×20min); do NOT displace sleep/Z2/breathing or frame as anti-inflammatory. | B (well-being) / C (UC-specific) | PMID 9489272 (Smyth 1998); PMID 17073523 (Frattaroli 2006); DOI 10.1111/cpsp.12224 (Reinhold 2018); PMID 33826992 (Laird IBS RCT 2021); PMID 35716442 (WriteForIBD) | WebSearch-only | 13 |
+| F184 | 🥇 PURPOSE is the strongest "positive-trait" lever: predicts ↓all-cause mortality (prospective meta) AND **buffers the cognitive impact of Alzheimer's pathology at AUTOPSY-confirmed levels** AND tracks ↓inflammation (CRP/IL-6). Autopsy outcome lifts it above self-report-on-self-report. | A/B | PMID 26630073 (Cohen & Rozanski meta 2016); PMID 20194831 (Boyle, Arch Gen Psychiatry 2010, autopsy-confirmed); PMC9149071 (Guimond, purpose & inflammation 2022) | WebSearch-only | 13, 18, 1 |
+| F185 | Dispositional optimism → ~35% lower CV-event risk (RR 0.65) BUT heavily confounded (I²=87%; optimists sleep/exercise/socialize more, smoke less, less depressed) AND barely trainable ("learned optimism" d≈0.15; positive-psych interventions shown OVER-reported once bias-corrected). → PROTECT the trait (don't second-guess it into rumination); don't grind worksheets — invest in the behaviors it travels with. | B | PMID 31560385 (Rozanski meta 2019); PMID 19968381 (Penn Resiliency meta); PMID 31141537 (White, positive-psych over-reporting 2019) | WebSearch-only | 13 |
+| F186 | Flow: real fMRI evidence (self-referential PFC quiets + reward regions activate — Ulrich) but a small single-lab base; the pop "5-neurochemical cocktail" is unsubstantiated. **Actionable part is the ENGINEERING** — skill-challenge balance + clear goals + immediate feedback (meta-supported, ~2× stronger in leisure than work → why surf triggers flow, desk work doesn't). Build the conditions in the tea brand/focused work; don't chase the "state." | B (antecedents) / C (neuro) | PMID 26508774 (Ulrich fMRI 2016); Fong 2015 challenge-skill meta (J Positive Psych) | WebSearch-only | 13, 17 |
+| F187 | 🔍 The "diversify your meaning sources" intuition is WEAK: self-complexity theory largely FAILED to replicate as a stress buffer. Brendan's portfolio (travel/surf/friends/Ella/kids/experiences/tea brand) is heavy on high-VOLATILITY experience+relationship sources, light on a durable low-volatility CONTRIBUTION/generativity source (mentoring, community role, craft) — the kind that's load-bearing at 50 and hard to build from scratch then. Add one now. (Widowhood-mortality effect = existence-proof of single-point-of-failure risk, though that data is older long-married couples.) | C | Rafaeli-Mor & Steinberg 2002 (self-complexity meta, PSPR); Linville 1987 (PMID 3572732, original theory) | WebSearch-only | 13, 31, 20 |
 
 ---
 
@@ -341,6 +377,13 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F143 (broccoli sprouts UC pilot + mustard-seed rescue) | Human UC pilot's PMID not confirmed this run (cited as "UMIN000041972" registry ID only); mustard-seed RCT (PMID 29806738) is the strongest single finding in the cluster — re-verify magnitude | 2026-10-01 (3mo) | Fetch-confirm the Japanese UC pilot's PMID; fetch-confirm Okunade 2018 ~4x sulforaphane-bioavailability figure |
 | F145 (SoCal seasonal-supply-chain argument) | Structural/geographic argument sourced from USDA NASS/CDFA/extension web pages, not peer-reviewed nutrition literature — explicitly a different evidence class than the register's usual PMID/DOI bar | 2026-10-01 (3mo) | Confirm current USDA NASS/CDFA vegetable-production-share figures haven't materially changed; this is a re-check of ag-statistics currency, not a scientific re-verify |
 | F148 (30-plants/week vs seasonal rotation) | American Gut Project (PMID 30003142) is cross-sectional/self-reported — real but weak-design; the "no human evidence for seasonal rotation as distinct mechanism" is a negative finding worth re-checking as literature grows | 2026-10-01 (3mo) | Fetch-confirm McDonald 2018 methodology + effect size; re-search for any newer RCT directly testing plant-diversity as an isolated variable |
+| F153–F187 (all Ch13 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else S/A→2027-01-03 (6mo), B/C/Exp→2026-10-03 (3mo) | Fetch each PMID/DOI; confirm effect sizes; retraction check |
+| F153 (Vanuytsel cascade) | HEADLINE — the project's cleanest Moneyball citation (stress→CRH→mast-cell→permeability, cromolyn-blocked, cortisol-independent); load-bearing for the entire "uncovered target" thesis | 2027-01-03 (6mo) | Fetch-confirm PMID 24153250 + the cromolyn-blocks-both result + n=23; check not retracted |
+| F158 (Sauk chronic-stress→UC flare) | HIGH VALUE — the "chronic not acute" 3.6× figure reframes the chapter; prospective but self-report stress + reverse-causation plausible (subclinical inflammation may alter stress perception pre-flare) | 2027-01-03 (6mo) | Fetch PMID 35952942; confirm OR + the chronic-vs-brief distinction + calprotectin outcome |
+| F159 (mouse: SNS-not-cortisol drives stress-colitis) | FRAME-SHIFTING but ANIMAL preprint (bioRxiv, no PMID); if it holds it re-weights the tool stack toward sympathetic down-regulation | 2026-10-03 (3mo) | Track for peer-reviewed publication + PMID; search for human corroboration of β-adrenergic (vs HPA) mediation of stress→gut |
+| F170 (polyvagal untenable) | Consensus-evidence claim (38/39 experts); confirm co-signer count + that it's a commentary on Porges 2025, and practical breathing tools remain independently supported | 2027-01-03 (6mo) | Fetch PMID 41768017; confirm framing — KEEP tools, drop story |
+| F181 (scroll→HRV declines during reduction) | Advances OQ2; counterintuitive HRV-DECLINE result rests on a small (n=45) Fitbit subsample | 2026-10-03 (3mo) | Fetch PMC12360053; confirm HRV direction + craving/withdrawal interpretation; watch for replication |
+| F184 (purpose → mortality/Alzheimer/inflammation) | Load-bearing "positive-trait" headline; Boyle autopsy-confirmed outcome is the strongest leg | 2027-01-03 (6mo) | Fetch PMID 20194831 + PMID 26630073; confirm pathology-buffering + mortality figures; note reverse-causation handling |
 
 ## NEW_THREADS
 
@@ -357,7 +400,7 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | # | Question | Source ch | Status |
 |---|---|---|---|
 | OQ1 | Is there ANY etrasimod-specific (vs fingolimod) HRV/autonomic dataset? Would upgrade F021 from extrapolation to direct. | 3 | OPEN (audit 3mo) |
-| OQ2 | Does breaking Brendan's screen-scroll loop measurably raise his 7-day HRV trend? (testable n=1; ties Ch13/Ch17) | 3 | OPEN — for Ch13/17 |
+| OQ2 | Does breaking Brendan's screen-scroll loop measurably raise his 7-day HRV trend? (testable n=1; ties Ch13/Ch17) | 3, 13 | ADVANCED (Ch13): likely NOT a clean/fast win — the one RCT measuring HRV *during* phone-reduction found HRV *declined* (craving/withdrawal), and 20min phone use caused no acute cortisol/HR spike (F181). Real signal is downstream (sleep/movement, F180), not a direct autonomic lever. The clean rule that IS supported: don't scroll in the ~20min post-stress recovery window (F182). |
 | OQ3 | What is Brendan's actual Heart Rate Recovery (HRR) number, and does it improve with a Zone 2 block? | 3, 5 | OPEN → ACTION drafted (Ch5 §1/§8): baseline HRR + submaximal VO₂max estimate before block, re-test 8–12wk |
 | OQ11 | Does adding 2–3 hr/wk Zone 2 measurably raise Brendan's Oura 7-day HRV trend within 8 weeks? (n=1; ties Ch3/5/13 — directly testable on the CRH/autonomic axis) | 5, 3, 13 | OPEN — high Moneyball value (autonomic readout) |
 | OQ12 | What is Brendan's ACTUAL VO₂max number? (submaximal estimate now via Oura/watch/Cooper; CPET optional) — converts "likely low-40s" inference to data | 5 | OPEN — n=1 baseline |
@@ -396,6 +439,10 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ38 | Does blending sweet potato (Ninja Creami-style) change its glycemic response vs the confirmed boiled-low/baked-high spread? No direct study found. | 12, 9 | OPEN — untested; low priority, easy n=1 to self-test with a glucometer if ever curious |
 | OQ39 | Do Brendan's existing 6 OAS triggers intensify in severity with age, independent of any new pollen sensitization? Literature itself states this "has not been elucidated." | 12 | OPEN (audit 3mo) — genuine literature gap, not just a search gap |
 | OQ40 | Is there a newer RCT that directly isolates plant-TYPE diversity (not just fiber quantity or a fixed diet pattern) as its own variable on human gut-microbiome diversity? Would upgrade F148 from observational to experimental. | 12, 9, 11 | OPEN (audit 3mo) — no such RCT found this run |
+| OQ41 | Does S1P-modulator therapy (etrasimod's own mechanism) interact with MAST-CELL S1P receptors / degranulation? Mast cells express S1P receptors; S1P modulates degranulation in allergy/asthma models — a genuinely novel, chapter-specific angle that could mean etrasimod partially touches the F153 axis after all. | 13, 30, 33 | OPEN — **highest Ch13 Moneyball value**; blocked partly on egress, needs a dedicated pass |
+| OQ42 | Is the CRH→permeability axis (F153–F156) different in INFLAMED vs healthy colonic mucosa, and does mesalamine modify mast-cell CRH-receptor sensitivity? All human data is healthy volunteers, not active/remission UC. | 13, 30, 33 | OPEN — GI-mechanism gap |
+| OQ43 | Does a deliberate "contribution/generativity" purpose source started in the 20s measurably compound in health/longevity vs added later? (F184/F187 — theory-plausible, not outcome-tested) | 13, 31 | OPEN (audit 3mo) — genuine literature gap |
+| OQ44 | ACT / psychological-flexibility RCT evidence base — NOT pulled this run (research agent hit a session limit). Owed: cognitive defusion, values clarification, acceptance-vs-avoidance effect sizes + whether trainable. | 13, 17 | OPEN — **owed next Ch13-adjacent run**; carve-out, not a real gap in the literature |
 
 ---
 
@@ -486,12 +533,65 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch12 → Ch15/Ch16 (supplements, not yet run):** dandelion root, castor oil, and gelatin/collagen (F138, F141, F144) are pre-emptive audits of items on Brendan's curiosity/closet list — Ch15/16 should cross-reference rather than re-litigate these verdicts when they formally run. Dandelion's CYP3A4 flag and sulforaphane's CYP2C9+3A4 flag (F138, F143) both belong in the Ch15 CYP-interaction map alongside curcumin/quercetin.
 - **Ch12 → Ch25 (environmental health):** the microwave-plastic phthalate/BPA-migration finding (F150) is a genuine, separate exposure-science item that belongs in Ch25's cookware/plastics audit, distinct from the (debunked) microwave-nutrient-destruction myth (F149).
 - **Ch12 BELIEF CORRECTIONS (two, both against the convenient/trendy story):** microwaving does not destroy nutrients — boiling does (F149); banana/avocado are a different, more systemic-risk syndrome than Brendan's other OAS triggers, not a milder version of the same thing (F129).
+- **Ch13 = THE MONEYBALL KEYSTONE (closes the loop the whole project opened at Ch1):** F153 is now the cleanest human proof of the stress→CRH→mast-cell→permeability cascade that every prior chapter's "uncovered target" framing pointed at — and it's cortisol-INDEPENDENT (cromolyn blocks it), which is *why* etrasimod+mesalamine miss it. F158 sharpens the target: CHRONIC (not acute) stress is what predicts flares. The Ch3/4/7-8 "stress spine" now converges here.
+- **Ch13 → Ch3 (sharpened):** F159 (animal — SNS not cortisol may drive stress→colitis) *upgrades the rationale* for Ch3's slow-breathing/HRV tools (F025/F052): they down-regulate sympathetic tone, which may be the true gut lever. HRV is the autonomic readout of exactly this cascade. Polyvagal caveat (F170): keep the breathing tools, drop the polyvagal story — they're validated via HRV-biofeedback, not polyvagal anatomy.
+- **Ch13 → Ch7/Ch8:** sleep is a stress-axis lever, not just a sleep goal — one night's sleep loss raises next-evening cortisol 37–45% (F173); chronic stress flattens the diurnal slope (F174). Fixing the bedroom (Ch7 OQ18) is *also* stress-axis care.
+- **Ch13 → Ch4 (reinforces the Moneyball spine):** training-to-failure (F036) and stress (F153) sit on the SAME CRH/SNS→permeability axis → the RIR 1–2 cap is a stress-axis intervention disguised as a lifting cue; F159's SNS emphasis strengthens this.
+- **Ch13 → Ch17 (deferred handoff):** the scroll→dopamine/attention full treatment is explicitly deferred to Ch17; Ch13 established only the stress-COPING angle — the clean rule is "don't scroll in the post-stress recovery window" (F182), and "less scrolling → higher HRV" is NOT a clean win (F181).
+- **Ch13 → Ch14:** stress↔migraine bidirectional overlap; the same CRH/sympathetic upstream feeds both — a shared upstream lever (Haven plan stress-test chapter should cross-reference).
+- **Ch13 → Ch30/Ch33:** the gut-barrier + immune-status chapters inherit F153–F157; OQ41 (does etrasimod's S1P mechanism itself touch mast-cell S1P receptors?) is a novel, high-value question for Ch30.
+- **Ch13 → Ch34:** fecal calprotectin + Oura HRV-trend = the stress→gut dashboard pair (F158 makes calprotectin the flare readout; F024 makes HRV the early-warning radar).
+- **Ch13 → Ch20/Ch31:** the "meaning portfolio" push-back (F187) — add a durable low-volatility contribution/generativity source now (harder to build at 50); over-indexing on one relationship (Ella) carries single-point-of-failure risk (widowhood-effect existence-proof). Ties life-stage planning + preconception (kids as one — not the only — purpose source).
+- **Ch13 → Ch5 (flow):** surf's reliability as a flow trigger (skill-challenge balance ~2× stronger in leisure, F186) is why it's protected as non-negotiable; the actionable move is engineering those same conditions into non-surf domains (tea brand, focused work).
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-07-03 (Run 13, Ch13)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research
+  fanned out across parallel sub-agents (1: CRH/mast-cell mechanism + stacked-stressors + Ella co-regulation + "extreme"-
+  relationship pushback; 2: journaling + ACT + cortisol-rhythm + adrenaline/Yerkes-Dodson + scroll-loop, which itself
+  spawned sub-agents; 3: flow + optimism + purpose). Every sub-agent instructed to use live WebSearch only, never memory,
+  and to FLAG (not fabricate) any unconfirmed ID. Main run performed the CRITIC PASS (Step 3C) over all sub-agent output
+  before any register write.
+- **Accepted (real PMID/DOI/PMC surfaced live this run with matching title+journal+year):** F153–F187 →
+  PMIDs 24153250, 17525093, 40167262, 23155429, 35952942, 8379800, 24660797, 30019595, 11518143, 14675803, 19027101,
+  27213730, 41768017, 25758939, 9415946, 28578301, 26563991, 10861311, 34292050, 39985031, 38568926, 28974938, 9489272,
+  17073523, 33826992, 35716442, 26630073, 20194831, 31560385, 19968381, 31141537, 26508774, 3572732; DOIs
+  10.1002/ueg2.12329, 10.1111/j.1467-9280.2006.01832.x, 10.1037/0022-3514.45.3.587, 10.1037/cfp0000233, 10.1037/a0035325,
+  10.1038/s41598-024-58408-w, 10.1093/pnasnexus/pgaf017, 10.1111/cpsp.12224, 10.1177/23982128251327712; PMC12360053,
+  PMC9149071, PMC11869992. Marazziti 1999 (Psychol Med 29(3):741–745) accepted by journal/vol/pages (no clean PMID digit
+  surfaced). All flagged `vfy:WebSearch-only`, queued F153–F187 for fetch re-verification.
+- **CUT / DOWNGRADED by the critic:**
+  - **KILLED as a register finding — JM25-1 (novel CRH-receptor mast-cell stabilizer, rat).** Fortune-cookie/not-actionable
+    (investigational animal compound, unavailable). Kept only as one line of chapter narrative ("research direction"),
+    never registered.
+  - **DOWNGRADED / de-hyped — Castelo mobile-internet-block RCT (F180).** Stripped the viral "better than antidepressants"
+    and "reverses ~10 years of attention aging" framing (self-selected motivated sample, novelty/practice effects); kept
+    the core randomized mood/attention benefit at A, and explicitly attributed the mechanism to *displacement* (freed time
+    → sleep/exercise/socializing), not a direct anti-scroll autonomic effect.
+  - **DOWNGRADED / caveated — Sephton flat-slope→mortality (folded into F175, NOT its own headline).** Reverse causation:
+    metastatic-cancer population, disease itself plausibly flattens the rhythm → explicitly flagged as non-generalizable to
+    a healthy 23yo; used only as a "don't over-read cortisol-mortality studies" caution.
+  - **NOT registered as citable findings (mechanism/consensus only, no clean primary resolved):** HPA "heterotypic
+    cross-sensitization" (discussed as consensus mechanism); the doomscroll→dopamine primary causal claim (secondary/blog
+    sources only — deferred to Ch17); gratitude-journaling and self-complexity folded into synthesis findings (F183, F187)
+    rather than standalone lines.
+  - **BELIEF-CORRECTIONS logged as findings, not silently dropped:** Yerkes-Dodson "lore not law" + power-posing debunked
+    (F179); polyvagal theory contested at consensus level (F170) — with the explicit "keep the breathing tools, drop the
+    story" resolution so the practical Ch3 tools survive.
+- **Coverage gap (honest):** the **ACT / psychological-flexibility** sub-topic was NOT fully researched — its sub-agent
+  died on a session-limit API error mid-run (a resume attempt also hit the limit). The reappraisal/acceptance-adjacent
+  material (Brooks/Jamieson reappraisal, up- vs down-regulation) partly covers the territory, but a focused ACT-RCT pass
+  is explicitly OWED (OQ44, logged; flagged in LENS_COVERAGE_MATRIX Ch13 row). Chapter says so in its own open-questions.
+- **Fabricated IDs: 0.** Worst failure mode risk this run was trusting sub-agent-surfaced PMIDs I did not personally re-run
+  — mitigated by: (a) sub-agents ran live WebSearch this run (not memory) and were required to flag unconfirmed IDs, (b)
+  every accepted ID carried a matching title/journal in the sub-agent report, (c) all logged `vfy:WebSearch-only` +
+  queued for fetch audit. Borderline call: F171 (Marazziti) accepted on journal/vol/pages without a clean PMID digit —
+  logged as such, not asserted with a fake PMID.
 
 ### Run 2026-07-01 (Run 12, Ch12)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research was
@@ -642,6 +742,53 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-07-03 — Run 13 (PHASE_1_EXECUTOR, Ch13)
+- **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it
+  end to end. Read full memory + architecture (chapter_map Ch13, constraints, prompt_architecture_v3 all parts). Sandbox
+  NOT re-probed (standing note: all egress blocked, WebSearch-only). Confirmed today's real weekday via `date` (**Friday**)
+  — no digest fires this run.
+- **Housekeeping:** local `main` was 4 commits stale vs origin (Runs 11–12 + Trading Robot PR #2 had landed); fast-forwarded
+  local main to origin/main, moved the "Ch13 executing" checkpoint onto main, and re-synced the stray `claude/*` branch to
+  main. All Run-13 work committed + pushed to **main** per STEP-6 mandate.
+- **Did:** Executed **Chapter 13 — Stress, Emotional Resilience & Psychological Frameworks.** Deep multi-lens research
+  (PNI/EBM/SysBio/Long priority; Evo light) via 3 parallel research agents that themselves fanned out into sub-agents,
+  all live-WebSearch-only. Full CRITIC PASS (Step 3C) before any register write or commit.
+- **Produced:** `chapters/ch13-stress-emotional-resilience.md` (dense, tiered, Master-Protocol aesthetic; CRH→mast-cell
+  machine section, acute-stacking/triage, the Ella co-regulation dynamic with honest pushback, cortisol-rhythm truth,
+  performance-reappraisal protocol, flow/optimism/purpose ranked by evidence, journaling honest-read, decision tree +
+  Moneyball-tiered lever stack, Key Findings Summary). **35 new findings F153–F187.**
+- **Headline:** 🧬 **This chapter is the Moneyball keystone — it closes the loop the whole project opened.** The
+  stress→CRH→mast-cell→tight-junction cascade is now proven in humans and is **cortisol-INDEPENDENT** (a mast-cell
+  stabilizer that doesn't touch the HPA axis blocks it) [F153, S] — which is exactly *why* etrasimod + mesalamine leave it
+  uncovered. The reframe that reorganizes everything: **CHRONIC, not acute, stress is what predicts Brendan's flares**
+  (~3.6× odds in a UC-remission cohort; brief stress + discrete events did NOT) [F158] → the goal is stopping acute stress
+  from becoming chronic, not eliminating it. A frame-shifting animal caveat: the stress→colitis link may run through the
+  **sympathetic nervous system, not cortisol** [F159] — which *elevates* the slow-breathing/HRV tools Brendan already owns.
+  On the personal front: **the Ella dynamic maps cleanly onto real co-regulation physiology** — oxytocin buffers modestly
+  but scales with relationship QUALITY not intensity [F164/F166], shared physiology isn't automatically good [F167], and
+  *how* conflict is expressed carries a real 20-yr cardiovascular cost, stronger in men [F168]; the variable that matters
+  is attachment SECURITY, not intensity [F171/F172]. **Performance:** reappraise arousal as excitement, don't "calm down"
+  [F176/F177]; Yerkes-Dodson and power-posing are OUT [F179]. **Feel-good levers, honestly tiered:** purpose strongest
+  [F184] with a real portfolio gap (add a durable contribution source, [F187]); optimism confounded + barely trainable
+  (protect it, don't grind it, [F185]); flow real but engineer the *conditions* [F186]. **The phone:** "less scrolling →
+  higher HRV" is NOT a clean win [F181] — the real rule is don't scroll in the post-stress recovery window [F182].
+- **CUT this run:** KILLED a rat mast-cell-stabilizer (JM25-1) as non-actionable fortune-cookie; de-hyped the Castelo
+  screen-block RCT (stripped "better than antidepressants / reverses 10yr aging" framing, kept core benefit + displacement
+  mechanism); caveated the cortisol-mortality data as reverse-causation/cancer-cohort (not for a healthy 23yo); folded
+  gratitude-journaling + self-complexity into synthesis findings rather than inflating the register; logged Yerkes-Dodson +
+  power-posing as belief-corrections rather than dropping them. **0 fabricated IDs.**
+- **Honest coverage gap:** the **ACT / psychological-flexibility** sub-topic was NOT fully researched — its agent hit a
+  session-limit API error mid-run (resume also hit it). Adjacent reappraisal material partly covers it; a focused ACT-RCT
+  pass is explicitly OWED (OQ44). Flagged in the chapter, the lens matrix, and the audit queue.
+- **Master synthesis note:** 13 chapters are now complete and NO consolidated Master-style synthesis exists yet (the
+  "roughly every 5+ chapters" cadence is now clearly DUE). Deliberately DEFERRED this run to protect chapter quality after
+  the session-limit disruption — flagged as the **top-priority action for the next 1–2 runs** (compile `/chapters/master/`
+  rollup before starting Ch14, or interleave it).
+- **Digest:** **No digest today** — 2026-07-03 is a **Friday**; the digest fires IFF the real date is Sunday (Step 7). By
+  design, not a miss. Memory committed only. **Next digest fires Sunday 2026-07-05** (all-time brief — self-healing, no
+  catch-up owed). Note: next run may itself be that Sunday digest run.
+- **Commit/branch:** see run output for final hash. Committed + pushed to **main**.
 
 ### 2026-07-01 — Run 12 (PHASE_1_EXECUTOR, Ch12)
 - **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it end
