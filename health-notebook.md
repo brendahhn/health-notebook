@@ -5,9 +5,10 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-07-03
+- **Last run:** 2026-07-04
 - **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-03 (Run 13) = Friday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
+- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-04 (Run 14) = Saturday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05 (TOMORROW — the next run is very likely the Sunday all-time-brief run).** (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
+- **⚠️ BRANCH REALITY (read every run):** The prompt's STEP 6 mandates `main`, but the live memory loop is actually running on **`claude/affectionate-goldberg-kuh00d`** — Runs 11–14 are on that branch, and `origin/main` is FROZEN at Run 10 (2026-06-25). Run 13's changelog *claimed* it pushed to main but that push never reached origin/main. This session's environment binds to the `claude/*` branch and forbids pushing elsewhere without permission, so continuity is intact THERE. **A human should reconcile the branch mandate vs reality (either point the binding at main, or update the prompt). Until then, every run reads+writes `claude/affectionate-goldberg-kuh00d`.**
 
 ---
 
@@ -60,7 +61,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
 | 12 | Food — OAS, Specific Foods & Curious Items | ✅ complete | 2026-07-01 | `chapters/ch12-oas-specific-foods-curious-items.md` |
 | 13 | Stress & Emotional Resilience | ✅ complete | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
-| 14 | Migraines — Haven Plan Stress Test | executing | 2026-07-04 | — |
+| 14 | Migraines — Haven Plan Stress Test | ✅ complete | 2026-07-04 | `chapters/ch14-migraines-haven-plan-stress-test.md` |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
 | 16 | Supplements — Botanicals, Herbals & Experimental | not-started | — | — |
 | 17 | Brain & Cognition — Acute Performance & Screen Time | not-started | — | — |
@@ -84,7 +85,12 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
-**Progress: 13 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+**Progress: 14 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+
+> **⏳ MASTER SYNTHESIS OVERDUE (flagged Run 13, deferred again Run 14).** 14 chapters done, still NO consolidated
+> `/chapters/master/` rollup (cadence = "roughly every 5+ chapters" → overdue since ~Ch10). Deferred Run 14 to protect
+> Ch14 quality; the **Sunday 2026-07-05 all-time digest partially serves the synthesis need.** Top-priority discretionary
+> action for a near-future run — ideally interleave a Master-style rollup before/around Ch15.
 
 ---
 
@@ -109,7 +115,8 @@ the cross-examination job (B2) fills *non-priority* lenses on completed chapters
 | 11 | Tox/Exposure, EBM, MicroEco, Evo, SysBio | Tox·P (pesticides/glyphosate/additive exposure), EBM·P (emulsifier RCTs, sugar/LA evidence), MicroEco·P (butyrate/SCFA, maltodextrin-AIEC, xanthan degradation), SysBio·P (mucus-barrier/UPF axis), Evo·(light, ancestral whole-food prior) | TCM, Pharm, Circ, QS, Horm, Long, Epi, PNI; Evo deserves fuller cross-exam |
 | 12 | EBM, MicroEco, Pharm, Evo, SysBio | EBM·P (component-resolved allergy diagnostics, COSMOS/Cochrane cocoa, cooking-method GI/carotenoid data), MicroEco·P (30-plants/week diversity, sulforaphane/myrosinase), Pharm·P (dandelion, castor oil, gelatin/collagen — Pharmacognosy lens applied for the first time), Evo·(light, ancestral-mismatch framing on seasonal eating), SysBio·P (OAS immunology, latex-fruit vs pollen-food mechanism split) | TCM, PNI, Tox, Circ, QS, Horm, Long, Epi; Evo deserves fuller cross-exam |
 | 13 | PNI, EBM, Evo, SysBio, Long | PNI·P (CRH→mast-cell→permeability human proof, oxytocin/attachment co-regulation, sympathetic-vs-cortisol reframe), EBM·P (reappraisal RCTs, journaling/scroll meta-analyses, framework evidence-grading), SysBio·P (gut-brain axis, cross-chapter stress spine), Long·P (allostatic load, purpose→mortality, 20-yr conflict→CV), Evo·(light, evolved attachment co-regulation + passionate-love decay curve) | TCM, Pharm, MicroEco, Tox, Circ, QS, Horm, Epi; Evo deserves fuller cross-exam; **ACT/psychological-flexibility RCT sub-topic NOT fully covered (agent hit session limit) → owed** |
-| 14–36 | (see chapter_map) | — | all |
+| 14 | EBM, SysBio, PNI, Pharm, MicroEco | EBM·P (RCT stress-test of every Haven/MigraineMD component + missed-lever prevention trials), SysBio·P (migraine-gut axis, CGRP shared-molecule bridge, ³¹P-MRS mitochondrial energy deficit), PNI·P (CRH/stress→migraine, behavioral/CBT prevention, anticipatory-alcohol nocebo), Pharm·P (matcha caffeine/L-theanine/histamine, DAO/histamine, melatonin, creatine), MicroEco·P (gut microbiome/Faecalibacterium/butyrate, probiotics) | TCM, Tox, Circ, QS, Evo, Horm, Long, Epi |
+| 15–36 | (see chapter_map) | — | all |
 
 *(Matrix expands as chapters complete. Ch1 priority lenses now covered; the high-EV unexamined
 cells for Ch1 in Phase 2 are TCM and Pharmacognosy on UC/CRC causation per Brendan's stated
@@ -315,6 +322,26 @@ search summary, not fetched abstract). Tiers provisional pending fetch re-verifi
 | F185 | Dispositional optimism → ~35% lower CV-event risk (RR 0.65) BUT heavily confounded (I²=87%; optimists sleep/exercise/socialize more, smoke less, less depressed) AND barely trainable ("learned optimism" d≈0.15; positive-psych interventions shown OVER-reported once bias-corrected). → PROTECT the trait (don't second-guess it into rumination); don't grind worksheets — invest in the behaviors it travels with. | B | PMID 31560385 (Rozanski meta 2019); PMID 19968381 (Penn Resiliency meta); PMID 31141537 (White, positive-psych over-reporting 2019) | WebSearch-only | 13 |
 | F186 | Flow: real fMRI evidence (self-referential PFC quiets + reward regions activate — Ulrich) but a small single-lab base; the pop "5-neurochemical cocktail" is unsubstantiated. **Actionable part is the ENGINEERING** — skill-challenge balance + clear goals + immediate feedback (meta-supported, ~2× stronger in leisure than work → why surf triggers flow, desk work doesn't). Build the conditions in the tea brand/focused work; don't chase the "state." | B (antecedents) / C (neuro) | PMID 26508774 (Ulrich fMRI 2016); Fong 2015 challenge-skill meta (J Positive Psych) | WebSearch-only | 13, 17 |
 | F187 | 🔍 The "diversify your meaning sources" intuition is WEAK: self-complexity theory largely FAILED to replicate as a stress buffer. Brendan's portfolio (travel/surf/friends/Ella/kids/experiences/tea brand) is heavy on high-VOLATILITY experience+relationship sources, light on a durable low-volatility CONTRIBUTION/generativity source (mentoring, community role, craft) — the kind that's load-bearing at 50 and hard to build from scratch then. Add one now. (Widowhood-mortality effect = existence-proof of single-point-of-failure risk, though that data is older long-married couples.) | C | Rafaeli-Mor & Steinberg 2002 (self-complexity meta, PSPR); Linville 1987 (PMID 3572732, original theory) | WebSearch-only | 13, 31, 20 |
+| F188 | 🥇 Riboflavin (B2) 400 mg = the strongest, safest item in Brendan's migraine stack: responders (≥50% fewer attacks) **59% vs 15%** placebo (NNT ~2.3), AAN/AHS **Level B**, benefit over 1–3mo, only "SE" = yellow urine. CYP-clean. Dose = exactly trial dose → **no change needed.** (🔧 search summary handed a WRONG PMID 9484373 → corrected to 9932987.) | A− | PMID 9932987 (Schoenen, Neurology 1998); guideline PMID 22529203 | WebSearch-only | 14, 10 |
+| F189 | Magnesium migraine prophylaxis: 600 mg tri-Mg **dicitrate** cut attacks −41.6% vs −15.8% (AAN/AHS **Level B**) — BUT literature mixed (Pfaffenrath PMID 8902254 negative) and the positive trial used **citrate**, not Brendan's glycinate. ⚠️ 480 glycinate→600 citrate = **dose AND form change**; citrate's 18.6% diarrhea is non-trivial in pancolitis. ⚠️ PROVIDER-GATED. | B | PMID 8792038 (Peikert, Cephalalgia 1996); guideline PMID 22529203 | WebSearch-only | 14, 10 |
+| F190 | CoQ10 300 mg (3×100) migraine prevention: 50%-responder **47.6% vs 14.4%**, NNT 3. Widely cited AAN/AHS Level C (not verbatim-confirmed this run). Dose = trial dose → no change. CYP-neutral for etrasimod (only known interaction = warfarin, N/A). (PMID 15728298 summary-only → DOI is the verified anchor.) | B | DOI 10.1212/01.WNL.0000151975.03598.ED (Sandor, Neurology 2005) | WebSearch-only | 14, 10 |
+| F191 | 🔑 Melatonin 3 mg has GENUINE migraine-**PREVENTION** evidence at the exact MigraineMD dose (distinct from the sleep-stack drop): −2.7 vs −1.1 migraine days/mo (p=0.009), **non-inferior to amitriptyline 25 mg with fewer SEs**; 2 metas agree (days MD −1.54; responder RR 1.38 / OR 1.84). CYP-clean (CYP1A2 substrate). ⚠️ PROVIDER-GATED (re-adding); grogginess caveat carries over. | A | PMID 27165014 (Gonçalves, JNNP 2016); metas PMID 41627537, 36445912 | WebSearch-only | 14, 7, 8 |
+| F192 | Vitamin D for migraine is WEAK / deficiency-correction only: small RCTs modestly positive in deficient patients, but large pragmatic **VITAL** trial (~25,871) found NO migraine benefit. → Brendan's 4000 IU is a UC-stack dose, adequate; **no migraine-driven increase justified.** ⚠️ (High-dose D is a mild CYP3A4 *inducer* → would lower, not raise, etrasimod exposure — not safety-elevating.) | C/Exp | PMID 30182753 (RCT); meta PMID 34879503; VITAL substudy PMC8164960 (null) | WebSearch-only | 14, 10 |
+| F193 | Acute rescue rationale-fix: the validated triptan combo is sumatriptan+**NAPROXEN** (PMID 17848929) — but NSAIDs are hard-contraindicated for Brendan. **Acetaminophen is a safe adjunct but NOT a proven triptan potentiator** (its migraine data are head-to-head vs sumatriptan, e.g. ASSET PMID 16109110, not additive; it lacks naproxen's prostaglandin mechanism). Real watch-item = hepatic load, not CYP. Sumatriptan itself is MAO-A metabolized (no etrasimod interaction). | C | PMID 17848929 (suma-naproxen); PMID 16109110 (ASSET) | WebSearch-only | 14 |
+| F194 | Ondansetron 4 mg for migraine nausea is weakly supported: **dopamine antagonists** (metoclopramide/prochlorperazine) are the evidence-based antiemetics that ALSO treat the headache (ondansetron allowed more breakthrough vomiting vs prochlorperazine, PMC3088366). ⚠️ **Ondansetron prolongs QT × etrasimod's S1P bradycardia/conduction signal** = named interaction. ⚠️ PROVIDER-GATED. | C (migraine) | PMC3088366 (ondansetron vs prochlorperazine ED RCT) | WebSearch-only | 14, 3, 2 |
+| F195 | 🧬 MONEYBALL: **aerobic exercise = migraine prophylaxis equal to topiramate** (and to relaxation) with ~zero adverse events vs 1/3 AEs + 32% dropout on the drug. 3-arm RCT n=91, 40min×3/wk×3mo. Free, CYP-neutral, lowers HPA/CRH tone → the biggest lever the supplement stack misses; Brendan's already building the base in Ch5. | A | PMID 21890526 (Varkey, Cephalalgia 2011) | WebSearch-only | 14, 5, 13 |
+| F196 | Behavioral therapy (CBT / relaxation) = guideline-endorsed migraine prevention (legacy AAN **Grade A** for relaxation/CBT/thermal-biofeedback+relaxation; AHS 2021 consensus endorses biobehavioral therapy). Newer 2025 meta more cautious on **biofeedback-alone**, but CBT/relaxation hold. On the CRH/stress upstream = same toolkit as Ch13/Ch3/Ch6. Free. | A (CBT/relax) / B (biofeedback-alone) | DOI 10.1111/head.14153 (Ailani/AHS 2021); DOI 10.1111/head.14914 (Treadwell 2025) | WebSearch-only | 14, 13, 3 |
+| F197 | Sleep regularity can revert chronic→episodic migraine: behavioral-sleep RCT reverted **35% vs 0% sham** (dose-response with adherence). Sleep loss = CRH/HPA stressor + mast-cell activator → on-axis; same intervention as Ch7/Ch8. (n=43 women, older, single-center → B.) | B | PMID 17883522 (Calhoun & Ford, Headache 2007) | WebSearch-only | 14, 7, 8 |
+| F198 | 🧬 MONEYBALL: migraine ↔ IBD are bidirectionally comorbid: migraine prevalence **~19% in IBD (~10% UC)**, pooled OR 1.51 (CI 1.00–2.27, borderline); and migraine predicts *later* IBD — aHR **1.31** IBD / **1.26** UC, **higher in males (1.43)**, in a 10.6M-person cohort. The empirical tie between Brendan's 2 diagnoses; plausibly shared CRH→mast-cell→CGRP substrate (mechanism = hypothesis, not proven link). | B | PMID 37351058 (Olfati meta 2023); PMID 38212517 (Kim/NHIS, Sci Rep 2024) | WebSearch-only | 14, 1, 30, 33 |
+| F199 | Migraine gut microbiome: migraineurs show reduced butyrate-producer **Faecalibacterium** (+ elevated Veillonella); alpha/beta diversity unchanged. Cross-sectional, small (n=42/45/43). Ties the butyrate thread (Ch9/11/12) to migraine; no causality. | B/Exp | PMID 36635330 (Sci Rep 2023) | WebSearch-only | 14, 33, 9 |
+| F200 | Probiotics for migraine = real RCTs but **pooled effect NON-significant** (meta WMD −2.54 attacks/mo, p=0.071, I²=98% huge heterogeneity); a controlled trial found NO improvement in permeability/zonulin (de Roos 2017). Not a headline. (The one positive zonulin study — Ghavami synbiotic — had no clean ID surfaced → CUT.) | C | PMID 32420827 (Parohan meta, Nutr Neurosci 2022); de Roos DOI 10.1038/ejcn.2017.57 | WebSearch-only | 14, 33 |
+| F201 | CGRP monoclonal antibodies (erenumab et al.) = S-tier modern migraine-preventive class (multiple phase-3 RCTs, approved). Block the exact **CGRP peptide bridging the migraine and gut/mast-cell circuits**; CYP-neutral (protein → no etrasimod interaction). ⚠️ Rx/PROVIDER-GATED — the option if supplements+behavior fall short, NOT to self-initiate. | S | DOI 10.1056/NEJMoa1705848 (STRIVE, NEJM 2017); PMID 29471679 (ARISE) | WebSearch-only | 14, 30 |
+| F202 | 🔧 The all-in-one combo trial (riboflavin+Mg+CoQ10, Gaul 2015, n=130) **MISSED its primary endpoint** (migraine days NS; only secondary HIT-6 positive) → the fixed-capsule "synergy" narrative is marketing-overstated. No head-to-head vs separate dosing exists. For Brendan, **building components individually preserves magnesium down-titration** (GI/UC tolerance) — a dosing-flexibility argument, not efficacy. | B | PMID 25916335 (Gaul, J Headache Pain 2015) | WebSearch-only | 14, 15, 16 |
+| F203 | Histamine→migraine is real for **INFUSED** histamine (H1/NO/mast-cell mediated; IV histamine provokes in 24/25 migraineurs, mepyramine blocks) — but the **DIETARY** story is weak: one modest DAO RCT (duration −1.4h only, DAO-deficient subgroup) + a 1993 uncontrolled case series. Mast cells = shared node with UC axis (hypothesis). Restrictive-diet n-of-1 ⚠️ run past provider (nutritional-narrowing risk in remission). | A (infusion mech) / B (DAO) / C (diet) | PMID 7402688 (Krabbe & Olesen, Pain 1980); PMID 29475774 (Izquierdo-Casas, Clin Nutr 2019); Wantke 1993 Clin Exp Allergy; review PMC6734463 | WebSearch-only | 14, 11 |
+| F204 | 🔧 BELIEF CORRECTION: matcha as a "high-histamine" migraine trigger is a MYTH (unfermented green tea = low biogenic amine). The plausible actor is **caffeine** (dose-dependent, bidirectional: ≥3 servings/day = risk, Brendan's 1 matcha is below threshold; withdrawal also triggers). Matcha's L-theanine softens caffeine's cerebral-vasoconstriction. → log dose/timing/fasting-state, don't blanket-avoid. ("Caffeine blocks DAO" = folklore, CUT.) | A− (caffeine) / C (matcha amine chem) | PMID/AmJMed 2019 (Mostofsky, DOI 10.1016/j.amjmed.2019.02.015); PMC4480845 (Dodd L-theanine 2015); withdrawal PMC7512113 | WebSearch-only | 14 |
+| F205 | Alcohol is an INCONSISTENT threshold-lowering co-factor, NOT deterministic: 35.6% of migraineurs report it, red wine most-blamed but consistently triggered only **8.8%**; rapid <3h onset argues against dehydration. "Headache before he even drinks" fits **anticipatory/nocebo** best (no direct study → hypothesis). → don't over-restrict / don't build the whole strategy on alcohol avoidance. | B | DOI 10.1111/ene.13861 (Onderwater, Eur J Neurol 2019) | WebSearch-only | 14 |
+| F206 | Creatine: the dehydration/cramp fear Stephanie cited is **largely a MYTH** in controlled data (no adverse hydration/thermoregulation effect; may reduce cramping); ISSN safety S-tier; CYP-neutral (no etrasimod interaction). A **no-loading 3–5 g/day + water/electrolytes** protocol de-risks the stated concern. ⚠️ PROVIDER "no" STANDS — research-only; re-raise later WITH the mitigation, not as a workaround. (Fabricated "creatine RCT in Headache" = KILLED, blog-only.) | S (muscle/safety) / B (myth-correction) | PMID 28615996 (ISSN position stand 2017); PMID 18184753 (Dalbo, BJSM 2008) | WebSearch-only | 14, 4, 19 |
+| F207 | Migraine mitochondrial energy-deficit: migraineurs show reduced brain phosphocreatine/ATP on **³¹P-MRS** — the shared rationale unifying riboflavin/CoQ10/magnesium AND the (unproven) creatine hypothesis. Creatine→migraine benefit itself = Experimental only (no direct RCT). | B (human ³¹P-MRS) / Exp (creatine leap) | PMID 1603349 (Barbiroli 1992); PMID 21289000 (Reyngoudt, Cephalalgia 2011) | WebSearch-only | 14, 10, 4 |
 
 ---
 
@@ -384,6 +411,15 @@ moment egress is unblocked** (they're currently `WebSearch-only`). Standard cade
 | F170 (polyvagal untenable) | Consensus-evidence claim (38/39 experts); confirm co-signer count + that it's a commentary on Porges 2025, and practical breathing tools remain independently supported | 2027-01-03 (6mo) | Fetch PMID 41768017; confirm framing — KEEP tools, drop story |
 | F181 (scroll→HRV declines during reduction) | Advances OQ2; counterintuitive HRV-DECLINE result rests on a small (n=45) Fitbit subsample | 2026-10-03 (3mo) | Fetch PMC12360053; confirm HRV direction + craving/withdrawal interpretation; watch for replication |
 | F184 (purpose → mortality/Alzheimer/inflammation) | Load-bearing "positive-trait" headline; Boyle autopsy-confirmed outcome is the strongest leg | 2027-01-03 (6mo) | Fetch PMID 20194831 + PMID 26630073; confirm pathology-buffering + mortality figures; note reverse-causation handling |
+| F188–F207 (all Ch14 findings) | Logged under degraded verification (WebSearch-only, no fetch) | ASAP once egress fixed; else S/A→2027-01-04 (6mo), B/C/Exp→2026-10-04 (3mo) | Fetch each PMID/DOI; confirm effect sizes + guideline grades; retraction check |
+| F188 (riboflavin PMID catch) | Search summary gave WRONG PMID 9484373; corrected to 9932987 (Schoenen 1998) — verify the real PMID + 59%/15% responder figure at fetch level | 2027-01-04 (6mo) | Fetch-confirm PMID 9932987 + AAN/AHS Level B (PMID 22529203) |
+| F190 (CoQ10 Sandor PMID) | PMID 15728298 was summary-only (DOI 10.1212/01.WNL.0000151975.03598.ED is the verified anchor); "Level C" grade not verbatim-confirmed | 2026-12-04 (6mo) | Fetch-confirm Sandor PMID + NNT-3 figure + the AAN/AHS Level C classification |
+| F191 (melatonin prevention) | HIGH VALUE — reopens a scrapped item; confirm the −2.7 vs −1.1 days + amitriptyline non-inferiority + 3mg dose-match at fetch level | 2027-01-04 (6mo) | Fetch PMID 27165014 + metas 41627537 / 36445912; confirm effect + tolerability |
+| F195 (exercise = topiramate) | HEADLINE missed-lever; confirm the 3-arm equivalence + AE/dropout figures | 2027-01-04 (6mo) | Fetch PMID 21890526 (Varkey); confirm exercise≈topiramate≈relaxation + dropout numbers |
+| F198 (migraine↔IBD comorbidity) | HIGH VALUE Moneyball tie; Olfati OR CI touches 1.00 (borderline) but Korean cohort (aHR 1.26 UC, male 1.43) firms it | 2027-01-04 (6mo) | Fetch PMID 37351058 + PMID 38212517; confirm OR/aHR + the male-UC subgroup figure |
+| F200 (probiotics NS) | Honest-weak finding rests on a high-heterogeneity meta (I²=98%); confirm the pooled NS result holds | 2026-10-04 (3mo) | Fetch PMID 32420827 + de Roos 2017; re-check for any newer strain-specific positive RCT |
+| F204 (matcha caffeine/Mostofsky) | Mostofsky PMID not isolated (DOI 10.1016/j.amjmed.2019.02.015); confirm the ≥3-serving threshold | 2026-12-04 (6mo) | Fetch-confirm Mostofsky Am J Med 2019 PMID + the 1–2 vs ≥3 servings odds |
+| F206 (creatine dehydration myth) | Provider-relevant; Dalbo 2008 is a review, not primary RCT — confirm the "no hydration/thermoregulation harm" conclusion + ISSN safety statement | 2027-01-04 (6mo) | Fetch PMID 18184753 + PMID 28615996; confirm myth-status + the no-load saturation kinetics |
 
 ## NEW_THREADS
 
@@ -410,7 +446,7 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ18 | Does fixing the bedroom (fan + real airflow + sleep mask) measurably reduce Brendan's nighttime awakenings AND raise his Oura 7-day HRV trend within ~4 weeks? | 7, 3, 13 | OPEN — **highest Moneyball value**; directly tests the sleep→CRH/permeability axis (F060) as an n=1 |
 | OQ19 | What is Brendan's actual overnight bedroom CO₂ curve? (tests the blinds-block-the-open-window hypothesis, F062) | 7, 25 | OPEN — buy ~$30 CO₂ monitor; cheap n=1 |
 | OQ20 | Does moving the Ella FaceTime earlier (end ~8:30) reduce sleep-onset latency / next-morning grogginess on high-stress nights? (F065) | 7, 13 | OPEN — n=1, testable now |
-| OQ21 | Is the 480→600mg magnesium gap worth closing for migraine benefit without disturbing sleep/GI? (F067) | 7, 14 | OPEN — Ch14 provider decision (Stephanie) |
+| OQ21 | Is the 480→600mg magnesium gap worth closing for migraine benefit without disturbing sleep/GI? (F067) | 7, 14 | ADVANCED (Ch14) → **now OQ47**: it's a dose AND form change (glycinate→citrate); the RCT evidence is for citrate but citrate is the laxative form (18.6% diarrhea) — real GI/UC tension. Stephanie's call. |
 | OQ6 | (Ch1/2 carryover) ELEVATE UC-52 main-trial PMID; resolve fasting-insulin optimal cut; fiber dose ceiling. | 1, 2 | OPEN |
 | OQ7 | Is there DIRECT evidence (not endurance-extrapolated) that resistance training to failure raises intestinal permeability / fecal calprotectin in IBD? Would confirm/contradict F036. | 4 | OPEN (audit 3mo) — highest Moneyball value |
 | OQ8 | Does Brendan's next-morning Oura RMSSD drop more after failure sessions vs RIR sessions? (n=1, testable now; ties Ch3/4) | 4, 3 | OPEN |
@@ -429,7 +465,7 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ24 | Measured nighttime dB(A) at the pillow for candidate N.County SD apartments before signing — does any front-runner breach ~30–35 dB(A)? (one-time, decades-long payoff; F087) | 8, 25 | OPEN — pre-move action |
 | OQ25 | Is there ANY *human* (not rodent) evidence that side-sleeping improves glymphatic clearance / amyloid outcomes? Would upgrade F080 — currently the chapter's weakest link. | 8, 18 | OPEN (audit 3mo) — blocked partly on egress |
 | OQ30 | What are Brendan's actual **25-OH-D, ferritin, TSAT, and CRP**? One blood draw converts every "probably fine" in Ch10 into data; ferritin MUST be read against CRP (acute-phase reactant). | 10, 2, 34 | OPEN — **highest Ch10 value**; n=1 baseline, ties the unified panel (ApoB/Lp(a)/insulin) |
-| OQ31 | Does closing the **480→600 mg magnesium** gap (and/or shifting toward citrate) reduce migraine frequency without a GI cost? (F101; supersedes/sharpens OQ21) | 10, 14 | OPEN — Stephanie/Haven-gated |
+| OQ31 | Does closing the **480→600 mg magnesium** gap (and/or shifting toward citrate) reduce migraine frequency without a GI cost? (F101; supersedes/sharpens OQ21) | 10, 14 | ADVANCED (Ch14) → **folded into OQ47** (same dose+form+GI tension; F189) — Stephanie/Haven-gated |
 | OQ32 | On chronic zinc carnosine, is Brendan's **copper status** holding (CBC/neuro normal)? (F107) | 10, 30 | OPEN — cheap to monitor via CBC; provider-gated framing |
 | OQ33 | Is Brendan's vitamin C status actually replete (assumed from diet) — therefore the Johnston fat-oxidation lever already maxed? (F102) | 10 | OPEN — low priority; only matters if a deficiency is plausible |
 | OQ34 | Are Brendan's daily/regular packaged items (specific chicken-sausage SKU, whey, flavored yogurt, bars) **carrageenan / maltodextrin / mono-diglyceride-free**? (n=1 pantry audit — high actionability; F115/F123/F124) | 11, 15 | OPEN — **highest Ch11 actionability**; pure label-reading, do-today |
@@ -443,6 +479,12 @@ Ranked by Moneyball gap-value (CRH→mast-cell axis / uncovered-target relevance
 | OQ42 | Is the CRH→permeability axis (F153–F156) different in INFLAMED vs healthy colonic mucosa, and does mesalamine modify mast-cell CRH-receptor sensitivity? All human data is healthy volunteers, not active/remission UC. | 13, 30, 33 | OPEN — GI-mechanism gap |
 | OQ43 | Does a deliberate "contribution/generativity" purpose source started in the 20s measurably compound in health/longevity vs added later? (F184/F187 — theory-plausible, not outcome-tested) | 13, 31 | OPEN (audit 3mo) — genuine literature gap |
 | OQ44 | ACT / psychological-flexibility RCT evidence base — NOT pulled this run (research agent hit a session limit). Owed: cognitive defusion, values clarification, acceptance-vs-avoidance effect sizes + whether trainable. | 13, 17 | OPEN — **owed next Ch13-adjacent run**; carve-out, not a real gap in the literature |
+| OQ45 | Does the Ch5 aerobic block measurably cut Brendan's migraine frequency? (F195 — exercise = topiramate; the single highest-value migraine lever, free, already being built) | 14, 5, 13 | OPEN — **highest Ch14 value**; n=1, testable now, dual-dividend with the whole cardio program |
+| OQ46 | Would DAO-deficiency testing + a supervised low-histamine / DAO n-of-1 clarify whether histamine is one of Brendan's ACTUAL migraine triggers (vs matcha caffeine)? (F203) | 14, 11 | OPEN — provider-flagged (restrictive-diet risk in remission); modest expected payoff |
+| OQ47 | Magnesium **480 mg glycinate → 600 mg citrate**: is the form change worth the GI/diarrhea risk in a UC patient, for the migraine benefit? (F189; supersedes OQ21/OQ31) | 14, 10 | OPEN — Stephanie/Haven-gated; the RCT evidence is for the laxative form |
+| OQ48 | Should melatonin **3 mg be re-added for PREVENTION specifically** (distinct from the sleep-stack drop)? Real evidence exists; grogginess caveat carries over. (F191) | 14, 7 | OPEN — Stephanie/Haven-gated |
+| OQ49 | n-of-1 — does logging matcha **dose / timing / fasting-state** (vs binary avoidance) reveal a caffeine-dose threshold rather than a matcha-histamine effect? (F204) | 14 | OPEN — testable now, cheap |
+| OQ50 | 🧬 Is Brendan's migraine frequency actually correlated with his UC disease-activity / stress markers (Oura HRV trend, calprotectin) over time? (F198 — tests the shared CRH→mast-cell→CGRP axis on his own data) | 14, 30, 33, 34 | OPEN — high Moneyball value; passive n=1 via existing dashboard |
 
 ---
 
@@ -543,12 +585,52 @@ Discovered links (per architecture's interconnection map + emergent findings).
 - **Ch13 → Ch34:** fecal calprotectin + Oura HRV-trend = the stress→gut dashboard pair (F158 makes calprotectin the flare readout; F024 makes HRV the early-warning radar).
 - **Ch13 → Ch20/Ch31:** the "meaning portfolio" push-back (F187) — add a durable low-volatility contribution/generativity source now (harder to build at 50); over-indexing on one relationship (Ella) carries single-point-of-failure risk (widowhood-effect existence-proof). Ties life-stage planning + preconception (kids as one — not the only — purpose source).
 - **Ch13 → Ch5 (flow):** surf's reliability as a flow trigger (skill-challenge balance ~2× stronger in leisure, F186) is why it's protected as non-negotiable; the actionable move is engineering those same conditions into non-surf domains (tea brand, focused work).
+- **Ch14 → Ch5 + Ch13 (Moneyball spine, strongest Ch14 link):** the three highest-ROI migraine preventives — **aerobic exercise (F195, = topiramate), CBT/relaxation (F196, Grade A), and sleep regularity (F197)** — are *the same interventions* as the cardio program (Ch5), the stress-axis toolkit (Ch13), and the sleep chapters (Ch7/8). **Migraine prevention and UC stress-axis care are one intervention set; the supplement stack misses all three.** Exercise + sleep are already being built for other reasons → migraine benefit is a free side effect.
+- **Ch14 → Ch1 + Ch30 + Ch33 (shared-axis thesis):** migraine ↔ IBD are bidirectionally comorbid (F198, UC-in-males signal on point), plausibly through the shared **CRH → mast-cell → CGRP** machinery — migraine becomes another *readout* of the same uncovered axis Ch13 proved; reduced butyrate-producer Faecalibacterium in migraineurs (F199) ties the butyrate thread from Ch9/11/12. CGRP is the shared *molecule*; mast cells the shared *cell*. **Still hypothesis at the clinical level (OQ50 tests it on his data).**
+- **Ch14 → Ch10:** confirms the migraine-micronutrient handoffs (riboflavin 400 F188 ↔ Ch10 F100; magnesium form/dose F189 ↔ Ch10 F101); the ³¹P-MRS mitochondrial-energy deficit (F207) is the unifying mechanism behind riboflavin/CoQ10/magnesium (and the unproven creatine hypothesis).
+- **Ch14 → Ch7 + Ch8:** sleep regularity is a migraine lever (F197); **melatonin-for-prevention (F191) reopens what Brendan scrapped for sleep** — the prevention indication is a *separate* question from the sleep decision (the Ch8 melatonin note now has real migraine data behind it).
+- **Ch14 → Ch4 + Ch15 + Ch16:** the **creatine tradeoff (F206)** revisits the Ch4 provider-exclusion honestly (dehydration fear is largely a myth; no-load mitigation) — provider "no" stands; combo-capsule-vs-components (F202) + the dandelion/curcumin/quercetin CYP map feed the supplement-stack chapters.
+- **Ch14 → Ch11:** fermented/aged high-histamine foods (F203) intersect the Ch11 histamine thread; matcha belief-correction (F204) is a food-choice, not a med, node.
+- **Ch14 → Ch2 + Ch3:** the **ondansetron QT × etrasimod bradycardia** flag (F194) inherits the S1P-conduction concerns established in Ch3 (F022) — a genuine drug-pair interaction, not just an antiemetic-choice nuance.
 
 ---
 
 ## VERIFICATION_LOG
 
 Per run: what was confirmed, what was CUT, worst failure mode.
+
+### Run 2026-07-04 (Run 14, Ch14 — Migraines / Haven Plan Stress Test)
+- **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research fanned
+  out across 4 parallel sub-agents (1: Haven acute + preventive supplement stack; 2: melatonin + creatine; 3: histamine /
+  matcha / alcohol triggers; 4: migraine-gut axis + missed prevention levers + single-vs-component). Each instructed to use
+  live WebSearch only, never memory, and to FLAG (not fabricate) any unconfirmed ID. Main run performed the full CRITIC PASS
+  (Step 3C) over all sub-agent output before any register write.
+- **Accepted (real PMID/DOI surfaced live this run with matching title+journal+year):** F188–F207 → PMIDs 9932987, 22529203,
+  8792038, 8902254, 27165014, 41627537, 36445912, 30182753, 34879503, 17848929, 16109110, 21890526, 17883522, 37351058,
+  38212517, 36635330, 32420827, 29471679, 25916335, 7402688, 29475774, 1603349, 21289000, 28615996, 18184753; DOIs
+  10.1212/01.WNL.0000151975.03598.ED, 10.1111/head.14153, 10.1111/head.14914, 10.1056/NEJMoa1705848, 10.1111/ene.13861,
+  10.1016/j.amjmed.2019.02.015, 10.1038/ejcn.2017.57; PMCs PMC8164960, PMC3088366, PMC6734463, PMC4480845, PMC7512113.
+  All flagged `vfy:WebSearch-only`, queued F188–F207 for fetch re-verification.
+- **CUT / DOWNGRADED / CORRECTED by the critic (worst failure mode = HALLUCINATED / FABRICATED CITATION — caught 3):**
+  - **KILLED — "an RCT in *Headache* found creatine reduced migraine attacks vs placebo."** Surfaced ONLY from supplement-brand
+    blogs (migrainebuddy, BUBS, Cymbiotika); NO real PMID/DOI exists. Almost certainly content-marketing fabrication. Not
+    cited; creatine→migraine kept at **Experimental** on the legitimate ³¹P-MRS energy-deficit mechanism only (F207).
+  - **KILLED as register findings — "caffeine blocks DAO → prolongs histamine"** (folklore, no human study) and the **direct
+    UC-activity ↔ migraine-frequency clinical link** (mechanistically plausible via mast cells but NO in-patient study
+    surfaced) → both demoted to hypothesis/narrative, logged as OQ50.
+  - **CUT — Ghavami synbiotic/zonulin study** (the most on-thesis probiotic result: ↓zonulin+↓frequency) — no clean
+    PMID/DOI+journal+year surfaced. Refused to cite; probiotics logged HONESTLY WEAK at C (F200) on the null Parohan meta.
+  - **CUT — "meal/hydration timing as an RCT-backed migraine lever"** — no interventional trial surfaced; demoted to
+    common-sense, kept out of the register.
+  - **🔧 CORRECTED — riboflavin PMID.** A search summary asserted PMID 9484373 for Schoenen 1998; the real surfaced record is
+    **9932987.** Wrong number discarded, corrected number logged, flagged in AUDIT_QUEUE (F188).
+  - **DOWNGRADED — CoQ10 PMID 15728298** to "summary-only" → DOI 10.1212/01.WNL.0000151975.03598.ED is the verified anchor (F190).
+  - **CAPPED — "matcha is low-histamine" chemistry** at **C** (food-chemistry / non-clinical basis, not a PMID-grade claim) and
+    the histamine-DIETARY story at B/C (infusion mechanism is A, but the IV→plate leap is the weak link, F203/F204).
+  - **HELD as Experimental (not human)** — CGRP-in-gut mechanism (animal), creatine→migraine benefit (no RCT).
+  - Guideline grade honesty: **CoQ10 "Level C" NOT verbatim-confirmed** this run (noted in F190); Mostofsky + Onderwater
+    cited by DOI where the PMID didn't isolate (flagged, not fabricated).
+- **0 fabricated IDs written to the register.** Every ID either surfaced live or was cut/flagged.
 
 ### Run 2026-07-03 (Run 13, Ch13)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research
@@ -742,6 +824,44 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-07-04 — Run 14 (PHASE_1_EXECUTOR, Ch14)
+- **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it end
+  to end. Read full memory + architecture (chapter_map Ch14, constraints, house style from Ch13). Sandbox NOT re-probed
+  (standing note: all egress blocked, WebSearch-only). Confirmed today's real weekday via `date` (**Saturday**) — no digest.
+- **⚠️ BRANCH — honest correction to the record:** origin/main is FROZEN at Run 10 (2026-06-25); Runs 11–14's live memory is
+  on **`claude/affectionate-goldberg-kuh00d`**. Run 13's changelog *claimed* it pushed to main but that never reached
+  origin/main. This session's environment binds to the `claude/*` branch and forbids pushing elsewhere without permission,
+  so I kept the memory loop there (continuity is intact) rather than repeat the false "pushed to main" claim. **Flagged
+  prominently in the header for a human to reconcile the STEP-6 `main` mandate vs the configured reality.** All Run-14 work
+  committed + pushed to `claude/affectionate-goldberg-kuh00d`.
+- **Did:** Executed **Chapter 14 — Migraines: Haven Plan Stress Test, Triggers & the Levers the Stack Misses.** Deep
+  multi-lens research (EBM/SysBio/PNI/Pharmacognosy/MicroEco priority) via 4 parallel WebSearch-only research agents. Full
+  CRITIC PASS (Step 3C) before any register write or commit.
+- **Produced:** `chapters/ch14-migraines-haven-plan-stress-test.md` (dense, tiered, Master aesthetic; component-by-component
+  stress test, creatine tradeoff, trigger investigation, the missed-levers section, decision tree + tiered stack, Key
+  Findings Summary). **20 new findings F188–F207.**
+- **Headline:** 🥇 **The best migraine medicine Brendan isn't taking isn't a pill.** The three highest-ROI preventives —
+  **aerobic exercise (= topiramate, zero AEs) [F195], CBT/relaxation (Grade A) [F196], and sleep regularity (reverts
+  chronic→episodic) [F197]** — are free, CYP-neutral, sit on the CRH/stress axis, and are absent from his supplement stack;
+  two (exercise, sleep) he's already building for other reasons. **Stack stress-test:** riboflavin 400 is the star [F188, A−],
+  CoQ10/magnesium modest [F189/F190], and **the melatonin 3mg he scrapped for SLEEP has real PREVENTION evidence at exactly
+  that dose [F191, A]** — a separate question worth reopening with Stephanie. **Belief corrections:** matcha-as-high-histamine
+  is a myth (caffeine dose is the actor) [F204]; the combo-capsule "synergy" trial actually MISSED its primary endpoint [F202];
+  the creatine dehydration fear Stephanie cited is largely a myth [F206] (her "no" still stands — research-only). **Moneyball
+  tie:** migraine ↔ IBD are bidirectionally comorbid (UC-in-males signal on point) [F198], plausibly via the shared
+  CRH→mast-cell→CGRP machinery — migraine is another readout of the same uncovered axis. Provider-gating dialed to max
+  throughout (⚠️ on every dose/med/supplement touch).
+- **CUT this run (worst failure mode = fabricated citation, caught 3):** KILLED a blog-only "creatine RCT in *Headache*"
+  (marketing fabrication, no real ID); CUT a folklore "caffeine blocks DAO" claim, the unverifiable Ghavami zonulin study,
+  and "meal-timing as an RCT lever"; CORRECTED a wrong riboflavin PMID (9484373→9932987); demoted a CoQ10 PMID to DOI-anchored.
+  **0 fabricated IDs reached the register.**
+- **Master synthesis:** still OVERDUE (flagged Run 13). Deferred again to protect Ch14 quality; the **Sunday 2026-07-05
+  all-time digest partially serves it.** Flagged as top discretionary action around Ch15.
+- **Digest:** **No digest today** — 2026-07-04 is a **Saturday**; fires IFF real date is Sunday (Step 7). By design.
+  **Next digest fires Sunday 2026-07-05 (tomorrow)** — all-time brief, self-healing, no catch-up owed. The next run is very
+  likely that Sunday digest run.
+- **Commit/branch:** see run output for final hash. Committed + pushed to `claude/affectionate-goldberg-kuh00d`.
 
 ### 2026-07-03 — Run 13 (PHASE_1_EXECUTOR, Ch13)
 - **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it
