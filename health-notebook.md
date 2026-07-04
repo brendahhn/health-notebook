@@ -60,7 +60,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 11 | Food — Pesticides, Additives & Label Reading | ✅ complete | 2026-06-30 | `chapters/ch11-pesticides-additives-label-reading.md` |
 | 12 | Food — OAS, Specific Foods & Curious Items | ✅ complete | 2026-07-01 | `chapters/ch12-oas-specific-foods-curious-items.md` |
 | 13 | Stress & Emotional Resilience | ✅ complete | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
-| 14 | Migraines — Haven Plan Stress Test | not-started | — | — |
+| 14 | Migraines — Haven Plan Stress Test | executing | 2026-07-04 | — |
 | 15 | Supplements — Foundation Stack Evaluation | not-started | — | — |
 | 16 | Supplements — Botanicals, Herbals & Experimental | not-started | — | — |
 | 17 | Brain & Cognition — Acute Performance & Screen Time | not-started | — | — |
