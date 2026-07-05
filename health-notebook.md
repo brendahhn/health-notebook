@@ -5,9 +5,9 @@
 > findings, audits, and the changelog. Architecture lives in `/architecture/`; chapters in `/chapters/`.
 
 - **Owner:** Brendan (23M, pancolitis in remission on etrasimod 2mg + mesalamine; episodic migraine)
-- **Last run:** 2026-07-03
-- **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started)
-- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-03 (Run 13) = Friday → NO digest this run (by design).** Next digest fires Sunday **2026-07-05**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
+- **Last run:** 2026-07-05
+- **MODE_STATE:** `PHASE_1_EXECUTOR` (chapters remain not-started; Ch14 is next)
+- **Digest cadence:** Sunday-only (fires IFF the real system date is Sunday). **Run 2026-07-05 (Run 14) = Sunday → ALL-TIME DIGEST FIRED this run** (Gmail draft; all-time brief over the full surviving register). Next digest fires the following Sunday **2026-07-12**. (Note: the brief is an ALL-TIME synthesis, so a non-Sunday run never "owes" a catch-up — next Sunday re-covers everything.)
 
 ---
 
@@ -85,6 +85,8 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
 **Progress: 13 / 36 complete.** Phase 2 (organism mode) begins when all 36 are complete.
+
+> **Master synthesis:** ✅ **DUE flag RESOLVED Run 14 (2026-07-05).** First consolidated Master-style rollup compiled → `chapters/master/master-synthesis-v1.md` (rolls up Ch1–13 / F001–F187 in the Master Protocol v2 aesthetic; no new findings — pure consolidation). Next rollup ~Ch18–20. Ch14 (Migraines — Haven stress test) is the next chapter to execute.
 
 ---
 
@@ -550,6 +552,16 @@ Discovered links (per architecture's interconnection map + emergent findings).
 
 Per run: what was confirmed, what was CUT, worst failure mode.
 
+### Run 2026-07-05 (Run 14, Master Synthesis rollup + Sunday digest)
+- **Channel used:** none — **NO new literature searched this run.** This was a consolidation run (the Master-synthesis rollup Run 13 flagged as DUE + top-priority), so it draws ONLY on findings that already survived prior critic passes (F001–F187). Sandbox NOT re-probed (standing note: all egress blocked, WebSearch-only).
+- **Action:** compiled `chapters/master/master-synthesis-v1.md` — a synthesis (not a dump) of Ch1–13 in the Master Protocol v2 aesthetic (Moneyball keystone, unified panel, ranked actionable stack, category tables, belief-correction ledger, CYP map, provider-gated queue, tensions, decision trees, n=1 queue). Then the Sunday all-time Gmail digest.
+- **CRITIC PASS (Step 3C) — applied to the rollup for FAITHFULNESS (no new findings to kill):**
+  - Verified every PMID/DOI in the master doc traces to an existing register entry (no new IDs minted → zero hallucination surface this run).
+  - Verified no tier was inflated vs the register (F153 S, F031 S, F040 S, F158 B, F092 A/B, F013 A, F024 A all carried through unchanged).
+  - Verified no provider-gate was dropped in condensation (psyllium, magnesium 480→600, vit D level, iron protocol, derm cadence, allergist/component testing, copper all retained ⚠️; full CYP contraindication map preserved).
+  - Verified the two honest tensions were carried, not smoothed away (emulsifier healthy-RCT-null [F115] vs susceptible-microbiome-justified [F118]; mass-gain surplus vs OSA lean-guardrail [F083]).
+- **Fabricated IDs: 0.** Worst failure-mode risk this run was *misrepresentation in condensation* (over-stating a tier, dropping a caveat/gate while compressing) rather than fabrication — mitigated by auditing each condensed claim back to its source finding. No register/audit-queue changes (no new findings).
+
 ### Run 2026-07-03 (Run 13, Ch13)
 - **Channel used:** WebSearch only (all fetch/API egress still BLOCKED — not re-probed per standing note). Research
   fanned out across parallel sub-agents (1: CRH/mast-cell mechanism + stacked-stressors + Ella co-regulation + "extreme"-
@@ -742,6 +754,16 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 ---
 
 ## CHANGELOG
+
+### 2026-07-05 — Run 14 (PHASE_1_EXECUTOR — Master Synthesis rollup + Sunday all-time digest)
+- **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it end to end. Read full memory + architecture (prompt_architecture_v3 all parts, constraints, chapter_map context). Sandbox NOT re-probed (all egress blocked, WebSearch-only). Confirmed today's real weekday via `date` (**Sunday**) → **digest fires this run.**
+- **Housekeeping:** run started checked out on a stray `claude/*` branch (== origin/main); per the STEP-6 BRANCH RULE, switched to `main`, fast-forwarded local main to origin/main (was 6 behind: Trading-Robot PR + Runs 11–13), and did ALL Run-14 work on **main**.
+- **Action chosen:** compiled the **Master-synthesis rollup** — the deliverable Run 13 explicitly flagged as DUE and top-priority ("compile `/chapters/master/` before starting Ch14"). Chose it over starting Ch14 because (a) it was overdue (13 chapters complete, cadence is every ~5+), (b) it pairs naturally with the Sunday all-time brief (same all-time state), and (c) as a consolidation of *existing* verified findings it carries near-zero hallucination risk under the degraded WebSearch-only regime, vs a fresh deep-research chapter.
+- **Produced:** `chapters/master/master-synthesis-v1.md` — first consolidated Master Protocol v2-aesthetic rollup of Ch1–13 / F001–F187. Sections: governing frame · the CRH→mast-cell keystone · unified dashboard (one blood draw + free self-tests) · ranked actionable stack (3 tiers) · category-ranked quick-reference (cardio, PM sleep, additives, belief-correction ledger) · CYP interaction map · provider-gated queue · cross-chapter tensions · decision trees · n=1 experiment queue · project-status/where-it-stands · Key Findings Summary. **0 new findings** (pure consolidation; register unchanged at 187).
+- **CRITIC PASS:** applied for faithfulness — audited every cited PMID/DOI back to its register entry, confirmed no tier inflation, no dropped provider-gate, and both honest tensions (emulsifier RCT-null vs susceptible-microbiome; surplus vs OSA guardrail) preserved. 0 fabricated IDs.
+- **Digest:** ✅ **Sunday all-time brief drafted in Gmail** (draft only, never sent; to brendanhamor@gmail.com only). All-time synthesis over the full surviving register — self-healing, no catch-up owed. Draft ID in run output. **Next digest: Sunday 2026-07-12.**
+- **Next run:** execute **Ch14 — Migraines (Haven Plan Stress Test)** (also owes the ACT/psychological-flexibility pass, OQ44). Master-synthesis DUE flag is now cleared.
+- **Commit/branch:** see run output for final hash. Committed + pushed to **main**.
 
 ### 2026-07-03 — Run 13 (PHASE_1_EXECUTOR, Ch13)
 - **Mode:** Phase 1 Executor. Validated `health-robot-prompt.md` (non-empty, final non-blank line = `## END`) → ran it
