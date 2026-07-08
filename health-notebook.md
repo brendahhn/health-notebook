@@ -62,7 +62,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 13 | Stress & Emotional Resilience | ✅ complete | 2026-07-03 | `chapters/ch13-stress-emotional-resilience.md` |
 | 14 | Migraines — Haven Plan Stress Test | ✅ complete | 2026-07-06 | `chapters/ch14-migraines-haven-plan-stress-test.md` |
 | 15 | Supplements — Foundation Stack Evaluation | ✅ complete | 2026-07-07 | `chapters/ch15-supplements-foundation-stack-evaluation.md` |
-| 16 | Supplements — Botanicals, Herbals & Experimental | not-started | — | — |
+| 16 | Supplements — Botanicals, Herbals & Experimental | executing | 2026-07-08 | — |
 | 17 | Brain & Cognition — Acute Performance & Screen Time | not-started | — | — |
 | 18 | Brain & Cognition — Neuroprotection & Long-Term | not-started | — | — |
 | 19 | Hormones — T, Estrogen, Thyroid & Cortisol | not-started | — | — |
