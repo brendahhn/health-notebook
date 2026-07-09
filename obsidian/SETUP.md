@@ -48,7 +48,10 @@ drop in the inbox.
    > Read `librarian-prompt.md` at the root of the brain repository and follow it exactly,
    > end to end, in one run.
 
-5. Make sure the routine has Gmail access like your other bots (for the newspaper draft).
+5. Connectors: enable **Gmail** (newspaper draft + the tea/travel email scan) and
+   **Shopify** (daily tea-company snapshot) for the routine, same way your other bots have
+   Gmail. If a connector isn't enabled, the Librarian skips that source gracefully and
+   lists it under "gaps" in the newspaper.
 
 ## 5. Change one habit (ongoing)
 

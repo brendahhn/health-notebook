@@ -1,7 +1,8 @@
 # Footy Bot
 
-- **What:** _(Brendan: fill in — what it does, where it lives, its schedule.)_ Once its repo
-  is known, add it as a source in `librarian-prompt.md` STEP 1 via an attended session.
+- **What:** fantasy football research robot.
+- **Where:** _(Brendan: fill in — repo and file names.)_ Once its repo is known, add it as a
+  source in `librarian-prompt.md` STEP 1 via an attended session.
 
 ## Log
 

@@ -27,6 +27,7 @@ behind my left eye") is findable and linkable ten months later. File accordingly
 | Anything unsorted, from Brendan, in a hurry | `00-inbox/inbox.md` (append, dated) |
 | Project knowledge (stock bot, footy bot, health bot, jobot, new ones) | `10-projects/<project>.md` |
 | Health events, symptoms, treatments, patterns | `20-health/health-log.md` + a thread note if recurring |
+| Trips — plans, bookings, what happened | `25-travel/YYYY-MM-place.md` |
 | People Brendan mentions repeatedly | `30-people/<name>.md` |
 | Brendan's own daily notes | `40-journal/YYYY-MM-DD.md` (template in `90-meta/templates/`) |
 | The Librarian's morning brief | `50-newspaper/YYYY-MM-DD.md` |

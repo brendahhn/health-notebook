@@ -14,6 +14,8 @@
   - Jobs Robot (`jobs-notebook.md` in operator-notebook): not yet read — same backfill
     approach → `10-projects/jobot.md`.
   - Inbox (`00-inbox/inbox.md`): not yet read.
+  - Shopify (tea company): never pulled; record whether tools were available on first run.
+  - Gmail scan (tea/travel allowlist): never run; record whether tools were available.
 - **Carry-over items:** none.
 
 ## CHANGELOG
