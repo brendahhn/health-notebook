@@ -63,7 +63,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 14 | Migraines — Haven Plan Stress Test | ✅ complete | 2026-07-06 | `chapters/ch14-migraines-haven-plan-stress-test.md` |
 | 15 | Supplements — Foundation Stack Evaluation | ✅ complete | 2026-07-07 | `chapters/ch15-supplements-foundation-stack-evaluation.md` |
 | 16 | Supplements — Botanicals, Herbals & Experimental | ✅ complete | 2026-07-08 | `chapters/ch16-supplements-botanicals-herbals-experimental.md` |
-| 17 | Brain & Cognition — Acute Performance & Screen Time | not-started | — | — |
+| 17 | Brain & Cognition — Acute Performance & Screen Time | executing | 2026-07-12 | — |
 | 18 | Brain & Cognition — Neuroprotection & Long-Term | not-started | — | — |
 | 19 | Hormones — T, Estrogen, Thyroid & Cortisol | not-started | — | — |
 | 20 | Reproductive Health, Fertility & Preconception | not-started | — | — |
