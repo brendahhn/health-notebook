@@ -73,7 +73,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 22 | Skin — Routine, Sunscreen & Medical Concerns | ✅ complete | 2026-07-17 | `chapters/ch22-skin-routine-sunscreen-medical.md` |
 | 23 | Shaving, Hair, Looksmaxxing & Appearance | ✅ complete | 2026-07-18 | `chapters/ch23-shaving-hair-looksmaxxing-appearance.md` |
 | 24 | Eyes, Ears & Bones | ✅ complete | 2026-07-19 | `chapters/ch24-eyes-ears-bones.md` |
-| 25 | Environmental Health — Water, Air & Cookware | not-started | — | — |
+| 25 | Environmental Health — Water, Air & Cookware | executing | 2026-07-19 | — |
 | 26 | Products — Personal Care & Household Clean-Up | not-started | — | — |
 | 27 | Microplastics, PFAS & Forever Chemicals | not-started | — | — |
 | 28 | Hydration & Custom Electrolyte Formulation | not-started | — | — |
