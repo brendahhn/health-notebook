@@ -128,6 +128,8 @@ What rec-league sport should I play — tennis, men’s pickup basketball, or BJ
 
 OUTPUT-STYLE REQUEST (route to [BEHAVIOR], not research): I want deliverables in the “Brendan Protocol Master v2” style — sectioned (§0, §1…), callout boxes, category-specific ranked tables, tier lists, decision trees, quick-reference cards, bang-for-buck alternatives with efficacy estimates. Treat that document’s format as the gold standard for synthesis outputs.
 
+ROBOT NOTE (Run 27c, 2026-07-19 — parallel-run salvage, route to [QUICK] Ch26 correction): Ch26 was completed by a concurrent sibling run (Run 28) while Run 27c researched the same chapter — Run 28 won the race and its chapter is canonical/excellent; Run 27c stood down to avoid duplicate F-IDs. ONE verified nugget from Run 27c is worth folding into Ch26 §4.4 on a future pass: Ch26 currently advises "replace/microwave-sanitize" kitchen sponges, but **Cardinale et al. 2017, Sci Rep (PMID 28775676)** found that boiling/microwave "sanitizing" of used sponges can RE-ENRICH the more-pathogenic species (Moraxella/etc.) rather than help — the better advice is a **dish brush / Swedish dishcloth that dries out between uses, replaced often**, not sanitizing a wet sponge. Low-stakes accuracy fix, not urgent. (Also: sleep-mask cognition RCT Greco 2023 PMID 37260354 exists but Ch26 §5.3 already covers masks adequately — no change needed.)
+
 ---
 
 ## DONE (archive — never deleted)
