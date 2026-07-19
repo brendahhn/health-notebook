@@ -74,7 +74,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 23 | Shaving, Hair, Looksmaxxing & Appearance | ✅ complete | 2026-07-18 | `chapters/ch23-shaving-hair-looksmaxxing-appearance.md` |
 | 24 | Eyes, Ears & Bones | ✅ complete | 2026-07-19 | `chapters/ch24-eyes-ears-bones.md` |
 | 25 | Environmental Health — Water, Air & Cookware | ✅ complete | 2026-07-19 | `chapters/ch25-environmental-water-air-cookware.md` |
-| 26 | Products — Personal Care & Household Clean-Up | not-started | — | — |
+| 26 | Products — Personal Care & Household Clean-Up | executing | 2026-07-19 | — |
 | 27 | Microplastics, PFAS & Forever Chemicals | not-started | — | — |
 | 28 | Hydration & Custom Electrolyte Formulation | not-started | — | — |
 | 29 | Sleep Tea & Product Formulation Science | not-started | — | — |
