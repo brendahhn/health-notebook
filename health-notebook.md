@@ -76,7 +76,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 25 | Environmental Health — Water, Air & Cookware | ✅ complete | 2026-07-19 | `chapters/ch25-environmental-water-air-cookware.md` |
 | 26 | Products — Personal Care & Household Clean-Up | ✅ complete | 2026-07-19 | `chapters/ch26-products-personal-care-household.md` |
 | 27 | Microplastics, PFAS & Forever Chemicals | ✅ complete | 2026-07-20 | `chapters/ch27-microplastics-pfas-forever-chemicals.md` |
-| 28 | Hydration & Custom Electrolyte Formulation | not-started | — | — |
+| 28 | Hydration & Custom Electrolyte Formulation | executing | 2026-07-21 | — |
 | 29 | Sleep Tea & Product Formulation Science | not-started | — | — |
 | 30 | Immunity & Illness on an S1P Modulator | not-started | — | — |
 | 31 | Social Health, Community & Life-Stage Planning | not-started | — | — |
