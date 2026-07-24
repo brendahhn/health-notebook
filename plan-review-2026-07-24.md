@@ -35,17 +35,29 @@ loose "eat more / get jacked" framing. It does NOT replace Ch4/Ch9 research — 
   3× commute days exist. The better fix: make home capable so gym geography stops controlling training.
   Program is ideal for this (no barbells/racks needed; **squats already out** per ankle/back). Run **Push/Pull/Legs
   all at home**; weekends = surf + a home session; Encinitas day-pass optional.
-  - **Buy now:** (1) **expandable adjustable DBs that reach 80–100 lb/hand** — the 20s are the bottleneck.
-    *PowerBlock Pro 100 EXP* (~$539 base 5–40 lb, +$219/20-lb stage → ~$1,086 to 100 lb) is the smart
-    buy-as-you-grow architecture; REP QuickDraw is cheaper but caps at 60 lb (deal-breaker long-term).
-    (2) **Adjustable bench** — *REP AB-3100* (~$270, confirm at checkout). Non-negotiable given incline press,
-    CS rows, rear-delt, BSS, spider curls.
-  - **Cheap adds:** band handles, ankle cuffs, sliders, a *sturdy* anchor (not a sketchy door anchor for heavy pulldowns).
-  - **Later / after move:** a compact **cable tower** (e.g. Bells of Steel ~$435 plate-loaded) recreates all the
-    Planet-Fitness cable work — but decide *after* you see the Oceanside space. Barbell/rack/kettlebells: skip.
-  - ⚠️ **Budget reality:** your file's stated home-gym budget was **~$300**; DBs + bench is **~$800**. With the WSL
-    salary landing that may be fine, but it's 2.6× the old number — phase it (bench + Stage-1 PowerBlocks first,
-    expand later) if you'd rather not drop $800 at once. Everything **travels to Oceanside** — not throwaway spend.
+  - **REVISED again (2026-07-24, ChatGPT reframe — endorsed):** don't spend $800 to *reproduce the gym*.
+    Wrong frame. Preserve **muscles, not exercises.** Best answer = **hybrid: keep ONE weekday Irvine gym day +
+    2 home days**, and spend ~**$50**, not $800.
+  - **Buy now (~$50):** **gymnastic rings** (~$30–50, hang from the pull-up bar/secure structure) + **sliders** (~$10).
+    Rings alone cover lats, mid/upper back, rear delts, chest, biceps, triceps, abs, serratus at infinite difficulty.
+  - **The one gym day is the point, not a compromise** — it covers the two things home does *worst for HIS top
+    priorities:* **loaded incline pressing** (upper chest, #3 priority) and **heavier lateral raises** (side delts,
+    #1 priority — bands/rings load laterals poorly). Home 2 days = rings/calisthenics/loaded-unilateral legs/mobility,
+    which are *better* for surfing than machines.
+  - **⚠️ Rings caveat (my add):** you already carry big shoulder/elbow load from surfing 1–3×/wk. Ramp ring volume
+    slowly — especially dips, deep push-ups, support holds — and don't stack a hard ring shoulder day right before a big surf.
+  - **Add only when a real limiter shows up** (probably lower-body loading): ONE of — sandbag / used heavy kettlebell /
+    dip belt+plates / weighted pack/vest. Not all four.
+  - **Legs at home (surf-aligned, excellent):** weighted BSS (rear foot elevated, slow eccentric, deep pause, 1–2 RIR) +
+    single-leg RDL + slider ham curl + reverse Nordic/sissy (ramp slowly — knees) + Cossacks + single-leg calf +
+    hanging leg raise, vertical jumps first (surf explosiveness, Ch6). Unilateral is also *back-friendlier* than bilateral RDL.
+  - **Macebell (Brendan asked):** a rotational/grip/shoulder-mobility/conditioning tool — genuinely **surf-relevant**
+    (rotational core power, shoulder health) and cheap (~$30–60) + fun. But a **poor hypertrophy tool for your top
+    priorities** (side delts/lats/chest won't grow from 360s). Verdict: **optional athletic toy, not a physique builder** —
+    rank it after rings + a loading method. If bought, start **light (~7 lb, feels much heavier via leverage)** and learn
+    360s / 10-to-2 slowly (load travels behind the neck). No UC/Velsipity/OAS flags.
+  - **Defer:** PowerBlock DBs (~$539+) / bench (~$270) / cable tower — only if the hybrid proves insufficient or after
+    Oceanside. Everything bought **travels to Oceanside**. Barbell/rack: skip. (Old ~$300 file budget → this is ~$50, under it.)
 - **Oceanside (after the Oct–Jan move):** activate the 2-lift week — **Mon "Prime Lean A" / Fri "Specimen B"**,
   Tue–Thu commute+recovery, weekend surf, optional Muay Thai (0–1×/wk, subordinate, no head contact),
   Sun optional microdose. Trigger = the actual move, not before. Exists *because* Oceanside + 3 WSL office
