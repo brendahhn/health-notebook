@@ -61,7 +61,50 @@ loose "eat more / get jacked" framing. It does NOT replace Ch4/Ch9 research — 
 - **Oceanside (after the Oct–Jan move):** activate the 2-lift week — **Mon "Prime Lean A" / Fri "Specimen B"**,
   Tue–Thu commute+recovery, weekend surf, optional Muay Thai (0–1×/wk, subordinate, no head contact),
   Sun optional microdose. Trigger = the actual move, not before. Exists *because* Oceanside + 3 WSL office
-  days kills the 3-day calendar. The home DBs+bench carry straight over.
+  days kills the 3-day calendar. The home rings/sliders/loader carry straight over.
+
+## Weekly hybrid program (physique hierarchy: side delts > lats > upper chest > arms > rear delts > abs)
+Effort rule everywhere: **compounds 1–2 RIR, isolation occasionally 0–1.** Squats out. Jumps done fresh.
+Concessions adopted (ChatGPT, 2026-07-24): **bands DO build side delts** (issue is granularity/convenience, not
+efficacy — gym cable laterals stay the *favorite* for the #1 muscle, not the only option); **mace ≠ dryland bottom
+turn** (rotational/shoulder qualities only); **unilateral RDL isn't automatically back-safer** — lower absolute load
+may feel better but balance complicates technique, *symptom response decides*; **pick reverse Nordic OR sissy, not both.**
+
+**Day A — GYM "Prime Lean" priority day** (spend the one iron day on what home does worst):
+Incline DB press 3–4×6–10 · Cable lateral raise 3–4×12–20 · Lat pulldown 3×8–12 · Chest-supported/machine row
+3×8–12 · Rear-delt cable/machine 2–3× · Leg extension + leg curl 2–3× each · Direct triceps 2–3× · Direct biceps 2–3×.
+*(Clean, quantifiable progressive overload for #1–#3 + arms + the machine leg precision home lacks.)*
+
+**Day B — HOME rings/bands upper:** Pull-ups · Ring rows · Ring push-ups (→ feet-elevated → weighted) ·
+Band lateral raises · Ring rear-delt fly / face pull · Ring curls · Ring triceps ext · Push-up-plus (serratus) ·
+Hanging leg raise. *Ramp rings slowly — surf already loads shoulders/elbows; start with rows/curls/moderate
+push-ups, earn dips/deep flyes/support holds over weeks.*
+
+**Day C — HOME athletic legs** (ChatGPT's simplified version): Vertical jumps 2×3 · Loaded BSS (rear-foot-elevated)
+3–4× · Kickstand/single-leg RDL 3× · Slider ham curl 3× · Cossack 2×5/side · **Reverse Nordic (pick one) 2×** ·
+Single-leg calf 3× · optional loaded carry 2× (trap slope + grip). Mobility lives *inside* this (Cossack/split-squat
+depth, hinge control), so you just sprinkle 90/90 + ankle rocks — no 45-min Instagram mobility ritual.
+
+### The 6-month progression engine (why $800 of iron isn't needed)
+Every home movement has a long runway of *free* levers you climb **before** external load — that's the whole trick.
+Climb in this order: **1 reps → 2 sets → 3 ROM/depth → 4 leverage/body-angle → 5 tempo/pause → 6 unilateral →
+7 external load → 8 proximity-to-failure.** External load is the *last* lever, and a ~$60 sandbag covers it.
+
+| Home movement | Months 1–2 | Months 3–4 | Months 5–6 |
+|---|---|---|---|
+| **Ring push-up** (upper chest) | floor, full ring depth, +reps | feet-elevated + 3s eccentric/pause | + weighted pack (10→20 lb), 1–2 RIR |
+| **Pull-up** (lats) | +reps 5→10, add a set | tempo + pause at top | + pack 5→20 lb |
+| **Ring row** (back) | walk feet forward (more horizontal) | feet-elevated + pause | + pack, 1–2 RIR |
+| **Band lateral raise** (side delts) | reps 12→20 | step further from anchor / double band + 2–3s eccentric | lengthened partials post-failure + 20 lb DB laterals (still advanced) |
+| **Ring curl / triceps ext** (arms) | more horizontal body angle | deeper ROM + tempo | + pack |
+| **Loaded BSS** (quads/glutes) | BW deep → 20 lb DBs | 20 lb DBs + 3s eccentric + pause | + sandbag/pack (40–60 lb total), front-foot deficit |
+| **Single-leg RDL** (hams/glutes) | BW → 20 lb DBs | + sandbag/pack | deficit (riser) + tempo |
+| **Slider ham curl** (hams) | both legs + tempo | eccentric-focus | **single leg** (the load jump) + pause |
+| **Reverse Nordic** (quads) | small lean (partial ROM) | progressively deeper | full ROM + reach/pack |
+
+**Equipment ≤ $150:** gymnastic rings (~$40) + sliders (~$10) + one **fillable sandbag** (~$60–80, adjustable to
+40–80 lb — the loader that solves BSS/RDL past 20 lb DBs). ~$110–130 total. Pull-up bar, Rogue bands, 20 lb DBs
+already owned. Kettlebell = optional later; mace = optional "because it's sick," last.
 
 ---
 
