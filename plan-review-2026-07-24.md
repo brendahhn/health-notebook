@@ -27,13 +27,29 @@ loose "eat more / get jacked" framing. It does NOT replace Ch4/Ch9 research — 
 | Zinc lozenge | Optional, pharmacist-blessed | Not foundational. |
 
 ## Training: current vs future
-- **Laguna (now):** keep existing **PPL split**. Apply the RIR rule + add small trap work.
-  ⚠️ **Gym-access wrinkle:** gym is in **Irvine**, he's in **Laguna** and often in **Encinitas** (Ella).
-  Weekend Irvine sessions are impractical → anchor the 2 hard lifts to **weekdays near the gym**, and make
-  weekends **surf + a home band/DB session** (pull-up bar, Rogue bands, 20lb DBs) or an Encinitas day-pass.
-- **Oceanside (after move):** activate the 2-lift week — **Mon "Prime Lean A" / Fri "Specimen B"**,
+**Move window confirmed: Oct 1 – Jan 1.** So Laguna phase runs ~2–5 more months, then Oceanside.
+
+- **Laguna (now → move):** **keep PPL frequency — solve it with a home gym, not by collapsing to 2 days.**
+  Correction (Brendan/ChatGPT, 2026-07-24): the Irvine-gym issue is *access, not recovery*. Collapsing to the
+  2-lift split early would sacrifice frequency for no reason — that architecture only earns its keep once the
+  3× commute days exist. The better fix: make home capable so gym geography stops controlling training.
+  Program is ideal for this (no barbells/racks needed; **squats already out** per ankle/back). Run **Push/Pull/Legs
+  all at home**; weekends = surf + a home session; Encinitas day-pass optional.
+  - **Buy now:** (1) **expandable adjustable DBs that reach 80–100 lb/hand** — the 20s are the bottleneck.
+    *PowerBlock Pro 100 EXP* (~$539 base 5–40 lb, +$219/20-lb stage → ~$1,086 to 100 lb) is the smart
+    buy-as-you-grow architecture; REP QuickDraw is cheaper but caps at 60 lb (deal-breaker long-term).
+    (2) **Adjustable bench** — *REP AB-3100* (~$270, confirm at checkout). Non-negotiable given incline press,
+    CS rows, rear-delt, BSS, spider curls.
+  - **Cheap adds:** band handles, ankle cuffs, sliders, a *sturdy* anchor (not a sketchy door anchor for heavy pulldowns).
+  - **Later / after move:** a compact **cable tower** (e.g. Bells of Steel ~$435 plate-loaded) recreates all the
+    Planet-Fitness cable work — but decide *after* you see the Oceanside space. Barbell/rack/kettlebells: skip.
+  - ⚠️ **Budget reality:** your file's stated home-gym budget was **~$300**; DBs + bench is **~$800**. With the WSL
+    salary landing that may be fine, but it's 2.6× the old number — phase it (bench + Stage-1 PowerBlocks first,
+    expand later) if you'd rather not drop $800 at once. Everything **travels to Oceanside** — not throwaway spend.
+- **Oceanside (after the Oct–Jan move):** activate the 2-lift week — **Mon "Prime Lean A" / Fri "Specimen B"**,
   Tue–Thu commute+recovery, weekend surf, optional Muay Thai (0–1×/wk, subordinate, no head contact),
-  Sun optional microdose. Exists *because* Oceanside + 3 WSL office days kills the 3-day calendar. Don't activate early.
+  Sun optional microdose. Trigger = the actual move, not before. Exists *because* Oceanside + 3 WSL office
+  days kills the 3-day calendar. The home DBs+bench carry straight over.
 
 ---
 
@@ -92,7 +108,8 @@ enough variety that by month two you don't hate chicken and rice.
   (no carrageenan/artificial sweetener). Unflavored disappears into oats/French-toast bake. **Best value pick.**
 - **NOW Sports Whey Isolate (unflavored)** — cheapest at bulk (10-lb), NPA A-rated GMP.
 - **Naked Whey / Transparent Labs Grass-Fed Isolate** — cleaner-still, third-party certified, if you'll pay more.
-- Sunflower lecithin is fine for you (different fraction than the allergenic seed protein; you already tolerate SunButter).
+- Sunflower lecithin: *low* concern (a phospholipid fraction, far less seed protein than whole-seed products, and you
+  tolerate SunButter) — but with a confirmed allergy history, "very likely fine, confirm by tolerating it" — never "zero worry."
 
 ### Diversity over the week, not inside one bowl
 Rotate berries/fruit, cooked veg, oats/potato/rice/sourdough, fish, fermented dairy, herbs — and legumes
