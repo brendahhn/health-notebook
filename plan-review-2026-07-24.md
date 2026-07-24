@@ -150,6 +150,44 @@ physique; get great at push-ups/rows/rear-delt/curls/ext. Day B is **pull-biased
    paddling is endurance shoulder work, *not* hypertrophy lat training, and lats are your #1 gap, so keep signaling
    growth (e.g. drop pull-ups 3→2, ring row 3→2, push-ups 3→1–2, rather than skipping the day).
 
+## Three-phase roadmap (outcomes are sacred; PPL / Muay Thai / "3 lifts" are NOT)
+The program serves the outcomes (Prime Lean physique, better surfing, aerobic engine, mobility, longevity,
+UC remission, an enjoyable life). Match the program to the *life*, not to a dogma.
+
+| Phase | Resistance | Surf | Cardio | Muay Thai |
+|---|---|---|---|---|
+| **Laguna, 3 office days (NOW)** | 3 (1 gym + 2 home) | 1–2 | 0–1 | experiment only, on a bad-surf week |
+| **Oceanside, 3 office days** | **2** (gym + 1 home) | 1–2 | only if the week has a hole | **none for the first several weeks** |
+| **Oceanside, 2 office days (goal)** | 3 | 1–2 | 1 structured | 1×/wk *if you genuinely love it*, replacing something |
+
+**⚠️ Stress-test flags (Claude, from the health file):**
+- **Legs sit in the wrong slot in the Laguna plan.** ChatGPT parks legs on "the worse weekend surf day" — but legs
+  just moved UP to gap #4, and that slot is the *first* thing good surf cannibalizes. **Anchor legs to a weekday home
+  evening (e.g. Wed)** so the newly-promoted body part doesn't perpetually lose to the ocean.
+- **Oceanside-3's real risk is SLEEP DEBT, not training volume.** 4:51 wake × 3 days vs his 9:15 bedtime = ~6.5h on
+  office nights. Sleep is his #1 dual-dividend lever and **sleep loss is a real IBD-flare risk** (well-established, not
+  speculative). So the variable that gates Oceanside-3 is **"can he protect ~7h" (bed by ~8:30)** — if sleep craters,
+  flex *below* 2 lifts. Training is not what breaks in this phase; the gut/sleep axis is.
+- **UC + a 2-hr commute = bathroom-access fragility** if a flare hits. The pre-loaded meal/fluid timing already helps;
+  worth naming as a real cost of the Oceanside-3 combo.
+- **Strategic sequencing:** Oceanside + 3 office days is the genuinely punishing combination. The health-optimal move
+  is to **secure 2 office days / more WFH from WSL *before* moving** if the job can flex — don't move into the
+  worst-case commute if you don't have to. (Career call, but the commute is a health variable, so flagging it.)
+- **Cardio on a bradycardic med:** make it **Zone-2-dominant** (gut-safe, dual-dividend per Ch5); add VO2 intervals
+  cautiously and **by RPE, not heart rate** — Velsipity blunts your HR response (RHR 56), so HR zones/targets will
+  mislead. Don't chase a number.
+
+## The 6-month scoreboard (KPIs — track these, not band tension)
+Refined per ChatGPT (band-lateral load is unstandardizable → dropped as a KPI):
+1. **Bodyweight — 7-day rolling average** (trend, not single reading). **Change calories only after ~2 consecutive
+   weekly trends** confirm it, unless it's obviously plummeting — water/glycogen jerk single weeks around.
+2. **Waist** (stays controlled = gaining right).
+3. **Incline DB press** (upper chest, gap #2).
+4. **Strict pull-ups** (lats, gap #1 — improving *while gaining weight* = winning).
+5. **Bulgarian split squat** (legs, gap #4).
+6. **Monthly photos** (ground truth).
+The whole game: *is bodyweight slowly rising toward 160, waist controlled, pull-ups + incline + BSS improving, and do you look wider/fuller?* Everything else is rounding error.
+
 ---
 
 # THE 9-MEAL LIBRARY (v2) — office-day prep system
