@@ -8,8 +8,17 @@ loose "eat more / get jacked" framing. It does NOT replace Ch4/Ch9 research — 
 - **UC: in remission** on Velsipity (etrasimod 2mg) + mesalamine. → We program for **growth, diet
   diversity as tolerated, normal resistance training, progressive fiber**. NOT flare nutrition.
   If symptoms return, this whole plan bends toward simplify/cook-softer/reduce-fiber (see Ch9 §UC rules).
-- **WSL Data Analyst role landed.** Living in Laguna now; intent to move to Oceanside.
+- **WSL Data Analyst role landed.** Living in Laguna now; intent to move to Oceanside (Oct 1 – Jan 1).
   → **Current-state vs future-state** split below is the core of the plan.
+- **Current stats (2026-07, photo-check): ~153 lb, 5'11.5"** — *supersedes Part 8's 158 lb / 6'0" (stale).*
+  ⚠️ **He's DOWN ~5 lb from the notebook baseline.** At 5'11.5" that's genuinely lean (BMI ~21) — the problem
+  is **not enough tissue, not too much fat.** The drop is the under-eating failure mode showing up on the scale
+  (or a UC blip — check BM frequency). **Reversing it is the single most important physique lever.** The fork, again.
+- **Bodyweight target revised: 160 (checkpoint 1) → 165 → reevaluate.** Forget 180 for now. Add ~10–15 lb across
+  shoulders/lats/upper-chest/upper-back/arms on this exact lean frame; preserve the waist.
+- **Physique gap ranking (current deficits, ≠ ultimate aesthetic ranking):** 1) **lats/back width** (biggest visual
+  opportunity) 2) upper chest 3) side delts 4) rear delts/upper back 5) traps 6) triceps 7) biceps/forearms 8) legs
+  (can't assess from photos) 9) abs (already there — don't over-train). Arms are *ahead* of the torso; grow the back/chest/delts and the arms read bigger for free.
 
 ## Locked decisions
 | Item | Decision | Note |
@@ -85,10 +94,13 @@ push-ups, earn dips/deep flyes/support holds over weeks.*
 Single-leg calf 3× · optional loaded carry 2× (trap slope + grip). Mobility lives *inside* this (Cossack/split-squat
 depth, hinge control), so you just sprinkle 90/90 + ankle rocks — no 45-min Instagram mobility ritual.
 
-### The 6-month progression engine (why $800 of iron isn't needed)
-Every home movement has a long runway of *free* levers you climb **before** external load — that's the whole trick.
-Climb in this order: **1 reps → 2 sets → 3 ROM/depth → 4 leverage/body-angle → 5 tempo/pause → 6 unilateral →
-7 external load → 8 proximity-to-failure.** External load is the *last* lever, and a ~$60 sandbag covers it.
+### Progression (corrected 2026-07-24 — ChatGPT was right, my "lever #7" framing was dogma)
+**There is no virtue in avoiding weight.** Rule: *use the easiest progression that makes the target muscle work
+harder while keeping good technique* — sometimes reps, sometimes feet-elevation, sometimes another band,
+sometimes +20 lb. Don't turn a BSS into a 6-second circus movement to avoid buying a plate.
+Practically that's **double progression:** pick a rep range, add reps across sets until you hit the top of the range
+everywhere, then make it harder (more horizontal / feet up / +load / heavier band), and repeat.
+The table below is the *menu of ways to make it harder*, not a mandatory ladder — external load is a normal option, used whenever it's the easiest one.
 
 | Home movement | Months 1–2 | Months 3–4 | Months 5–6 |
 |---|---|---|---|
@@ -102,9 +114,36 @@ Climb in this order: **1 reps → 2 sets → 3 ROM/depth → 4 leverage/body-ang
 | **Slider ham curl** (hams) | both legs + tempo | eccentric-focus | **single leg** (the load jump) + pause |
 | **Reverse Nordic** (quads) | small lean (partial ROM) | progressively deeper | full ROM + reach/pack |
 
-**Equipment ≤ $150:** gymnastic rings (~$40) + sliders (~$10) + one **fillable sandbag** (~$60–80, adjustable to
-40–80 lb — the loader that solves BSS/RDL past 20 lb DBs). ~$110–130 total. Pull-up bar, Rogue bands, 20 lb DBs
-already owned. Kettlebell = optional later; mace = optional "because it's sick," last.
+**Equipment — buy almost nothing (corrected):** **rings (~$40) + sliders (~$10), ~$50, that's it.** Use your
+20 lb DBs + Rogue bands + a sturdy loaded backpack. **Do NOT pre-buy the sandbag** — equipment solves
+*demonstrated* problems, not anticipated ones. When BSS/RDL are genuinely too easy at 20 lb DBs + backpack
+(probably the first real bottleneck), *then* buy ONE loader (~$60 sandbag). PowerBlocks/bench/cable/kettlebell/mace
+all wait for a demonstrated need or Oceanside. **No ring acrobatics** — you never *need* ring dips/deep flyes for this
+physique; get great at push-ups/rows/rear-delt/curls/ext. Day B is **pull-biased on purpose** (back = your #1 gap).
+
+### The weekly template (Laguna/WSL) + how surf & Muay Thai interleave
+| Day | Session |
+|---|---|
+| Mon | **Gym** (Prime Lean priority day) |
+| Tue | Office + recovery |
+| Wed | **Home upper** (pull-biased rings/bands) |
+| Thu | Office + recovery |
+| Fri | **Home legs** (athletic) |
+| Sat | **Surf** |
+| Sun | Surf or recovery |
+
+**Interleave rules — the ocean decides the calendar, not the split:**
+1. Don't smash home-upper the night before priority surf.
+2. **Waves firing > home workout.** One week of 2 lifts instead of 3 won't hurt anything.
+3. **Muay Thai is a stressor, not a bonus.** A hard pad session is real shoulder + conditioning load *and* a
+   sympathetic/stress hit — and Brendan's UC is stress-reactive (file: hard talks → gut ache for days). So keep it
+   truly 0–1×/wk, no head contact, and on a MT week **cut home-upper volume**, don't stack. Treat it as competing
+   for the same recovery budget as keeping the gut quiet, not just as training.
+4. If Friday legs wrecks Saturday surf, move legs. Surf is priority #1, always.
+5. ⚠️ **Cumulative shoulder load is the real overtraining risk** (not any single session): Gym A pressing+laterals+OH,
+   Home B ring push/pull, *plus* paddling 1–3×/wk all tax the same shoulder/rotator complex — on an already-low
+   HRV (28). Keep rear-delt/face-pull in both lifting days (balance), space the two upper days from big surf, and make
+   **home-upper the first volume you trim** on a heavy-surf or MT week — paddling already trained the pull.
 
 ---
 
