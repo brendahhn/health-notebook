@@ -24,8 +24,14 @@
 - Grapefruit: precautionary avoidance with Velsipity.
 
 ## Dietary
-- **Big Four emulsifiers — non-negotiable avoidance:** carrageenan, CMC (E466),
-  polysorbate-80 (E433), titanium dioxide (E171). Highest-leverage single dietary intervention.
+- **Processed-food additives to avoid where an easy cleaner swap exists** (not paranoia — the human
+  IBD evidence is IOIBD-rated *very low*; medication adherence outranks this by a wide margin):
+  - *Emulsifiers/thickeners of concern:* carrageenan, CMC (E466), polysorbate-80 (E433).
+  - *Separate additive class (NOT an emulsifier):* titanium dioxide (E171) — a nanoparticle
+    opacifier/whitener; keep on the avoid list but do not group it as an emulsifier.
+  - Framing correction (2026-07-24, plan-review): the old "Big Four emulsifiers / highest-leverage
+    single dietary intervention" line overstated both the taxonomy and the evidence. Correct posture:
+    read labels, pick the cleaner of two comparable products, move on.
 - **OAS held until allergist clears:** peanuts, tree nuts, stone fruits, banana, avocado, cucumber.
 - **Alcohol** never framed as healthy. State the cost + cleanest approach (clear spirits only;
   beer is high-histamine, causes severe reactions).
