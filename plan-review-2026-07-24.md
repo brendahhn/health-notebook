@@ -11,14 +11,16 @@ loose "eat more / get jacked" framing. It does NOT replace Ch4/Ch9 research — 
 - **WSL Data Analyst role landed.** Living in Laguna now; intent to move to Oceanside (Oct 1 – Jan 1).
   → **Current-state vs future-state** split below is the core of the plan.
 - **Current stats (2026-07, photo-check): ~153 lb, 5'11.5"** — *supersedes Part 8's 158 lb / 6'0" (stale).*
-  ⚠️ **He's DOWN ~5 lb from the notebook baseline.** At 5'11.5" that's genuinely lean (BMI ~21) — the problem
-  is **not enough tissue, not too much fat.** The drop is the under-eating failure mode showing up on the scale
-  (or a UC blip — check BM frequency). **Reversing it is the single most important physique lever.** The fork, again.
+  At 5'11.5" that's genuinely lean (BMI ~21) — the problem is **not enough tissue, not too much fat.**
+  ⚠️ **Do NOT over-read 153 vs 158** (correction, ChatGPT): one reading vs an old one ≠ tissue loss — could be
+  scale/time-of-day/glycogen/water/gut content. Under-eating is *probably* the biggest physique risk, but the
+  **7-day average bodyweight trend is the real signal** — that's the number to watch, not any single weigh-in.
 - **Bodyweight target revised: 160 (checkpoint 1) → 165 → reevaluate.** Forget 180 for now. Add ~10–15 lb across
   shoulders/lats/upper-chest/upper-back/arms on this exact lean frame; preserve the waist.
-- **Physique gap ranking (current deficits, ≠ ultimate aesthetic ranking):** 1) **lats/back width** (biggest visual
-  opportunity) 2) upper chest 3) side delts 4) rear delts/upper back 5) traps 6) triceps 7) biceps/forearms 8) legs
-  (can't assess from photos) 9) abs (already there — don't over-train). Arms are *ahead* of the torso; grow the back/chest/delts and the arms read bigger for free.
+- **Physique gap ranking (current deficits, ≠ ultimate aesthetic ranking; updated from full-body photos):**
+  1) **lats/back width** (biggest visual opportunity) 2) upper chest 3) side delts 4) **legs** (quad sweep + calf mass —
+  moved UP off the full-body shots; NOT "maintenance legs") 5) rear delts/upper back 6) traps 7) triceps
+  8) biceps/forearms 9) abs (already there — don't over-train). Arms are *ahead* of the torso; grow back/chest/delts and the arms read bigger for free.
 
 ## Locked decisions
 | Item | Decision | Note |
@@ -91,7 +93,8 @@ push-ups, earn dips/deep flyes/support holds over weeks.*
 
 **Day C — HOME athletic legs** (ChatGPT's simplified version): Vertical jumps 2×3 · Loaded BSS (rear-foot-elevated)
 3–4× · Kickstand/single-leg RDL 3× · Slider ham curl 3× · Cossack 2×5/side · **Reverse Nordic (pick one) 2×** ·
-Single-leg calf 3× · optional loaded carry 2× (trap slope + grip). Mobility lives *inside* this (Cossack/split-squat
+**Single-leg calf 4×** (bumped — calves are now a current gap) · optional loaded carry 2× (trap slope + grip). **Train
+this hard — legs moved up to gap #4; not a maintenance day.** Mobility lives *inside* this (Cossack/split-squat
 depth, hinge control), so you just sprinkle 90/90 + ankle rocks — no 45-min Instagram mobility ritual.
 
 ### Progression (corrected 2026-07-24 — ChatGPT was right, my "lever #7" framing was dogma)
@@ -135,15 +138,17 @@ physique; get great at push-ups/rows/rear-delt/curls/ext. Day B is **pull-biased
 **Interleave rules — the ocean decides the calendar, not the split:**
 1. Don't smash home-upper the night before priority surf.
 2. **Waves firing > home workout.** One week of 2 lifts instead of 3 won't hurt anything.
-3. **Muay Thai is a stressor, not a bonus.** A hard pad session is real shoulder + conditioning load *and* a
-   sympathetic/stress hit — and Brendan's UC is stress-reactive (file: hard talks → gut ache for days). So keep it
-   truly 0–1×/wk, no head contact, and on a MT week **cut home-upper volume**, don't stack. Treat it as competing
-   for the same recovery budget as keeping the gut quiet, not just as training.
+3. **Muay Thai (0–1×/wk, no head contact) — autoregulate, don't mechanism-story it.** (Correction: I dropped the
+   "sympathetic → permeability → flare" framing — that's unproven.) The *observed* fact stands (his gut has flared
+   from stress load before), but the practical rule is enough: **if a MT week leaves you exhausted / sleeping badly /
+   appetite down / beat up / GI-off / surfing worse, it cost too much recovery** — trim that week. Don't stack it on a big surf week.
 4. If Friday legs wrecks Saturday surf, move legs. Surf is priority #1, always.
-5. ⚠️ **Cumulative shoulder load is the real overtraining risk** (not any single session): Gym A pressing+laterals+OH,
-   Home B ring push/pull, *plus* paddling 1–3×/wk all tax the same shoulder/rotator complex — on an already-low
-   HRV (28). Keep rear-delt/face-pull in both lifting days (balance), space the two upper days from big surf, and make
-   **home-upper the first volume you trim** on a heavy-surf or MT week — paddling already trained the pull.
+5. ⚠️ **Cumulative shoulder load is the real overtraining risk** (not any single session): Gym A pressing+laterals,
+   Home B ring push/pull, *plus* paddling 1–3×/wk all tax the same shoulder complex. **Read your personal HRV
+   *trend* + sleep + performance, not an absolute number** — his baseline 28 is Velsipity-depressed (Ch3), so it's a
+   *bad* overtraining proxy. On a heavy-surf/MT week, **trim home-upper volume — don't delete the back stimulus**:
+   paddling is endurance shoulder work, *not* hypertrophy lat training, and lats are your #1 gap, so keep signaling
+   growth (e.g. drop pull-ups 3→2, ring row 3→2, push-ups 3→1–2, rather than skipping the day).
 
 ---
 
