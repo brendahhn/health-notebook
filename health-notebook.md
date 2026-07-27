@@ -82,7 +82,7 @@ https://code.claude.com/docs/en/claude-code-on-the-web — network policy / egre
 | 31 | Social Health, Community & Life-Stage Planning | ✅ complete | 2026-07-24 | `chapters/ch31-social-health-community-life-stage.md` |
 | 32 | The "What Caused My UC" Investigation | ✅ complete | 2026-07-25 | `chapters/ch32-what-caused-my-uc.md` |
 | 33 | Gut Microbiome as Its Own Goal & SIBO | ✅ complete | 2026-07-26 | `chapters/ch33-gut-microbiome-sibo.md` |
-| 34 | Biomarkers, Measurement & Unified Testing | not-started | — | — |
+| 34 | Biomarkers, Measurement & Unified Testing | executing | 2026-07-27 | (in progress) |
 | 35 | Cold & Heat Exposure Deep Dive | not-started | — | — |
 | 36 | Synthesis — Master Tier List & Connected System | not-started | — | — |
 
