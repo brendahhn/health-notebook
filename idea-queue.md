@@ -58,8 +58,9 @@
 - **Is antiperspirant bad for me?** — "I use Dr. Squatch and smell like shit by noon." Evaluate
   antiperspirant vs deodorant honestly (aluminum question, the actual evidence), and solve the
   practical problem. Status: queued. (Pairs with the deodorant item above.)
-- **How to properly cyclic sigh** — exact protocol, common mistakes. Status: queued.
-  (Note: Master v2 already prescribes it — this is the how-to detail layer.)
+- **How to properly cyclic sigh** — exact protocol, common mistakes. Status: **done 2026-07-30**
+  (Run 39 → `chapters/quick/cyclic-sighing-how-to.md`; findings F541 Balban 2023 RCT / F542 Li 2016
+  sigh circuit). (Note: Master v2 already prescribes it — this delivered the how-to detail layer.)
 
 ### [BEHAVIOR] notes (for Brendan to fold into the prompt via Claude Code — robot surfaces, doesn't act)
 - "If I toss you questions/ideas, research them over the course of the week and have a solid
