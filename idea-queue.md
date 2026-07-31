@@ -54,10 +54,16 @@
   that chapter rather than duplicate.)
 - **Best morning hot tea for Brendan** — given histamine, CYP, UC, OAS constraints. Status: queued.
 - **Aftershave + deodorant + chapstick recommendations** — clean ingredients, no fragrance/
-  endocrine disruptors, membrane-route carrageenan check on the chapstick. Status: queued.
+  endocrine disruptors, membrane-route carrageenan check on the chapstick. Status: **done 2026-07-31**
+  (Run 40 → `chapters/quick/antiperspirant-deodorant-personal-care.md`; F545 deodorant/aftershave =
+  fragrance-free/alcohol-free ← F422/F395, F546 chapstick = avoid OAS nut-oils + cheilitis allergens,
+  carrageenan verdict = negligible). Combined with the antiperspirant item below into one note.
 - **Is antiperspirant bad for me?** — "I use Dr. Squatch and smell like shit by noon." Evaluate
   antiperspirant vs deodorant honestly (aluminum question, the actual evidence), and solve the
-  practical problem. Status: queued. (Pairs with the deodorant item above.)
+  practical problem. Status: **done 2026-07-31** (Run 40 → `chapters/quick/antiperspirant-deodorant-personal-care.md`;
+  F543 dermal Al 0.012% → fear collapses at the dose, F544 Alzheimer's = wrong exposure route,
+  F426 breast-cancer null, kidney warning = advanced-CKD-only. Fix: aluminum-free deodorant can't stop
+  sweat by design → use a real antiperspirant applied at NIGHT, F545). (Paired with deodorant item above.)
 - **How to properly cyclic sigh** — exact protocol, common mistakes. Status: **done 2026-07-30**
   (Run 39 → `chapters/quick/cyclic-sighing-how-to.md`; findings F541 Balban 2023 RCT / F542 Li 2016
   sigh circuit). (Note: Master v2 already prescribes it — this delivered the how-to detail layer.)
@@ -130,6 +136,15 @@ What rec-league sport should I play — tennis, men’s pickup basketball, or BJ
 OUTPUT-STYLE REQUEST (route to [BEHAVIOR], not research): I want deliverables in the “Brendan Protocol Master v2” style — sectioned (§0, §1…), callout boxes, category-specific ranked tables, tier lists, decision trees, quick-reference cards, bang-for-buck alternatives with efficacy estimates. Treat that document’s format as the gold standard for synthesis outputs.
 
 ROBOT NOTE (Run 27c, 2026-07-19 — parallel-run salvage, route to [QUICK] Ch26 correction): Ch26 was completed by a concurrent sibling run (Run 28) while Run 27c researched the same chapter — Run 28 won the race and its chapter is canonical/excellent; Run 27c stood down to avoid duplicate F-IDs. ONE verified nugget from Run 27c is worth folding into Ch26 §4.4 on a future pass: Ch26 currently advises "replace/microwave-sanitize" kitchen sponges, but **Cardinale et al. 2017, Sci Rep (PMID 28775676)** found that boiling/microwave "sanitizing" of used sponges can RE-ENRICH the more-pathogenic species (Moraxella/etc.) rather than help — the better advice is a **dish brush / Swedish dishcloth that dries out between uses, replaced often**, not sanitizing a wet sponge. Low-stakes accuracy fix, not urgent. (Also: sleep-mask cognition RCT Greco 2023 PMID 37260354 exists but Ch26 §5.3 already covers masks adequately — no change needed.)
+
+ROBOT NOTE (Run 40, 2026-07-31 — INBOX sort confirmation): re-checked the DUMP 2026-06-23 + Run-27c
+note. All research items already map to ACTIVE QUEUE entries (no NEW filing owed). Two of them are now
+**done** (antiperspirant + aftershave/deodorant/chapstick → one Run-40 quick note). Remaining unfiled
+lines are non-research: "what rec-league sport?" was answered by **Ch31** (social sports top the
+longevity table; BJJ green-lit but ⚠️ provider-gated F493) — treat as resolved; the "Master v2 output
+style" line is a [BEHAVIOR] already adopted as the house style. Still-pending low-stakes fold-in:
+the Run-27c **Ch26 §4.4 sponge correction** (PMID 28775676 — dish brush/Swedish cloth > microwave-
+sanitizing a wet sponge) remains queued for a future run (needs its own this-run WebSearch verify).
 
 ---
 
