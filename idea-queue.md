@@ -52,7 +52,13 @@
 - **Summarize all testing Brendan should get done** — consolidate across chapters. Status: queued.
   (Note: overlaps heavily with Ch 34 Biomarkers — robot should fold this into / cross-reference
   that chapter rather than duplicate.)
-- **Best morning hot tea for Brendan** — given histamine, CYP, UC, OAS constraints. Status: queued.
+- **Best morning hot tea for Brendan** — given histamine, CYP, UC, OAS constraints. Status: **done 2026-08-01**
+  (Run 41 → `chapters/quick/best-morning-hot-tea.md`; F547–F553). Verdict: keep matcha/green tea as the
+  primary AM tea (3 rules: consistent caffeine, not-with-iron by ~1h, cup-not-capsule). Headline F547:
+  green-tea **EXTRACT** inhibits CYP2C8+CYP3A (2 of etrasimod's 3 pathways) → ⚠️ provider-gated; the
+  brewed drink is negligible. F548 real (small) UC anti-inflammatory signal (Polyphenon-E pilot);
+  F549 extract hepatotoxicity ceiling; F550 tannin→iron timing; F551 tea-oxalate non-issue;
+  F552 rooibos = clean caffeine-free option; F553 chamomile Asteraceae/OAS watch (PM tea anyway).
 - **Aftershave + deodorant + chapstick recommendations** — clean ingredients, no fragrance/
   endocrine disruptors, membrane-route carrageenan check on the chapstick. Status: **done 2026-07-31**
   (Run 40 → `chapters/quick/antiperspirant-deodorant-personal-care.md`; F545 deodorant/aftershave =
