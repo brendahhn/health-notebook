@@ -40,15 +40,25 @@
   (NO made-up prices — verify current prices or label them estimates). Each day must hit macro,
   micro, calorie, and protein goals. Feasible sit-down meals. Sauces/Indian/Asian/Mexican, all
   clean ingredients. Include the "how to make Asian food without soy — is soy worth it?" question.
-  Status: queued. Strong [CHAPTER] candidate.
+  Status: queued. Strong [CHAPTER] candidate. **Note: the embedded "is soy worth it?" sub-question was
+  ANSWERED 2026-08-02 (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §5; F554–F556) — whole soy is
+  a fine clean protein that does NOT touch male hormones/euthyroid thyroid, skip ultra-processed isolates. The
+  full cost-per-day chapter (real N.County-SD prices) remains queued.**
 - **Walking biomechanics & posture** — full landscape. Status: queued.
 
 ### [QUICK] hits (focused answers, not chapters)
-- **10 simplest things to add to the day for easy clean calories** (oats, etc.). Status: queued.
+- **10 simplest things to add to the day for easy clean calories** (oats, etc.). Status: **done 2026-08-02**
+  (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §2; ranked 10-adds table). Headline: calorie DENSITY
+  (fat + liquid + dried) is the lever; **the #1 catch = nut butter is OAS-held → seed butter/tahini swap**;
+  the 3 easiest = EVOO drizzle / whole-fat dairy / one blended shake (F558 liquid-calorie satiety-failure).
 - **Eat with the seasons** — seasonal eating framework for his area. Status: queued.
-- **Mass-gain granola recipe + ingredients** (clean, hits his constraints). Status: queued.
+- **Mass-gain granola recipe + ingredients** (clean, hits his constraints). Status: **done 2026-08-02**
+  (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §3). Seed-based (pepitas/sunflower/hemp/sesame),
+  EVOO+honey, ~520 cal/cup, homemade = emulsifier-free, **nut-free by design (OAS)**, raisins/dates not stone fruit.
 - **Secret superfoods** — chia, broccoli sprouts, and the wider "underrated density" set.
-  Status: queued. (Note: broccoli sprouts already touched in Master v2 — extend, don't repeat.)
+  Status: **done 2026-08-02** (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §4). Ranked for him:
+  EVOO > chia (⚠️ F557 NOT a fish-oil sub — ALA≠EPA) > kefir > broccoli-sprouts (extended F143, not repeated) >
+  cooked carotenoids > hemp/pumpkin seeds. Explicitly de-hyped goji/açaí/powders/organ-meat maximalism.
 - **Summarize all testing Brendan should get done** — consolidate across chapters. Status: queued.
   (Note: overlaps heavily with Ch 34 Biomarkers — robot should fold this into / cross-reference
   that chapter rather than duplicate.)
