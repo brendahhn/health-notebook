@@ -44,7 +44,12 @@
   ANSWERED 2026-08-02 (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §5; F554–F556) — whole soy is
   a fine clean protein that does NOT touch male hormones/euthyroid thyroid, skip ultra-processed isolates. The
   full cost-per-day chapter (real N.County-SD prices) remains queued.**
-- **Walking biomechanics & posture** — full landscape. Status: queued.
+- **Walking biomechanics & posture** — full landscape. Status: **done 2026-08-03** (Run 43 →
+  `chapters/ch37-movement-architecture-walking-posture-power.md`, **proposed Ch37**, findings F559–F570).
+  Delivered as the broader "Movement Architecture" chapter that also closes Brain task
+  `movement-experiments-nordic-style-back` (back-extension/Nordic, kettlebells, cable rotational power for surf).
+  Headline: real levers are sitting-breaks + post-meal walks + cadence (his 8,277 steps already meet the ~7k
+  target); **posture≠pain is a myth (F566)**; kettlebell = best movement add (F569).
 
 ### [QUICK] hits (focused answers, not chapters)
 - **10 simplest things to add to the day for easy clean calories** (oats, etc.). Status: **done 2026-08-02**
