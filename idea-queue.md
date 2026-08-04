@@ -32,9 +32,14 @@
 
 ### [CHAPTER] candidates (full-depth, propose as new chapters)
 - **Sleep deep-dive + surrounding concepts** — "I want to learn a LOT about sleep and any
-  surrounding concepts." Status: queued. Note: Ch 7-8 exist; this is an expansion/Phase-2
-  cross-examination, likely best as lens cross-examination on the existing sleep chapters PLUS
-  new-literature scout, rather than a brand-new chapter. Robot to decide and propose.
+  surrounding concepts." Status: **done 2026-08-04** (Run 44 → `chapters/cross-exam/sleep-pni-microeco-cross-exam.md`,
+  findings F571–F577). **Decision (as the note asked): delivered as a lens cross-examination + new-literature
+  scout, NOT a new chapter** — Ch7/Ch8 + Master-Synthesis (F536/F540) already own sleep; a 3rd chapter would
+  duplicate. Ran the two unrun highest-Moneyball lenses (PNI + MicroEco). Headline: **the marginal lever is
+  sleep REGULARITY, not more hours** (F571 SRI > duration for mortality); insomnia = HPA/CRH hyperarousal
+  (F573); the gut barrier + microbiome are clock-controlled (F574/F575/F577, mouse-capped). Zero CYP contact,
+  no provider gate. **Optional:** leave a fresh line here if you want a *future* deep-dive on a specific sleep
+  sub-topic not yet covered (e.g. CBT-I protocol detail, chronotype/light-timing, a sleep-apnea screen).
 - **Cost-per-day clean eating system** — 5-10 unique breakfasts / lunches / dinners + snacks,
   real prices from Trader Joe's / Costco / Ralphs / Vons-Pavilions in North County San Diego
   (NO made-up prices — verify current prices or label them estimates). Each day must hit macro,
