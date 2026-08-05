@@ -61,7 +61,12 @@
   (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §2; ranked 10-adds table). Headline: calorie DENSITY
   (fat + liquid + dried) is the lever; **the #1 catch = nut butter is OAS-held → seed butter/tahini swap**;
   the 3 easiest = EVOO drizzle / whole-fat dairy / one blended shake (F558 liquid-calorie satiety-failure).
-- **Eat with the seasons** — seasonal eating framework for his area. Status: queued.
+- **Eat with the seasons** — seasonal eating framework for his area. Status: **done 2026-08-05** (Run 45 →
+  `chapters/quick/eat-with-the-seasons.md`; findings F578–F581). Headline: **the calendar isn't a health lever
+  — seasonal eating is a good habit built on a weak literal claim** (F581, no RCT). What's real underneath it is
+  *freshness* (F578), *variety/rotation* (the one gut lever for him, F580 ties F148/F502), cost, and taste.
+  Actionable belief-correction: **off-season, buy FROZEN — it beats shipped "fresh"** (F579). N.County-SD
+  month-by-month card included; ⚠️ summer = his OAS stone-fruit season (F129). Zero CYP, no provider gate.
 - **Mass-gain granola recipe + ingredients** (clean, hits his constraints). Status: **done 2026-08-02**
   (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §3). Seed-based (pepitas/sunflower/hemp/sesame),
   EVOO+honey, ~520 cal/cup, homemade = emulsifier-free, **nut-free by design (OAS)**, raisins/dates not stone fruit.
