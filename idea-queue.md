@@ -45,10 +45,16 @@
   (NO made-up prices — verify current prices or label them estimates). Each day must hit macro,
   micro, calorie, and protein goals. Feasible sit-down meals. Sauces/Indian/Asian/Mexican, all
   clean ingredients. Include the "how to make Asian food without soy — is soy worth it?" question.
-  Status: queued. Strong [CHAPTER] candidate. **Note: the embedded "is soy worth it?" sub-question was
-  ANSWERED 2026-08-02 (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §5; F554–F556) — whole soy is
-  a fine clean protein that does NOT touch male hormones/euthyroid thyroid, skip ultra-processed isolates. The
-  full cost-per-day chapter (real N.County-SD prices) remains queued.**
+  Status: **done 2026-08-06** (Run 46 → `chapters/ch38-eat-cheap-and-clean-cost-per-day-system.md`,
+  **proposed Ch38**, findings F582–F585). Also closes Brain task `task-20260723-eat-cheap-and-clean-meal-cost-project`.
+  Headline: **clean and cheap are the SAME grocery list** — cheapest clean protein-dollars (eggs, legumes,
+  whole tofu, canned wild salmon, rotisserie/thigh chicken, plain Greek yogurt) are also the most emulsifier-free
+  & OAS-safe; bars/RTD/deli are worst on both. Delivered: cost-per-gram-protein ladder (F582, verified anchors +
+  labeled ≈EST), a 5-store N.County-SD strategy, a 5-base clean-sauce library (Indian/Asian/Mexican + soy
+  resolved F583), a 7×3 meal library, and 3 costed goal-hit day-templates (~$12–14/day avg for 2,900 kcal /
+  ~150 g protein / ~38 g fiber). "Is soy worth it?" = yes as whole soy; Asian-without-soy = tamari or coconut
+  aminos. Zero CYP, no provider gate. **PROPOSED as Ch38 (NEW_THREADS) — awaits Brendan's approval. Embedded
+  "is soy worth it?" sub-question was already answered Run 42 (F554–F556).**
 - **Walking biomechanics & posture** — full landscape. Status: **done 2026-08-03** (Run 43 →
   `chapters/ch37-movement-architecture-walking-posture-power.md`, **proposed Ch37**, findings F559–F570).
   Delivered as the broader "Movement Architecture" chapter that also closes Brain task
