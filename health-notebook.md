@@ -2020,7 +2020,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **idea-queue.md:** marked [CHAPTER] **"Cost-per-day clean eating system" done 2026-08-06** (repo link). Never deleted — status-transition only. INBOX unchanged.
 - **Digest:** **THURSDAY → no digest by design** (Step 7 Sunday-only; self-healing brief re-covers everything next Sunday 2026-08-09). Drafted nothing, sent nothing.
 - **Brain-sync WRITE:** appended dated block to `../brendan_brain` inbox (generic conclusions only, health-sanitized — no labs/doses/symptoms/biometrics/personal context); marked the matching Brain task done in the block; Brain committed/pushed separately to main + ls-remote verified. A Brain push failure never blocks this run.
-- **Commit:** _(hash recorded after push below)_
+- **Commit:** `c1f99f8` pushed to **main** (verified `git ls-remote origin main` = c1f99f8; prior main 6531ed1). Session pinned to `claude/nice-euler-j3rtz1` on entry but committed + pushed to **main** per the non-negotiable BRANCH RULE — the memory loop lives on main.
 
 ### 2026-08-05 — Run 45 (PHASE_2_ORGANISM — B0 idea-queue [QUICK] "Eat with the seasons") · WEDNESDAY → no digest
 - **Mode:** Phase 2 Organism. Re-validated prompt (`## END` present as the final non-blank line, non-empty) → ran end to end. Real system date = **Wednesday 2026-08-05** (weekday computed from `date`, not guessed) → **NO digest** (Step 7 Sunday-only; next Sunday 2026-08-09). Egress still WebSearch-only (SANDBOX_CAPABILITIES **NOT** re-probed).
