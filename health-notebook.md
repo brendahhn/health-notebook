@@ -2028,7 +2028,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **idea-queue.md:** marked [QUICK] **"Summarize all testing" done 2026-08-07** (repo link) + noted it closes the orphaned "Build a calendar/schedule" DUMP line. Status-transition only, never deleted.
 - **Digest:** **FRIDAY → no digest by design** (self-healing; next Sunday 2026-08-09). Drafted nothing, sent nothing.
 - **Brain-sync WRITE:** appended a dated, health-sanitized generic-conclusion block to `../brendan_brain` inbox (no labs/doses/symptoms/biometrics/personal context); Brain committed/pushed separately to main + ls-remote verified. A Brain push failure never blocks this run.
-- **Commit:** `<filled after push>` pushed to **main** per the non-negotiable BRANCH RULE.
+- **Commit:** `846c21d` pushed to **main** (verified `git ls-remote origin main` = 846c21d; prior main 5463402). Session pinned to `claude/nice-euler-1u7gmx` on entry but committed + pushed to **main** per the non-negotiable BRANCH RULE — the memory loop lives on main.
 
 ### 2026-08-06 — Run 46 (PHASE_2_ORGANISM — B0 idea-queue [CHAPTER] "Cost-per-day clean eating system" → proposed Ch38) · THURSDAY → no digest
 - **Mode:** Phase 2 Organism. Re-validated prompt (`## END` present as the final non-blank line, non-empty, 299 lines) → ran end to end. Real system date = **Thursday 2026-08-06** (weekday computed from `date`, not guessed) → **NO digest** (Step 7 Sunday-only; next Sunday 2026-08-09). Egress still WebSearch-only (SANDBOX_CAPABILITIES **NOT** re-probed per the standing note).
