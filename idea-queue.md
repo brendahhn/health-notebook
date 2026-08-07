@@ -80,9 +80,16 @@
   Status: **done 2026-08-02** (Run 42 → `chapters/quick/easy-clean-bulking-calories.md` §4). Ranked for him:
   EVOO > chia (⚠️ F557 NOT a fish-oil sub — ALA≠EPA) > kefir > broccoli-sprouts (extended F143, not repeated) >
   cooked carotenoids > hemp/pumpkin seeds. Explicitly de-hyped goji/açaí/powders/organ-meat maximalism.
-- **Summarize all testing Brendan should get done** — consolidate across chapters. Status: queued.
-  (Note: overlaps heavily with Ch 34 Biomarkers — robot should fold this into / cross-reference
-  that chapter rather than duplicate.)
+- **Summarize all testing Brendan should get done** — consolidate across chapters. Status: **done 2026-08-07**
+  (Run 47 → `chapters/quick/health-calendar-and-testing-schedule.md`). Delivered as a **scheduling layer that
+  cross-references Ch34** (did NOT duplicate Ch34's testing menu, per this item's own note). Also closes the
+  DUMP-2026-06-23 **"Build a calendar/schedule (bulk cycles, when to test VO₂, loading phases, bloodwork —
+  if today is X, what dates)"** request, which had no dedicated home. Headline: the keystone recurring date is
+  **fecal calprotectin q3–4 mo (F512)**; a do-now August batch (confirm mesalamine OQ65, dx-year for the
+  colonoscopy clock OQ125, à-la-carte missing-markers panel, mother's thyroid subtype OQ61); an 8–12-wk VO₂/HRR
+  re-test window; a training-cycle overlay (weekly weigh-in = bulk arbiter; maintenance-phase fallback);
+  event-gated triggers (pre-move CCR/apartment screen, steroid→DEXA, near-TTC semen analysis). **No new findings
+  registered — pure synthesis of verified F-IDs.** Zero CYP, no provider gate (⚠️ preserved on every test-order item).
 - **Best morning hot tea for Brendan** — given histamine, CYP, UC, OAS constraints. Status: **done 2026-08-01**
   (Run 41 → `chapters/quick/best-morning-hot-tea.md`; F547–F553). Verdict: keep matcha/green tea as the
   primary AM tea (3 rules: consistent caffeine, not-with-iron by ~1h, cup-not-capsule). Headline F547:
