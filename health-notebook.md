@@ -2058,7 +2058,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **idea-queue.md:** no status change (this run was B2/B3, not a queued item). No new INBOX dumps to sort.
 - **Digest:** **SATURDAY → no digest by design** (self-healing; next Sunday 2026-08-09). Drafted nothing, sent nothing.
 - **Brain-sync WRITE:** appended a dated, health-sanitized generic-conclusion block to `../brendan_brain` inbox (no labs/doses/symptoms/biometrics/personal context); Brain committed/pushed separately to main + ls-remote verified. A Brain push failure never blocks this run.
-- **Commit:** `<hash>` pushed to **main** (verify `git ls-remote origin main`). Session pinned to a `claude/*` branch on entry but committed + pushed to **main** per the non-negotiable BRANCH RULE.
+- **Commit:** `3e3e3ab` pushed to **main** (verified `git ls-remote origin main` = 3e3e3ab; prior main b579862). Session pinned to `claude/nice-euler-3xxsm7` on entry but committed + pushed to **main** per the non-negotiable BRANCH RULE — the memory loop lives on main.
 
 ### 2026-08-07 — Run 47 (PHASE_2_ORGANISM — B0 idea-queue [QUICK] "Summarize all testing" + the DUMP "Build a calendar/schedule" request) · FRIDAY → no digest
 - **Mode:** Phase 2 Organism. Re-validated prompt (`## END` = final non-blank line, non-empty, 299 lines) → ran end to end. Real system date = **Friday 2026-08-07** (weekday computed from `date`) → **NO digest** (Step 7 Sunday-only; next Sunday 2026-08-09). Egress still WebSearch-only (SANDBOX_CAPABILITIES **NOT** re-probed per standing note).
