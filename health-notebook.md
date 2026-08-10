@@ -2109,7 +2109,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **idea-queue.md:** no status change (this run was B2, not a queued item). No new INBOX dumps to sort. Ch26 §4.4 sponge fold-in (PMID 28775676) remains queued for a future run.
 - **Digest:** **MONDAY → no digest by design** (Step 7 Sunday-only). Drafted nothing, sent nothing. Next Sunday 2026-08-16.
 - **Brain-sync WRITE:** appended a dated, health-sanitized generic-conclusion block to `../brendan_brain` inbox (no labs/doses/symptoms/biometrics/personal context); committed/pushed the Brain repo separately to main + ls-remote verified. A Brain push failure never blocks this run.
-- **Commit:** `<hash>` on **main** (verified via git ls-remote in the follow-up changelog commit).
+- **Commit:** `7b0db8a` on **main** (verified via git ls-remote in this follow-up changelog commit).
 
 ### 2026-08-09 — Run 49 (PHASE_2_ORGANISM — B2 lens cross-exam: TCM/herbal lens on UC) · SUNDAY → all-time digest FIRED
 - **Mode:** Phase 2 Organism. Re-validated prompt (`## END` = final non-blank line, non-empty, 299 lines) → ran end to end. Real system date = **Sunday 2026-08-09** (weekday computed from `date +%u` = 7) → **Sunday digest FIRES** (Step 7). Egress still WebSearch-only (SANDBOX_CAPABILITIES **NOT** re-probed per standing note). On entry: harness pinned to `claude/nice-euler-0ptmz3`; per BRANCH RULE ran `git checkout main` + `git pull --no-edit origin main` (already up to date at b51356d) → all work on **main**.
