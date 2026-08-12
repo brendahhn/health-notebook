@@ -2166,7 +2166,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **idea-queue.md:** no status change (this run was a Brain-task pickup, not a repo idea-queue item). No new INBOX dumps to sort. Ch26 §4.4 sponge fold-in (PMID 28775676) remains queued for a future run.
 - **Digest:** **WEDNESDAY → no digest by design** (Step 7 Sunday-only). Drafted nothing, sent nothing. Next Sunday 2026-08-16.
 - **Brain-sync WRITE (Step 6B):** appended a dated, health-sanitized generic-conclusion block to `../brendan_brain/queue/inbox/from-health-robot.md` (no labs/doses/symptoms/biometrics/personal context — generic research conclusions + the decision-needed item only) AND marked the pickup in the task's Research Log; committed/pushed the Brain repo separately to main + ls-remote verified. A Brain push failure never blocks this run.
-- **Commit:** `<hash>` on **main** (verified via git ls-remote). This changelog hash-record is a follow-up commit on main.
+- **Commit:** `bf72a2f` on **main** (verified via git ls-remote: `bf72a2f9...` = refs/heads/main). This changelog hash-record is a follow-up commit on main.
 
 ### 2026-08-11 — Run 51 (PHASE_2_ORGANISM — B2 lens cross-exam: the vagal / cholinergic-anti-inflammatory-pathway lens on the F153 target) · TUESDAY → no digest
 - **Mode:** Phase 2 Organism. Re-validated prompt (`## END` = final non-blank line, non-empty, 300 lines) → ran end to end. Real system date = **Tuesday 2026-08-11** (weekday computed from `date`, not guessed) → **NO digest** (Step 7 Sunday-only; next Sunday 2026-08-16). Egress still WebSearch-only (SANDBOX_CAPABILITIES **NOT** re-probed per standing note). On entry: harness pinned to `claude/nice-euler-p1hg7o`; per BRANCH RULE committing/pushing to **main**.
