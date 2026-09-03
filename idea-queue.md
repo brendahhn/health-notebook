@@ -221,6 +221,45 @@ Provider-gating reaffirmed in the live answer: no dose or med change was recomme
 questions routed to GI, migraine questions to Stephanie. NSAID contraindication (F189) and the
 medication-overuse thresholds (F192) were both restated to him.
 
+### ADDENDUM — same day, second message (2026-09-03)
+
+Brendan (verbatim):
+
+> It's way too often just help, headache today even tho no surf today. Just help.
+
+⚠️ **PREMISE CHALLENGE — this is the item that matters, and it lands on a COMPLETED chapter.**
+**Ch14 stress-tested the Haven plan on the stated basis of *episodic, well-controlled* migraine.**
+That premise is load-bearing, not decorative: the Run-15 CUT note gives it as the explicit reason
+**CGRP mAbs/gepants were kept as chapter context and NOT registered** ("reserved for multi-preventive
+failures → not actionable for Brendan's well-controlled/remission-adjacent pattern"). Brendan now
+reports headaches "way too often," **including an attack on a day with no surf** — no exertion, heat,
+or sweat-sodium exposure, which is his own evidence against the F447–F459 hydration framing being the
+main driver.
+
+The premise is **not disproven — it is unverified AND load-bearing**, which is the worse of the two
+states. A conclusion that was correct under "well-controlled" does not survive its premise changing,
+and the register currently has no frequency data either way. Suggested handling, robot's call:
+
+1. **Do not build further on "episodic/well-controlled" until it is re-established.** Treat it as an
+   open assumption in Ch14, not a settled fact. The honest register move is an audit-queue entry
+   against the Ch14 §0 verdict + the Run-15 CGRP CUT, not a silent carry-forward.
+2. **[QUICK] candidate — the prevention-ESCALATION ladder, which Ch14 never built.** Ch14 stress-tested
+   the plan he has; it never mapped what comes next if that plan is under-performing. What is the
+   evidence-ranked next tier for a UC patient on etrasimod (CYP2C8/2C9/3A4 constraints, hard NSAID ban)
+   whose frequency has risen — gepants vs CGRP mAbs vs the classic orals, each screened for CYP contact
+   and UC-safety? Provider-gated output for a Stephanie conversation, not a recommendation.
+3. **Rule-out ordering: MOH first.** F192 is already in the register; what is missing is that it should
+   be the FIRST thing checked when frequency rises, not a footnote guardrail — it is the one cause where
+   escalating acute treatment actively worsens the condition. Worth promoting to a decision-tree entry
+   point.
+4. **The blocking data are two counts that do not exist:** headache days/month and acute-med days/month.
+   Both are Brendan-only. Consider whether the headache log (Ch14 §8 n=1 #4) deserves elevation from
+   "n=1 experiment" to the gate on everything else in Ch14.
+
+Live answer gave him the Ch14 §6 acute tree as written, restated F189/F190/F192, sent him to Stephanie
+with the §7 queue plus a new fifth ask (frequency escalation), red-flag criteria, and the F752
+macular-edema visual caveat. **Nothing registered, no F-ID minted, no chapter edited, prompt untouched.**
+
 ---
 
 ## DONE (archive — never deleted)
