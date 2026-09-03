@@ -190,6 +190,37 @@ style" line is a [BEHAVIOR] already adopted as the house style. Still-pending lo
 the Run-27c **Ch26 §4.4 sponge correction** (PMID 28775676 — dish brush/Swedish cloth > microwave-
 sanitizing a wet sponge) remains queued for a future run (needs its own this-run WebSearch verify).
 
+## DUMP 2026-09-03
+
+Brendan (verbatim, via Claude Code session 2026-09-03):
+
+> When I take my pills Kirkland coq10, my d, Velsipity and Mesalamine it has been triggering my
+> headaches really bad. I can drink so much water these days but if I surf or beach day and don't
+> drink about 120ox of water, automatic headache. Am I nutrient deficient??
+
+SESSION NOTE (not research — for the robot to file on its next Phase 2 run): answered live from the
+existing register (F447/F448/F452/F453/F459 hydration+sodium; F472 etrasimod headache 4%; F195/F194/F193
+the migraine trio he is actually blaming; F097/F098/F104/F105/F106 the deficiency screen; F203 caffeine
+withdrawal; F208 sleep/meals/hydration; F624/F626 clock). Nothing new was registered and no F-ID was
+minted in this session. Three things the robot may want to pick up:
+
+1. **[QUICK] candidate — "pill-timing vs sweat-sodium vs deficiency": a triage note for a headache
+   complaint with three competing causes.** The register already holds every input; what does not exist
+   is the one-screen discriminator that tells him which of the three he is looking at, plus the 2-week
+   n=1 log design (dose time / headache onset time / sodium taken / wake + caffeine time) that would
+   actually separate them. Would close a live complaint rather than open a new topic.
+2. **OQ30 is now symptom-driven, not just baseline-curiosity.** 25-OH-D / ferritin / TSAT / CRP have
+   still never been drawn (∅). His question "am I nutrient deficient?" is literally unanswerable until
+   that draw happens — worth re-ranking on that basis. Same for OQ59 (homocysteine).
+3. **Possible new OQ — is the increased thirst new, and is serum calcium on the draw?** He reports
+   drinking noticeably more water "these days." Low prior, but polydipsia + headache + a never-tested
+   4,000 IU vitamin D is a cheap thing to exclude on a CMP he is already due for (§2 q6-mo). Flagging
+   for the robot to formalize or dismiss — NOT asserted as a finding here.
+
+Provider-gating reaffirmed in the live answer: no dose or med change was recommended; Velsipity/mesalamine
+questions routed to GI, migraine questions to Stephanie. NSAID contraindication (F189) and the
+medication-overuse thresholds (F192) were both restated to him.
+
 ---
 
 ## DONE (archive — never deleted)
