@@ -2813,7 +2813,7 @@ Per run: what was confirmed, what was CUT, worst failure mode.
 - **Reflect:** OPEN_QUESTIONS — OQ36 RESOLVED (→F860); OQ35 annotated (fermented-food mechanism now human-backed, but the n=1 UC-calprotectin question stays open). AUDIT_QUEUE — Ch11 B/C subset re-verified, next due 2026-12-26 (3mo reset); A subset (F119/F120 + F115/F122 re-scout) → 2026-12-30/2027-03-26; +F860 (2027-03-26) +F861 (2026-12-26) entries added. CROSS_CHAPTER_CONNECTIONS: +Run-97 bullet (emulsifier harm is microbiome-conditional / fermented-food = 2nd food lever / EWG-2026 PFAS→Ch27). LENS_COVERAGE_MATRIX unchanged (B1 audit, not a B2 lens pass).
 - **Retraction check:** WebSearch-only; none of the re-verified/newly-registered papers surfaced retraction notices; flagged for fetch confirmation.
 - **Digest:** NO digest today (Saturday). Research + critic + memory-write only, per STEP 7.
-- **Commit:** main — hash recorded in the follow-up commit below.
+- **Commit:** `9161ddb` on **main** (verified via `git ls-remote origin main` = local HEAD). This changelog-hash note is a trivial follow-up commit on top.
 
 ---
 
