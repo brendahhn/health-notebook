@@ -213,14 +213,33 @@ the film if he cares; otherwise pods are fine for the body.
 ### 4.4 Sponges — microplastic concern?
 Yes, but be specific about *which* sponge:
 
-> 🟨 **F423 (🅑) — Melamine "magic eraser" sponges shed microplastics.** *Environ Sci Technol* 2024
-> (PMID 38843113, Su et al.): abrasion of melamine-formaldehyde foam releases ~**6.5 million fibers
-> per gram of wear**; the authors estimate >1 trillion fibers/month globally. **Critic pass:** this
-> quantifies an *environmental* release; direct human-health harm is **not** demonstrated. The action
-> (don't scrub food surfaces with a disintegrating magic eraser) is low-cost and sensible, not urgent.
+> 🟨 **F423 (🅑) — Melamine "magic eraser" sponges shed microplastics.** Su et al., *Environ Sci
+> Technol* 2024;58(24):10764–10775, **DOI 10.1021/acs.est.4c00846** (PMID unpinned — see audit note):
+> abrasion of melamine-formaldehyde foam releases ~**6.5 million fibers per gram of wear** (fibers
+> ~10–405 µm; denser foam sheds less), extrapolated to ~**1.55 trillion fibers/month** from one
+> retailer's sales. **Critic pass:** this quantifies an *environmental* release; direct human-health
+> harm is **not** demonstrated. The action (don't scrub food surfaces with a disintegrating magic
+> eraser) is low-cost and sensible, not urgent.
+>
+> *Audit note (Run 123, 2026-10-22):* the previously-pinned PMID 38843113 does **not** resolve to this
+> paper on re-verification and has been **unpinned**; the finding now rests on the verified DOI, queued
+> for fetch-level PMID resolution if egress opens.
 
 Ordinary cellulose/polyurethane kitchen sponges are less studied but are also plastic and are a
-**bacterial reservoir** (replace/microwave-sanitize regularly). Better alternatives below.
+**bacterial reservoir**. Replace them often — but note that "sanitizing" a used sponge is **not** a
+reliable fix:
+
+> 🟨 **Don't rely on microwaving/boiling a wet sponge to sanitize it.** Cardinale et al., *Sci Rep*
+> 2017;7:5791, **DOI 10.1038/s41598-017-06055-9** (PMID 28775676, not fetch-confirmed): used sponges
+> were dominated by *Moraxellaceae* (~36% on average), and **5 of the 10 most-abundant species were
+> risk-group-2 (potential pathogens)**. Sponges that users reported "regularly cleaning" (microwave or
+> hot wash) did **not** carry fewer bacteria — the more-resistant *Moraxella*/*Chryseobacterium* types
+> appeared to re-colonize, so the authors concluded prolonged sanitation "might have counterproductive
+> effects." **Critic pass:** observational field study (14 German sponges), "regular cleaning" is
+> self-reported and confounded, and heat *does* cut load short-term — so the honest read is "sanitizing
+> buys little and may select for the worse bugs," not "microwaving makes it worse." **Better advice:
+> use a dish brush / Swedish dishcloth that dries out between uses, and replace it often**, rather than
+> trying to resurrect a wet sponge. Better alternatives below.
 
 | Tier | Pick | Note |
 |---|---|---|

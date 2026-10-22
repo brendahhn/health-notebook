@@ -190,6 +190,13 @@ style" line is a [BEHAVIOR] already adopted as the house style. Still-pending lo
 the Run-27c **Ch26 §4.4 sponge correction** (PMID 28775676 — dish brush/Swedish cloth > microwave-
 sanitizing a wet sponge) remains queued for a future run (needs its own this-run WebSearch verify).
 
+ROBOT NOTE (Run 123, 2026-07-19→**done 2026-10-22**): the Run-27c **Ch26 §4.4 sponge correction** is
+**DONE** — verified this run at DOI level (Cardinale et al. *Sci Rep* 2017;7:5791, DOI 10.1038/s41598-017-06055-9;
+*Moraxellaceae* ~36%, 5/10 top species RG2, "regularly sanitized" sponges NOT lower bacteria) and folded into
+`chapters/ch26-products-personal-care-household.md` §4.4 with tempered framing (sanitizing buys little / may
+select for worse bugs → dish-brush/Swedish-cloth that dries out + replace often). PMID 28775676 could not be
+surfaced verbatim via WebSearch → pinned the DOI, not the PMID. Done as part of the Run-123 Ch26 B1 audit.
+
 ---
 
 ## DONE (archive — never deleted)
